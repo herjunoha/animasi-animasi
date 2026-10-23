@@ -1,16 +1,22 @@
 # Session 2 trailer: Roadmap Menjadi FDE
 
-Trailer vertikal 1080×1920, 30 fps, 31 detik. Style-nya ngikutin trailer Session 1: navy gelap dan abu terang, gradient teal→hijau, transisi circle-wipe, teks typewriter dan blur-in.
-Semua teks diambil dari deck "Roadmap Menjadi FDE Integration" (20 Okt 2026).
+Trailer vertikal 1080×1920, 30 fps, 45 detik.
+Dari trailer Session 1 cuma diambil bahasa visualnya: animasi berbasis garis dan motion, plus tone warna navy, abu terang, dan teal→hijau.
+Struktur scene dan grafiknya mengikuti deck "Roadmap Menjadi FDE Integration" (20 Okt 2026). Tiap scene adalah satu halaman deck, dengan konsep grafik yang sama digambar ulang sebagai line-art yang bergerak.
+Teksnya verbatim dari deck. Transisi pakai sweep garis, header/footer ala deck (PAGE xx / 12).
 
-| Detik | Scene | Teks (dari deck) |
+| Detik | Halaman deck | Grafik |
 |---|---|---|
-| 0–5 | Chip role SE, QA, PM jadi 3 → 1 | "Tiga role lama menyatu jadi satu FDE." |
-| 5–11 | Siklus project (pre-sales, delivery, support) | "Satu orang, dari pre-sales sampai support." / "FDE memegang project." |
-| 11–16 | Loop Arahkan → ITA → Verifikasi → Putuskan | "ITA mengerjakan, FDE memutuskan." / "FDE tidak lagi mengerjakan semuanya." |
-| 16–22 | Grid 9 skill, level L0→L2 (AI-first L3) | "Sembilan skill." / "Layak FDE = L2 di semua skill, plus L3 di AI-first dan dua skill lain." |
-| 22–26 | Speaker: Ashari Juang, Head of Engineering | "Jalan menjadi FDE." |
-| 26–31 | End card | "AI Agent Sharing Session" · "Tomorrow." |
+| 0–5,5 | 01 Cover | Gunung, jalan berliku, bendera di puncak, ikon melayang, FDE + ITA berjalan naik |
+| 5,5–10,5 | 02 Kenapa FDE | Kartu SE/QA/PM mengalir menyatu jadi FDE (+ ITA), angka 3→1, 14→9, 2, 0 |
+| 10,5–15 | 03 Siklus project | Jalan bergelombang, 3 stasiun Pre-sales/Delivery/Support |
+| 15–19,5 | 04 Pola kerja FDE + ITA | Layar kode + chat, alur arahkan → verifikasi → putuskan |
+| 19,5–23,5 | 05 Standar skill | Grid 9 skill lengkap dengan pola AI dan ukuran output |
+| 23,5–27,5 | 06 Layak FDE | Tangga L0–L3, FDE naik sampai L2, ITA + medali di L3 |
+| 27,5–31,5 | 07 Uji kelayakan | 5 uji, sorotan uji deteksi kesalahan AI (4 dari 5 tertangkap) |
+| 31,5–36 | 08 Roadmap 7 minggu | Pegunungan dengan bendera Fase 0–4 |
+| 36–40 | Speaker | Ashari Juang, Head of Engineering |
+| 40–45 | Penutup | Kembali ke puncak, "Roadmap Menjadi FDE Integration" |
 
 ## Render
 

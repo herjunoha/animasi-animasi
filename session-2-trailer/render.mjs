@@ -51,7 +51,8 @@ async function frameAt(t) {
 if (args.includes("--stills")) {
   const dir = path.join(outDir, "stills");
   mkdirSync(dir, { recursive: true });
-  for (const t of [2.4, 4.6, 5.6, 7.6, 10.4, 11.3, 13.0, 15.8, 18.3, 20.9, 22.0, 25.4, 26.3, 30.5]) {
+  const times = opt("--at") ? opt("--at").split(",").map(Number) : [4.8, 9.8, 14.4, 18.9, 22.9, 26.9, 31.0, 35.5, 39.5, 44.5, 15.0, 2.0];
+  for (const t of times) {
     await page.evaluate((t) => window.render(t), t);
     await page.screenshot({ path: path.join(dir, `t${t.toFixed(1).padStart(4, "0")}.png`) });
   }

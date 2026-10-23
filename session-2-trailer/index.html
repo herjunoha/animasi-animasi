@@ -7,378 +7,688 @@
   :root {
     --navy-0: #081622; --navy-1: #0b1d2b; --navy-2: #10283a;
     --light-0: #f7f8fa; --light-1: #e9eef3; --light-2: #d9e1e9;
-    --ink: #0f1a2a; --teal: #1aa6ad; --teal-ink: #138f87; --green: #8ccf6e;
-    --muted-dark: #6f8394; --muted-light: #8a97a6;
+    --ink: #0f1a2a; --teal: #2fb3a8; --teal-ink: #138f87; --green: #8ccf6e;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--navy-0); }
   body { font-family: "Inter", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
   #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
-  .scene { position: absolute; inset: 0; display: none; }
-  .dark { background: radial-gradient(ellipse 80% 60% at 50% 45%, var(--navy-2) 0%, var(--navy-1) 55%, var(--navy-0) 100%); color: #fff; }
-  .light { background: radial-gradient(ellipse 80% 60% at 50% 45%, var(--light-0) 0%, var(--light-1) 55%, var(--light-2) 100%); color: var(--ink); }
+  .scene { position: absolute; inset: 0; display: none; overflow: hidden; }
+  .dark { background: radial-gradient(ellipse 85% 60% at 50% 45%, var(--navy-2) 0%, var(--navy-1) 55%, var(--navy-0) 100%); color: #fff;
+          --line: #2fb3a8; --dim: #2a4a60; --fg: #e6f0f5; --sub: #9fb2c0; --accent: #47c1b8; --paper: #0c2232; }
+  .light { background: radial-gradient(ellipse 85% 60% at 50% 45%, var(--light-0) 0%, var(--light-1) 55%, var(--light-2) 100%); color: var(--ink);
+           --line: #138f87; --dim: #b8c5d1; --fg: #0f1a2a; --sub: #4a5a6a; --accent: #138f87; --paper: #f7f9fb; }
   .abs { position: absolute; }
-  .label { font-size: 22px; font-weight: 600; letter-spacing: 0.24em; text-transform: uppercase; }
   .mono { font-family: "DejaVu Sans Mono", monospace; }
+  .label { font-family: "DejaVu Sans Mono", monospace; font-size: 20px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); }
   .grad { background: linear-gradient(90deg, #19a99d 0%, #7cc576 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
-  .center-x { left: 0; right: 0; text-align: center; }
-  .cursor::after { content: "|"; font-weight: 300; margin-left: 2px; }
+  svg.art { position: absolute; left: 0; top: 0; overflow: visible; }
 
-  /* S1 — bubbles */
-  .bubble { position: absolute; right: 140px; padding: 14px 26px; border-radius: 14px; font-size: 40px; font-weight: 600;
-            background: var(--teal); color: #052b33; white-space: nowrap; }
-  .bubble.final { background: var(--green); color: #18300f; }
+  /* deck chrome */
+  .hud { position: absolute; left: 90px; right: 90px; font-family: "DejaVu Sans Mono", monospace; font-size: 17px; letter-spacing: 0.16em;
+         text-transform: uppercase; color: var(--sub); display: flex; justify-content: space-between; }
+  .hud.top { top: 92px; } .hud.bottom { top: 1838px; }
+  .hud b { font-weight: 700; color: var(--fg); }
+  .hud-line { position: absolute; left: 90px; right: 90px; height: 1px; background: var(--dim); transform-origin: left; }
 
-  /* S2 — mono list */
-  .line { font-size: 31px; line-height: 64px; color: #2b3a4a; white-space: pre; }
-  .line .dim { color: var(--muted-light); }
+  /* headline: lines slide up out of a mask */
+  .hl { position: absolute; left: 90px; right: 90px; font-weight: 800; letter-spacing: -0.025em; line-height: 1.06; color: var(--fg); }
+  .hl .ln { display: block; overflow: hidden; padding-bottom: 0.1em; margin-bottom: -0.1em; }
+  .hl .ln > span { display: inline-block; }
 
-  /* S3 — loop */
-  .node { position: absolute; width: 104px; height: 104px; margin: -52px 0 0 -52px; border-radius: 50%;
-          background: #0c2232; border: 3px solid #2b8f93; display: grid; place-items: center; }
-  .node svg { width: 50px; height: 50px; }
-  .nlabel { position: absolute; font-size: 20px; letter-spacing: 0.2em; font-weight: 600; color: #8aa0b0; white-space: nowrap; }
+  .chip { display: inline-block; font-family: "DejaVu Sans Mono", monospace; font-size: 15px; letter-spacing: 0.1em; text-transform: uppercase;
+          padding: 5px 10px; border-radius: 6px; border: 1.5px solid var(--line); color: var(--accent); white-space: nowrap; }
+  .pill { position: absolute; transform: translateX(-50%); padding: 6px 16px; border-radius: 999px; border: 2px solid var(--line);
+          background: var(--paper); font-weight: 700; font-size: 20px; letter-spacing: 0.12em; color: var(--fg); white-space: nowrap; }
+  .metric { font-family: "DejaVu Sans Mono", monospace; font-size: 14px; letter-spacing: 0.1em; color: var(--green); text-transform: uppercase; }
+  .light .metric { color: #3f9a3a; }
 
-  /* S4 — skill tiles */
-  .tile { position: absolute; width: 290px; height: 250px; border-radius: 16px; border: 2px solid #23415a;
-          background: rgba(16, 40, 58, 0.75); padding: 20px 20px; }
-  .tile .num { font-size: 20px; color: #47c1b8; letter-spacing: 0.1em; }
-  .tile .name { margin-top: 8px; font-size: 24px; font-weight: 600; line-height: 1.25; color: #e8f0f5; }
-  .tile .meter { position: absolute; left: 20px; bottom: 20px; width: 84px; height: 84px; }
-  .tile .lvl { position: absolute; left: 20px; bottom: 20px; width: 84px; height: 84px; display: grid; place-items: center;
-               font-size: 24px; font-weight: 700; color: #9fe3dc; }
-  .tile.hot { border-color: var(--green); box-shadow: 0 0 40px rgba(140, 207, 110, 0.25); }
-  .tile.hot .lvl { color: var(--green); }
-
-  /* S5 — speaker */
-  #photo { position: absolute; left: 540px; top: 780px; width: 470px; height: 470px; margin: -235px 0 0 -235px;
-           border-radius: 50%; background: url(assets/speaker.jpg) center/cover; }
+  /* sweep transition line */
+  #sweep { position: absolute; z-index: 50; display: none; background: linear-gradient(90deg, #19a99d, #8ccf6e);
+           box-shadow: 0 0 24px 6px rgba(120, 220, 190, 0.55); }
 </style>
 </head>
 <body>
-<div id="stage">
-
-  <!-- S1: tiga role lama -->
-  <section class="scene dark" id="s1">
-    <svg class="abs" id="s1-icon" style="left:150px;top:395px" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#c9d6df" stroke-width="3">
-      <circle cx="22" cy="20" r="8"/><path d="M8 50c0-9 6-15 14-15s14 6 14 15"/>
-      <circle cx="44" cy="22" r="6"/><path d="M38 38c2-1 4-2 6-2 7 0 12 5 12 13"/>
-    </svg>
-    <div class="abs label mono" id="s1-count" style="right:140px;top:412px;font-size:21px;color:#47c1b8">KENAPA FDE</div>
-    <div class="bubble" data-i="0">SE</div>
-    <div class="bubble" data-i="1">QA</div>
-    <div class="bubble" data-i="2">PM</div>
-    <div class="bubble final" data-i="3">3 → 1</div>
-    <div class="abs center-x" id="s1-h1" style="top:1330px;font-size:76px;font-weight:800;letter-spacing:-0.01em">Tiga role lama</div>
-    <div class="abs center-x" id="s1-h2" style="top:1425px;font-size:76px;font-weight:800;letter-spacing:-0.01em"><span class="grad">menyatu jadi satu FDE.</span></div>
-  </section>
-
-  <!-- S2: siklus project -->
-  <section class="scene light" id="s2">
-    <div class="abs label mono" id="s2-label" style="left:150px;top:455px;font-size:20px;color:var(--muted-light)">SIKLUS PROJECT</div>
-    <div class="abs" id="s2-list" style="left:150px;top:520px"></div>
-    <div class="abs label mono center-x" id="s2-after" style="top:820px;font-size:20px;color:var(--teal-ink)">SATU ORANG</div>
-    <div class="abs center-x" id="s2-type" style="top:880px;font-size:62px;font-weight:700"></div>
-    <div class="abs center-x" id="s2-teal" style="top:972px;font-size:52px;font-weight:800;color:var(--teal-ink)">dari pre-sales sampai support.</div>
-    <div class="abs center-x" id="s2-bold" style="top:1230px;font-size:84px;font-weight:800;letter-spacing:-0.01em">FDE memegang project.</div>
-  </section>
-
-  <!-- S3: pola kerja FDE + ITA -->
-  <section class="scene dark" id="s3">
-    <div class="abs label mono center-x" id="s3-label" style="top:400px;font-size:20px;color:#47c1b8">POLA KERJA FDE + ITA</div>
-    <svg class="abs" id="s3-ring" style="left:0;top:0" width="1080" height="1920">
-      <defs>
-        <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stop-color="#19a99d"/><stop offset="1" stop-color="#8ccf6e"/>
-        </linearGradient>
-        <radialGradient id="glow"><stop offset="0" stop-color="#e9fff2" stop-opacity="1"/><stop offset="0.35" stop-color="#9ff0c8" stop-opacity="0.6"/><stop offset="1" stop-color="#9ff0c8" stop-opacity="0"/></radialGradient>
-      </defs>
-      <circle cx="540" cy="830" r="225" fill="none" stroke="#1d3a4f" stroke-width="3"/>
-      <circle id="s3-arc" cx="540" cy="830" r="225" fill="none" stroke="url(#ringGrad)" stroke-width="5"
-              stroke-linecap="round" transform="rotate(-90 540 830)" stroke-dasharray="0 9999"/>
-      <circle id="s3-head" cx="540" cy="605" r="26" fill="url(#glow)"/>
-    </svg>
-    <div class="node" id="n0" style="left:540px;top:605px"><svg viewBox="0 0 24 24" fill="none" stroke="#e6f2f5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></div>
-    <div class="node" id="n1" style="left:765px;top:830px"><svg viewBox="0 0 24 24" fill="none" stroke="#e6f2f5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div>
-    <div class="node" id="n2" style="left:540px;top:1055px"><svg viewBox="0 0 24 24" fill="none" stroke="#8ccf6e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M8 12.3l2.7 2.7L16 9.5"/></svg></div>
-    <div class="node" id="n3" style="left:315px;top:830px"><svg viewBox="0 0 24 24" fill="none" stroke="#e6f2f5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4M6 4h11l-2.5 4L17 12H6"/></svg></div>
-    <div class="nlabel" id="l0" style="left:540px;top:525px;transform:translateX(-50%)">ARAHKAN</div>
-    <div class="nlabel" id="l1" style="left:838px;top:818px">ITA</div>
-    <div class="nlabel" id="l2" style="left:540px;top:1122px;transform:translateX(-50%)">VERIFIKASI</div>
-    <div class="nlabel" id="l3" style="right:838px;top:818px">PUTUSKAN</div>
-    <svg class="abs" id="s3-person" style="left:490px;top:780px" width="100" height="100" viewBox="0 0 24 24" fill="none" stroke="#8ccf6e" stroke-width="1.4" stroke-linecap="round">
-      <circle cx="12" cy="8" r="3.6"/><path d="M5 20c0-4 3.1-6.5 7-6.5s7 2.5 7 6.5"/>
-    </svg>
-    <div class="abs label mono center-x" id="s3-fde" style="top:885px;font-size:18px;color:#8ccf6e">FDE</div>
-    <div class="abs center-x" id="s3-h1" style="top:1250px;font-size:72px;font-weight:800">ITA mengerjakan,</div>
-    <div class="abs center-x" id="s3-h2" style="top:1340px;font-size:72px;font-weight:800"><span class="grad">FDE memutuskan.</span></div>
-    <div class="abs center-x" id="s3-sub" style="top:1462px;font-size:38px;font-weight:500;color:#e6eef3"></div>
-  </section>
-
-  <!-- S4: sembilan skill -->
-  <section class="scene dark" id="s4">
-    <div class="abs label mono center-x" id="s4-label" style="top:330px;font-size:20px;color:#47c1b8">STANDAR SKILL FDE</div>
-    <div id="s4-tiles"></div>
-    <div class="abs center-x" id="s4-h" style="top:1290px;font-size:96px;font-weight:800;letter-spacing:-0.01em"><span class="grad">Sembilan skill.</span></div>
-    <div class="abs" id="s4-sub" style="left:110px;right:110px;top:1430px;text-align:center;font-size:38px;font-weight:500;line-height:1.4;color:#e6eef3"></div>
-    <div class="abs label mono center-x" id="s4-foot" style="top:1600px;font-size:20px;color:#6f8394">PROGRAM 7 MINGGU · LIMA UJI BERBASIS BUKTI</div>
-  </section>
-
-  <!-- S5: speaker -->
-  <section class="scene light" id="s5">
-    <div class="abs label center-x" id="s5-label" style="top:385px;font-size:22px;color:var(--teal-ink)">SESSION 2 · SPEAKER</div>
-    <svg class="abs" style="left:0;top:0" width="1080" height="1920">
-      <circle id="s5-ring" cx="540" cy="780" r="250" fill="none" stroke="#1a8a85" stroke-width="7" stroke-linecap="round"
-              transform="rotate(-90 540 780)" stroke-dasharray="0 9999"/>
-    </svg>
-    <div id="photo"></div>
-    <div class="abs center-x" id="s5-name" style="top:1085px;font-size:84px;font-weight:800;letter-spacing:-0.01em">Ashari Juang</div>
-    <div class="abs label center-x" id="s5-role" style="top:1200px;font-size:24px;color:var(--teal-ink)">HEAD OF ENGINEERING</div>
-    <div class="abs center-x" id="s5-t1" style="top:1350px;font-size:66px;font-weight:800">Jalan menjadi</div>
-    <div class="abs center-x" id="s5-t2" style="top:1430px;font-size:110px;font-weight:800;letter-spacing:-0.01em"><span class="grad" style="background-image:linear-gradient(90deg,#127d78,#1fb5ad)">FDE.</span></div>
-  </section>
-
-  <!-- S6: end card -->
-  <section class="scene dark" id="s6">
-    <div class="abs center-x" id="s6-t1" style="top:740px;font-size:104px;font-weight:800;line-height:1.1">AI Agent</div>
-    <div class="abs center-x" id="s6-t2" style="top:855px;font-size:104px;font-weight:800;line-height:1.1">Sharing Session</div>
-    <div class="abs" id="s6-line" style="left:540px;top:1010px;height:4px;width:0;border-radius:2px;background:linear-gradient(90deg,#19a99d,#8ccf6e)"></div>
-    <div class="abs label center-x" id="s6-sess" style="top:1060px;font-size:26px;color:#47c1b8"></div>
-    <div class="abs center-x" id="s6-tom" style="top:1170px;font-size:140px;font-weight:800;letter-spacing:-0.01em"><span class="grad">Tomorrow.</span></div>
-    <div class="abs center-x" id="s6-sub" style="top:1385px;font-size:40px;font-weight:600"></div>
-    <div class="abs label center-x" id="s6-foot" style="top:1725px;font-size:20px;color:#5d7283">QISCUS · INTEGRATION</div>
-  </section>
-</div>
+<div id="stage"></div>
+<div id="sweep"></div>
 
 <script>
-// Config — override via URL query, e.g. index.html?session=SESSION%202%20·%20THU%2029%20OCT
+// ===== config =====
 const Q = new URLSearchParams(location.search);
-const SESSION_LABEL = Q.get("session") || "SESSION 2 · ROADMAP MENJADI FDE";
-const DURATION = 31;
+const SESSION_LABEL = Q.get("session") || "AI AGENT SHARING SESSION · SESSION 2";
 
-const $ = (id) => document.getElementById(id);
+// ===== math =====
 const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const p = (t, a, b) => cl((t - a) / (b - a));
 const eo = (x) => 1 - Math.pow(1 - x, 3);
 const eio = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
-const back = (x) => { const c = 1.6; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+const back = (x) => { const c = 1.7; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
 
-// Blur-in: fades, unblurs and lifts an element; optional blur-out at `outAt`.
-function blurIn(el, t, start, dur = 0.55, dy = 24, outAt = 1e9, outDur = 0.45) {
-  const i = eo(p(t, start, start + dur));
-  const o = eio(p(t, outAt, outAt + outDur));
-  const v = i * (1 - o);
-  el.style.opacity = v;
-  el.style.filter = `blur(${(1 - i) * 16 + o * 14}px)`;
-  el.style.transform = `translateY(${(1 - i) * dy - o * 10}px)`;
+// ===== shared line-art pieces (24-unit icons, stroked) =====
+const ICON = {
+  code: '<path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/>',
+  search: '<circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/>',
+  flag: '<path d="M6 21V4M6 4h11l-2.5 4L17 12H6"/>',
+  arrow: '<path d="M4 12h15M13 6l6 6-6 6"/>',
+  bulb: '<path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/>',
+  gear: '<circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/>',
+  shield: '<path d="M12 3l7 3v5.5c0 4.5-3 8-7 9.5-4-1.5-7-5-7-9.5V6z"/><path d="M8.8 12.2l2.2 2.2 4.4-4.6"/>',
+  cloud: '<path d="M7 18h10.5a4 4 0 0 0 .5-8 6 6 0 0 0-11.5 1.5A3.3 3.3 0 0 0 7 18z"/><path d="M12 15.5V10M9.5 12.3L12 9.8l2.5 2.5"/>',
+  network: '<circle cx="12" cy="12" r="2.2"/><circle cx="5" cy="6" r="2"/><circle cx="19" cy="6" r="2"/><circle cx="12" cy="20" r="2"/><path d="M6.6 7.3l3.8 3.2M17.4 7.3l-3.8 3.2M12 14.2v3.8"/>',
+  chat: '<path d="M4 5h16v11H9l-5 4z"/><path d="M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01"/>',
+  check: '<circle cx="12" cy="12" r="8.5"/><path d="M8 12.3l2.7 2.7L16 9.5"/>',
+  star: '<path d="M12 3.5l2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8L3.6 9.6l5.8-.8z"/>',
+};
+// icon at (x,y) with pixel size s; the icon box is centered on (x,y)
+const icon = (name, x, y, s, extra = "") =>
+  `<g transform="translate(${x - s / 2} ${y - s / 2}) scale(${s / 24})" fill="none" stroke="var(--fg)" stroke-width="${36 / s + 0.9}" stroke-linecap="round" stroke-linejoin="round" ${extra}>${ICON[name]}</g>`;
+// line-art person (FDE) standing, feet at (0,0), ~118px tall at scale 1
+const PERSON = `<g fill="none" stroke="var(--fg)" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+  <circle cx="0" cy="-98" r="15"/><path d="M-15 -100c3-14 27-14 30 0" stroke-width="6" stroke="var(--fg)"/>
+  <path d="M-20 -30v-36c0-8 6-13 13-13h14c7 0 13 5 13 13v36z"/><path d="M0 -79v12" stroke="#8ccf6e"/><rect x="-4" y="-62" width="8" height="10" rx="2" stroke="#8ccf6e"/>
+  <path d="M-10 -30v28M10 -30v28M-10 -2h-8M10 -2h8"/></g>`;
+// line-art ITA robot, base at (0,0), ~80px tall
+const ROBOT = `<g fill="none" stroke="var(--line)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M0 -78v-10"/><circle cx="0" cy="-92" r="4" fill="#8ccf6e" stroke="none"/>
+  <rect x="-24" y="-78" width="48" height="34" rx="12"/><circle cx="-9" cy="-61" r="4"/><circle cx="9" cy="-61" r="4"/>
+  <rect x="-15" y="-38" width="30" height="24" rx="9"/><circle cx="0" cy="-26" r="3" fill="var(--line)"/><path d="M-22 -30h-8M22 -30h8"/>
+  <ellipse cx="0" cy="0" rx="18" ry="4" stroke="var(--dim)"/></g>`;
+const MEDAL = `<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3">
+  <path d="M-12 -40l6 16M12 -40l-6 16" stroke="#8ccf6e"/><circle cx="0" cy="-8" r="17" stroke="#e2c15a"/>
+  <g transform="translate(-9 -17) scale(0.75)" stroke="#e2c15a" stroke-width="3">${ICON.star}</g></g>`;
+
+// ===== DOM helpers =====
+const stage = document.getElementById("stage");
+function hl(lines, top, size) {
+  return `<div class="hl" style="top:${top}px;font-size:${size}px">${lines.map((l) => `<span class="ln"><span>${l}</span></span>`).join("")}</div>`;
 }
-function typeOut(el, text, t, start, cps, cursorUntil = Infinity) {
-  const n = Math.floor(cl((t - start) * cps, 0, text.length));
-  el.textContent = t < start ? "" : text.slice(0, n);
-  const blink = Math.floor(t * 2.2) % 2 === 0;
-  el.classList.toggle("cursor", t >= start && t < cursorUntil && (n < text.length || blink));
+function hud(page, footer) {
+  return `<div class="hud top"><span><b>ROADMAP MENJADI FDE INTEGRATION</b></span><span>PAGE <b class="pg">${page}</b> / 12</span></div>
+    <div class="hud-line" style="top:136px"></div><div class="hud-line" style="top:1816px"></div>
+    <div class="hud bottom"><span>${footer}</span><span>QISCUS · INTEGRATION</span></div>`;
 }
-// Word-by-word reveal (like the reference subtitles).
-function wordsIn(el, text, t, start, per = 0.12) {
-  if (!el._w) {
-    el.innerHTML = text.split(" ").map((w) => `<span>${w}</span>`).join(" ");
-    el._w = [...el.querySelectorAll("span")];
-  }
+const SCENES = [];
+function scene(id, theme, start, end, html, update, sweepDir) {
+  stage.insertAdjacentHTML("beforeend", `<section class="scene ${theme}" id="${id}">${html}</section>`);
+  const el = document.getElementById(id);
+  // decorate declarative animations: data-draw="a,b" (stroke draw), data-pop="a" (scale in), data-in="a" (blur in)
+  el.querySelectorAll("[data-draw]").forEach((n) => { n.setAttribute("pathLength", "1"); n.style.strokeDasharray = "1 1"; });
+  el.querySelectorAll("[data-pop]").forEach((n) => { n.style.transformBox = "fill-box"; n.style.transformOrigin = "center"; });
+  SCENES.push({ id, el, start, end, update, sweepDir });
+}
+function auto(el, u) {
+  el.querySelectorAll("[data-draw]").forEach((n) => {
+    const [a, b] = n.dataset.draw.split(",").map(Number);
+    n.style.strokeDashoffset = 1 - eio(p(u, a, b));
+  });
+  el.querySelectorAll("[data-pop]").forEach((n) => {
+    const a = +n.dataset.pop, k = back(p(u, a, a + 0.45));
+    n.style.opacity = cl(k * 1.5);
+    n.style.transform = `scale(${Math.max(0, k)})`;
+  });
+  el.querySelectorAll("[data-in]").forEach((n) => {
+    const [a, dy = 22] = n.dataset.in.split(",").map(Number);
+    const k = eo(p(u, a, a + 0.5));
+    n.style.opacity = k;
+    n.style.filter = `blur(${(1 - k) * 12}px)`;
+    n.style.transform = `translateY(${(1 - k) * dy}px)`;
+  });
+  el.querySelectorAll("[data-flow]").forEach((n) => { n.style.strokeDashoffset = -u * +n.dataset.flow; });
+  // headline lines rise one after another
+  el.querySelectorAll(".hl").forEach((h) => {
+    const a = +(h.dataset.at || 0.25);
+    h.querySelectorAll(".ln > span").forEach((s, i) => {
+      const k = eo(p(u, a + i * 0.12, a + i * 0.12 + 0.55));
+      s.style.transform = `translateY(${(1 - k) * 110}%)`;
+    });
+  });
+  el.querySelectorAll(".hud-line").forEach((n) => (n.style.transform = `scaleX(${eio(p(u, 0, 0.6))})`));
+}
+// person/robot walking along an SVG path: returns {x,y}
+function along(path, f) {
+  const L = path._len || (path._len = path.getTotalLength());
+  return path.getPointAtLength(L * cl(f));
+}
+function words(el, text, u, a, per = 0.08) {
+  if (!el._w) { el.innerHTML = text.split(" ").map((w) => `<span>${w}</span>`).join(" "); el._w = [...el.children]; }
   el._w.forEach((s, i) => {
-    const v = eo(p(t, start + i * per, start + i * per + 0.35));
-    s.style.opacity = 0.15 + 0.85 * v;
-    s.style.opacity = t < start + i * per ? 0 : s.style.opacity;
-    s.style.filter = `blur(${(1 - v) * 6}px)`;
+    const k = eo(p(u, a + i * per, a + i * per + 0.35));
+    s.style.opacity = k; s.style.filter = `blur(${(1 - k) * 5}px)`;
   });
 }
-function show(scene, on) { $(scene).style.display = on ? "block" : "none"; }
-// Incoming scene is revealed by a growing circle (the reference's dot → wipe).
-function circleWipe(scene, t, start, cx, cy, pop = 0.35, grow = 0.6) {
-  const a = back(p(t, start, start + pop)) * 70;
-  const b = eio(p(t, start + pop, start + pop + grow)) * 1300;
-  $(scene).style.clipPath = `circle(${Math.max(0, a + b)}px at ${cx}px ${cy}px)`;
-}
 
-// ---------- scenes ----------
-const BUBBLE_T = [0.7, 1.35, 2.0, 2.75];
-function s1(t) {
-  blurIn($("s1-icon"), t, 0.05, 0.4, 0, 4.9);
-  blurIn($("s1-count"), t, 0.15, 0.4, 0, 4.9);
-  const n = BUBBLE_T.reduce((s, b) => s + eo(p(t, b, b + 0.35)), 0);
-  document.querySelectorAll("#s1 .bubble").forEach((el) => {
-    const i = +el.dataset.i, a = eo(p(t, BUBBLE_T[i], BUBBLE_T[i] + 0.35));
-    const y = 1100 - (n - 1 - i) * 118;
-    const dim = 1 - 0.62 * eo(p(t, 3.5, 3.9));
-    const out = 1 - eio(p(t, 4.9, 5.3));
-    el.style.top = y - 40 + "px";
-    el.style.opacity = a * dim * out;
-    el.style.transform = `scale(${0.8 + 0.2 * back(p(t, BUBBLE_T[i], BUBBLE_T[i] + 0.35))})`;
-    el.style.transformOrigin = "right center";
-    el.style.filter = `blur(${(1 - a) * 8}px)`;
+// =====================================================================
+// 01 · COVER — mountain, winding road, flag, floating icons
+// =====================================================================
+scene("s1", "dark", 0, 5.5, `
+  ${hud("01", "COVER")}
+  <div class="abs label" style="left:90px;top:250px" data-in="0.2,0">INTEGRATION · PEOPLE · 2026</div>
+  ${hl(["Jalan menjadi FDE:", "satu orang, dari", "pre-sales sampai", "support."], 300, 92)}
+  <svg class="art" width="1080" height="1920">
+    <defs>
+      <linearGradient id="mtn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#19a99d" stop-opacity=".22"/><stop offset="1" stop-color="#19a99d" stop-opacity="0"/></linearGradient>
+      <linearGradient id="gl" x1="0" x2="1"><stop offset="0" stop-color="#19a99d"/><stop offset="1" stop-color="#8ccf6e"/></linearGradient>
+      <radialGradient id="sun"><stop offset="0" stop-color="#2fb3a8" stop-opacity=".35"/><stop offset="1" stop-color="#2fb3a8" stop-opacity="0"/></radialGradient>
+      <mask id="m1arc"><path d="M230 980 Q 340 840 450 900 Q 660 760 900 860 Q 960 900 960 1010" stroke="#fff" stroke-width="8" fill="none" data-draw="1.3,2.4"/></mask>
+    </defs>
+    <circle cx="790" cy="1000" r="260" fill="url(#sun)" data-pop="0.6"/>
+    <!-- skyline -->
+    <g fill="none" stroke="var(--dim)" stroke-width="3">
+      <path d="M90 1500V1330h60v170M165 1500V1270h70v230M250 1500V1350h55v150M320 1500V1300h60v200M395 1500V1380h50v120" data-draw="0.3,1.3"/>
+      <path d="M200 1270v-30" data-draw="1.0,1.3"/>
+    </g>
+    <!-- mountain -->
+    <path d="M60 1560 C 300 1520 480 1380 620 1230 C 700 1140 750 1060 800 1040 C 860 1050 920 1110 1020 1160 L 1020 1560 Z" fill="url(#mtn)" data-pop="1.0" style="transform-origin:bottom"/>
+    <path d="M60 1560 C 300 1520 480 1380 620 1230 C 700 1140 750 1060 800 1040 C 860 1050 920 1110 1020 1160" fill="none" stroke="var(--line)" stroke-width="4" data-draw="0.2,1.5"/>
+    <!-- trees -->
+    <g fill="none" stroke="var(--dim)" stroke-width="3" stroke-linejoin="round">
+      <path d="M900 1250l-30 60h60zM900 1290l-38 70h76zM900 1360v20" data-draw="1.1,1.8"/>
+      <path d="M970 1300l-24 50h48zM970 1335l-30 56h60zM970 1391v16" data-draw="1.2,1.9"/>
+    </g>
+    <!-- winding road: outer band + dashed center -->
+    <path id="road1" d="M470 1545 C 440 1505 470 1480 520 1460 C 600 1425 545 1385 600 1340 C 670 1290 640 1250 700 1200 C 750 1150 740 1100 800 1060"
+          fill="none" stroke="var(--fg)" stroke-opacity=".9" stroke-width="16" stroke-linecap="round" data-draw="0.6,2.0"/>
+    <path d="M470 1545 C 440 1505 470 1480 520 1460 C 600 1425 545 1385 600 1340 C 670 1290 640 1250 700 1200 C 750 1150 740 1100 800 1060"
+          fill="none" stroke="var(--navy-1)" stroke-width="3" stroke-dasharray="10 12" data-flow="18" id="road1c"/>
+    <!-- summit flag -->
+    <path d="M800 1060V930" stroke="var(--fg)" stroke-width="4" data-draw="1.7,2.0"/>
+    <circle cx="800" cy="928" r="6" fill="#e2c15a" data-pop="1.9"/>
+    <path id="flag1" fill="rgba(140,207,110,.25)" stroke="#8ccf6e" stroke-width="3" stroke-linejoin="round" data-pop="2.0"/>
+    <!-- floating icons on a dashed constellation -->
+    <path d="M230 980 Q 340 840 450 900 Q 660 760 900 860 Q 960 900 960 1010" fill="none" stroke="var(--line)" stroke-width="2.5" stroke-dasharray="4 10" mask="url(#m1arc)"/>
+    <g data-pop="1.3"><rect x="180" y="930" width="100" height="100" rx="24" fill="var(--paper)" stroke="var(--line)" stroke-width="3"/>${icon("cloud", 230, 980, 52)}</g>
+    <g data-pop="1.55"><rect x="400" y="850" width="100" height="100" rx="24" fill="var(--paper)" stroke="var(--line)" stroke-width="3"/>${icon("network", 450, 900, 50)}</g>
+    <g data-pop="1.8"><rect x="850" y="810" width="100" height="100" rx="24" fill="var(--paper)" stroke="var(--line)" stroke-width="3"/>${icon("chat", 900, 860, 50)}</g>
+    <g data-pop="2.0"><rect x="910" y="960" width="100" height="100" rx="24" fill="var(--paper)" stroke="var(--line)" stroke-width="3"/>${icon("code", 960, 1010, 48)}</g>
+    <g id="walker1"><g transform="scale(.75)">${PERSON}</g><g transform="translate(58 0) scale(.6)">${ROBOT}</g></g>
+  </svg>
+  <div class="abs" id="s1sub" style="left:90px;right:90px;top:1590px;font-size:34px;line-height:1.4;color:var(--sub);font-weight:500"></div>
+`, (u, el) => {
+  const road = el.querySelector("#road1");
+  const w = along(road, 0.05 + 0.5 * eio(p(u, 2.0, 5.6)));
+  el.querySelector("#walker1").setAttribute("transform", `translate(${w.x - 20} ${w.y})`);
+  el.querySelector("#walker1").style.opacity = p(u, 1.8, 2.1);
+  // waving flag
+  const pts = [];
+  for (let i = 0; i <= 10; i++) { const x = 800 + i * 9.5; pts.push([x, 932 + Math.sin(u * 6 - i * 0.6) * 4 * (i / 10)]); }
+  const top = pts.map(([x, y]) => `${x},${y}`).join(" L");
+  const bot = pts.slice().reverse().map(([x, y]) => `${x},${y + 44}`).join(" L");
+  el.querySelector("#flag1").setAttribute("d", `M${top} L${bot} Z`);
+  words(el.querySelector("#s1sub"), "FDE memimpin ITA, ITA mengerjakan atau membantu, FDE memutuskan.", u, 2.4, 0.07);
+}, null);
+
+// =====================================================================
+// 02 · KENAPA FDE — SE / QA / PM merge into one FDE
+// =====================================================================
+const CARD = (x, role, ic, at) => `
+  <g data-pop="${at}">
+    <rect x="${x}" y="660" width="270" height="170" rx="22" fill="var(--paper)" stroke="var(--line)" stroke-width="3"/>
+    <g transform="translate(${x + 70} 805) scale(.95)">${PERSON}</g>
+    <rect x="${x + 140}" y="700" width="104" height="44" rx="22" fill="none" stroke="var(--fg)" stroke-width="3"/>
+    <text x="${x + 192}" y="731" text-anchor="middle" font-size="24" font-weight="800" fill="var(--fg)" letter-spacing="2">${role}</text>
+    <circle cx="${x + 192}" cy="785" r="24" fill="none" stroke="var(--line)" stroke-width="2.5"/>${icon(ic, x + 192, 785, 26)}
+  </g>`;
+scene("s2", "light", 5.5, 10.5, `
+  ${hud("02", "KONTEKS")}
+  <div class="abs label" style="left:90px;top:205px" data-in="0.1,0">KENAPA FDE</div>
+  ${hl(["Tiga role lama menyatu", "jadi satu FDE yang", "dipimpin ITA."], 250, 70)}
+  <svg class="art" width="1080" height="1920">
+    <defs><radialGradient id="fdeglow"><stop offset=".55" stop-color="#2fb3a8" stop-opacity=".25"/><stop offset="1" stop-color="#2fb3a8" stop-opacity="0"/></radialGradient></defs>
+    ${CARD(90, "SE", "code", 0.4)}${CARD(405, "QA", "search", 0.55)}${CARD(720, "PM", "flag", 0.7)}
+    <g fill="none" stroke="var(--line)" stroke-width="5" stroke-linecap="round">
+      <path d="M225 830 C 225 900 540 880 540 950" data-draw="1.0,1.6"/>
+      <path d="M540 830 V 950" data-draw="1.0,1.6"/>
+      <path d="M855 830 C 855 900 540 880 540 950" data-draw="1.0,1.6"/>
+    </g>
+    <g fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="3 14" stroke-linecap="round" data-flow="40" class="flowdots">
+      <path d="M225 830 C 225 900 540 880 540 950"/><path d="M540 830 V 950"/><path d="M855 830 C 855 900 540 880 540 950"/>
+    </g>
+    <g data-pop="1.55"><circle cx="540" cy="975" r="28" fill="var(--paper)" stroke="var(--line)" stroke-width="4"/>
+      <path d="M534 964l11 11-11 11" fill="none" stroke="var(--line)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <path d="M540 1003 V 1040" stroke="var(--line)" stroke-width="5" data-draw="1.7,1.9"/>
+    <circle cx="540" cy="1170" r="190" fill="url(#fdeglow)" data-pop="1.9"/>
+    <circle cx="540" cy="1170" r="125" fill="var(--paper)" stroke="var(--line)" stroke-width="5" data-draw="1.8,2.5"/>
+    <circle cx="540" cy="1170" r="140" fill="none" stroke="var(--line)" stroke-width="2" stroke-dasharray="3 9" data-flow="8"/>
+    <g data-pop="2.2"><g transform="translate(540 1240)">${PERSON}</g></g>
+    <g data-pop="2.35">${icon("star", 610, 1095, 34, 'stroke="#d9a520"')}</g>
+    <g data-pop="2.5"><g transform="translate(760 1240) scale(1.05)">${ROBOT}</g></g>
+  </svg>
+  <div class="pill" style="left:540px;top:1290px;border-color:#8ccf6e" data-in="2.4,0">FDE</div>
+  <div id="stats2"></div>
+`, (u, el) => {
+  const S = [["3 → 1", "Role SE, QA, PM menjadi satu role FDE"], ["14 → 9", "Skill standar. Skill AI digabung jadi baseline"],
+             ["2", "Pola kerja: ITA kerjakan lalu FDE review, atau ITA bantu lalu FDE putuskan"], ["0", "Skill yang murni manusia. Yang tetap manusia: keputusan dan akuntabilitas"]];
+  const box = el.querySelector("#stats2");
+  if (!box.children.length) S.forEach(([n, c], i) => box.insertAdjacentHTML("beforeend", `
+    <div class="abs" style="left:${90 + (i % 2) * 465}px;top:${1390 + Math.floor(i / 2) * 210}px;width:430px;padding-left:22px">
+      <div class="abs bar" style="left:0;top:0;width:4px;height:100%;background:var(--line);transform-origin:top"></div>
+      <div style="font-size:60px;font-weight:800;color:var(--line);letter-spacing:-0.02em">${n}</div>
+      <div style="font-size:23px;line-height:1.35;color:var(--sub);margin-top:4px">${c}</div></div>`));
+  [...box.children].forEach((c, i) => {
+    const a = 2.6 + i * 0.22, k = eo(p(u, a, a + 0.5));
+    c.style.opacity = k; c.style.transform = `translateY(${(1 - k) * 20}px)`;
+    c.querySelector(".bar").style.transform = `scaleY(${eio(p(u, a, a + 0.6))})`;
   });
-  const c = $("s1-count");
-  c.textContent = t < 0.7 ? "KENAPA FDE" : t < 2.75 ? `ROLE #${Math.min(3, 1 + Math.floor((t - 0.7) / 0.65))}` : "3 → 1";
-  blurIn($("s1-h1"), t, 3.55, 0.55, 30, 4.95);
-  blurIn($("s1-h2"), t, 3.95, 0.6, 30, 4.95);
-}
+  el.querySelector(".flowdots").style.opacity = p(u, 1.5, 1.8);
+}, "down");
 
-const LIST = [
-  ["01 · PRE-SALES", "     Discovery, scope, proposal"],
-  ["02 · DELIVERY", "     Build, tes, UAT, deploy"],
-  ["03 · SUPPORT", "     Triage, troubleshooting, perbaikan"],
-];
-function s2(t) {
-  const L = $("s2-list");
-  if (!L.children.length) {
-    LIST.forEach(([h, d]) => {
-      L.insertAdjacentHTML("beforeend", `<div class="line mono" style="font-weight:700"></div><div class="line mono"><span class="dim"></span></div>`);
-    });
+// =====================================================================
+// 03 · SIKLUS PROJECT — wavy road with three stations
+// =====================================================================
+const ROAD3 = "M60 1150 C 140 1150 150 1080 230 1080 C 310 1080 320 1150 385 1150 C 450 1150 460 1080 540 1080 C 620 1080 630 1150 695 1150 C 760 1150 770 1080 850 1080 C 930 1080 940 1150 1020 1150";
+const STATION = (x, n, ic, label, at) => `
+  <g data-pop="${at}"><circle cx="${x}" cy="880" r="82" fill="var(--paper)" stroke="var(--line)" stroke-width="4"/>
+    <circle cx="${x}" cy="880" r="96" fill="none" stroke="var(--dim)" stroke-width="2"/>${icon(ic, x, 880, 70)}
+    <circle cx="${x - 62}" cy="818" r="17" fill="#e2c15a"/><text x="${x - 62}" y="825" text-anchor="middle" font-size="19" font-weight="800" fill="#0b1d2b">${n}</text></g>
+  <path d="M${x} 1010 V 1072" stroke="var(--line)" stroke-width="3" data-draw="${at + 0.3},${at + 0.5}"/>
+  <circle cx="${x}" cy="1080" r="10" fill="var(--paper)" stroke="var(--line)" stroke-width="4" data-pop="${at + 0.45}" class="knot"/>`;
+scene("s3", "dark", 10.5, 15, `
+  ${hud("03", "PRE → DELIVERY → SUPPORT")}
+  <div class="abs label" style="left:90px;top:205px" data-in="0.1,0">SIKLUS PROJECT</div>
+  ${hl(["FDE memegang project", "dari pre-sales, delivery,", "sampai support."], 250, 70)}
+  <svg class="art" width="1080" height="1920">
+    <mask id="m3arc"><path d="M230 770 C 330 640 750 640 850 770" stroke="#fff" stroke-width="8" fill="none" data-draw="1.2,2.0"/></mask>
+    <path d="M230 770 C 330 640 750 640 850 770" fill="none" stroke="#e2c15a" stroke-width="3" stroke-dasharray="10 9" mask="url(#m3arc)"/>
+    <g data-pop="1.7"><circle cx="540" cy="672" r="26" fill="var(--paper)" stroke="var(--fg)" stroke-width="2.5"/>
+      <path d="M528 672a17 17 0 0 1 24 0M533 678a10 10 0 0 1 14 0" fill="none" stroke="var(--fg)" stroke-width="2.6" stroke-linecap="round"/><circle cx="540" cy="684" r="2.6" fill="var(--fg)"/></g>
+    ${STATION(230, 1, "bulb", "PRE-SALES", 0.5)}${STATION(540, 2, "gear", "DELIVERY", 0.7)}${STATION(850, 3, "shield", "SUPPORT", 0.9)}
+    <path id="road3" d="${ROAD3}" fill="none" stroke="var(--line)" stroke-width="34" stroke-linecap="round" stroke-opacity=".9" data-draw="0.3,1.3"/>
+    <path d="${ROAD3}" fill="none" stroke="var(--navy-1)" stroke-width="24" stroke-linecap="round" data-draw="0.3,1.3"/>
+    <path d="${ROAD3}" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="14 12" data-flow="30" class="center3"/>
+    <g id="walker3"><g transform="scale(.62)">${PERSON}</g><g transform="translate(44 0) scale(.5)">${ROBOT}</g></g>
+  </svg>
+  <div class="pill" style="left:230px;top:988px" data-in="0.8,0">PRE-SALES</div>
+  <div class="pill" style="left:540px;top:988px" data-in="1.0,0">DELIVERY</div>
+  <div class="pill" style="left:850px;top:988px" data-in="1.2,0">SUPPORT</div>
+  <div id="rows3"></div>
+`, (u, el) => {
+  const R = [["01 · PRE-SALES", "Discovery, scope, proposal", "ITA BANTU: DRAFT DARI MOM, ESTIMASI DARI DATA DELIVERY"],
+             ["02 · DELIVERY", "Build, tes, UAT, deploy", "ITA KERJAKAN: KODE, TES, PR, DOKUMENTASI"],
+             ["03 · SUPPORT", "Triage, troubleshooting, perbaikan", "ITA BANTU: ANALISA LOG, DRAFT RCA, UPDATE DOKUMEN"]];
+  const box = el.querySelector("#rows3");
+  if (!box.children.length) R.forEach(([k, h, c], i) => box.insertAdjacentHTML("beforeend", `
+    <div class="abs" style="left:90px;right:90px;top:${1260 + i * 175}px">
+      <div class="abs ln3" style="left:0;right:0;top:0;height:2px;background:var(--line);transform-origin:left"></div>
+      <div class="label" style="padding-top:18px;font-size:18px">${k}</div>
+      <div style="font-size:36px;font-weight:700;margin:6px 0 10px;color:var(--fg)">${h}</div>
+      <span class="chip">${c}</span></div>`));
+  // walker travels the road; each row lights up as the walker reaches its station
+  const f = eio(p(u, 1.3, 4.6));
+  const w = along(el.querySelector("#road3"), 0.03 + 0.94 * f);
+  el.querySelector("#walker3").setAttribute("transform", `translate(${w.x - 14} ${w.y + 6})`);
+  el.querySelector("#walker3").style.opacity = p(u, 1.2, 1.4);
+  [...box.children].forEach((r, i) => {
+    const a = 1.4 + i * 0.25, k = eo(p(u, a, a + 0.5));
+    r.style.opacity = k * (w.x > [180, 490, 800][i] ? 1 : 0.45);
+    r.style.transform = `translateX(${(1 - k) * -30}px)`;
+    r.querySelector(".ln3").style.transform = `scaleX(${eio(p(u, a, a + 0.7))})`;
+  });
+  el.querySelectorAll(".knot").forEach((k, i) => k.setAttribute("fill", w.x > [222, 532, 842][i] ? "#8ccf6e" : "var(--paper)"));
+}, "right");
+
+// =====================================================================
+// 04 · POLA KERJA FDE + ITA — window, arahkan → verifikasi → putuskan
+// =====================================================================
+const STEP = (x, ic, color, lbl, at) => `
+  <g data-pop="${at}"><circle cx="${x}" cy="1090" r="40" fill="var(--paper)" stroke="${color}" stroke-width="4"/>${icon(ic, x, 1090, 38)}</g>
+  <g data-pop="${at + 0.1}"><rect x="${x - 70}" y="1146" width="140" height="36" rx="10" fill="#0f2a3f"/>
+    <text x="${x}" y="1171" text-anchor="middle" font-size="20" font-weight="700" fill="#fff">${lbl}</text></g>`;
+scene("s4", "light", 15, 19.5, `
+  ${hud("04", "FDE + ITA")}
+  <div class="abs label" style="left:90px;top:205px" data-in="0.1,0">POLA KERJA FDE + ITA</div>
+  ${hl(["FDE tidak lagi mengerjakan", "semuanya. FDE mengarahkan,", "memverifikasi, dan", "memutuskan."], 250, 60)}
+  <svg class="art" width="1080" height="1920">
+    <rect x="230" y="590" width="620" height="390" rx="22" fill="#0f2a3f" stroke="var(--line)" stroke-width="4" data-draw="0.3,1.0"/>
+    <g data-pop="0.7"><circle cx="262" cy="618" r="7" fill="#e2c15a"/><circle cx="286" cy="618" r="7" fill="#8ccf6e"/><circle cx="310" cy="618" r="7" fill="#2fb3a8"/></g>
+    <path d="M230 640 H850" stroke="var(--line)" stroke-width="2" data-draw="0.7,1.0"/>
+    <path d="M540 660 V 960" stroke="#2fb3a8" stroke-opacity=".4" stroke-width="2" stroke-dasharray="4 8"/>
+    <g id="code4" stroke-linecap="round" stroke-width="10"></g>
+    <g id="chat4"></g>
+    <g data-pop="2.0"><circle cx="500" cy="940" r="16" fill="#8ccf6e"/><path d="M492 940l6 6 11-12" fill="none" stroke="#0f2a3f" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></g>
+    <path id="flow4" d="M150 1090 H 930" fill="none" stroke="var(--line)" stroke-width="3" stroke-dasharray="4 10" data-flow="30"/>
+    <circle cx="150" cy="1090" r="9" fill="none" stroke="var(--line)" stroke-width="3" data-pop="1.0"/>
+    ${STEP(330, "arrow", "#2fb3a8", "arahkan", 1.1)}${STEP(540, "search", "#8ccf6e", "verifikasi", 1.3)}${STEP(750, "flag", "#e2c15a", "putuskan", 1.5)}
+    <circle id="dot4" r="10" fill="#8ccf6e"/>
+    <g data-pop="1.7"><g transform="translate(905 1125) scale(.85)">${ROBOT}</g></g>
+  </svg>
+  <div id="rows4"></div>
+`, (u, el) => {
+  // code lines type in on the left, chat bubbles pop on the right
+  const cg = el.querySelector("#code4");
+  if (!cg.children.length) {
+    const L = [[60, 90, "#2fb3a8"], [80, 120, "#7aa7c7"], [80, 70, "#e2c15a"], [100, 110, "#7aa7c7"], [60, 140, "#8ccf6e"], [80, 90, "#7aa7c7"], [100, 60, "#2fb3a8"], [60, 120, "#7aa7c7"]];
+    L.forEach(([x, w, c], i) => cg.insertAdjacentHTML("beforeend", `<path d="M${260 + x - 40} ${690 + i * 32} h${w}" stroke="${c}" pathLength="1" stroke-dasharray="1 1"/>`));
+    const ch = el.querySelector("#chat4");
+    [[600, 680, 180, "#f7f9fb"], [640, 750, 180, "#2fb3a8"], [580, 830, 200, "#f7f9fb"]].forEach(([x, y, w, c], i) =>
+      ch.insertAdjacentHTML("beforeend", `<g data-pop="${0.9 + i * 0.35}" style="transform-box:fill-box;transform-origin:center"><rect x="${x}" y="${y}" width="${w}" height="50" rx="14" fill="${c}"/>
+        <path d="M${x + 22} ${y + 25} h${w - 70}" stroke="${c === "#2fb3a8" ? "#fff" : "#2fb3a8"}" stroke-width="7" stroke-linecap="round"/></g>`));
   }
-  const rows = L.children;
-  let k = 0;
-  LIST.forEach(([h, d], i) => {
-    const st = 6.0 + i * 0.55;
-    typeOut(rows[k++], h, t, st, 40, -1);
-    typeOut(rows[k++].firstChild, d, t, st + 0.2, 70, -1);
+  [...cg.children].forEach((n, i) => (n.style.strokeDashoffset = 1 - eo(p(u, 0.8 + i * 0.12, 1.0 + i * 0.12))));
+  // signal dot travels the flow: arahkan → verifikasi → putuskan
+  const f = p(u, 1.8, 3.9);
+  const d = el.querySelector("#dot4");
+  d.setAttribute("cx", 150 + 780 * eio(f)); d.setAttribute("cy", 1090);
+  d.style.opacity = f > 0 && f < 1 ? 1 : 0;
+  const R = [["1", "Arahkan", "Beri konteks, spec, dan batas ke ITA. Hasil bergantung pada kualitas arahan."],
+             ["2", "Verifikasi", "Tangkap kesalahan ITA: logika, keamanan, scope. Tanpa ini, orang tidak bisa mendeteksi AI yang salah."],
+             ["3", "Putuskan", "Keputusan akhir dan akuntabilitas ke client tetap di FDE."]];
+  const box = el.querySelector("#rows4");
+  if (!box.children.length) R.forEach(([n, h, c], i) => box.insertAdjacentHTML("beforeend", `
+    <div class="abs" style="left:90px;right:90px;top:${1250 + i * 175}px;padding-left:84px">
+      <div class="abs num" style="left:0;top:0;width:60px;height:60px;border-radius:50%;border:3px solid var(--line);display:grid;place-items:center;font-size:28px;font-weight:800;color:var(--line)">${n}</div>
+      <div style="font-size:36px;font-weight:700">${h}</div>
+      <div style="font-size:26px;line-height:1.38;color:var(--sub);margin-top:4px">${c}</div></div>`));
+  const px = 150 + 780 * eio(f);
+  [...box.children].forEach((r, i) => {
+    const a = 1.6 + i * 0.25, k = eo(p(u, a, a + 0.5));
+    const hit = px >= [330, 540, 750][i] - 5 || u > 4;
+    r.style.opacity = k * (hit ? 1 : 0.4);
+    r.style.transform = `translateY(${(1 - k) * 20}px)`;
+    const num = r.querySelector(".num");
+    num.style.background = hit ? "var(--line)" : "transparent"; num.style.color = hit ? "#fff" : "var(--line)";
   });
-  blurIn($("s2-label"), t, 5.9, 0.4, 0, 8.05);
-  const out = eio(p(t, 8.05, 8.5));
-  L.style.opacity = 1 - out; L.style.filter = `blur(${out * 12}px)`;
-  blurIn($("s2-after"), t, 8.3, 0.4, 0, 10.6, 0.3);
-  typeOut($("s2-type"), "Satu orang,", t, 8.45, 18, 9.3);
-  blurIn($("s2-type"), t, 8.45, 0.01, 0, 10.6, 0.3);
-  blurIn($("s2-teal"), t, 9.15, 0.5, 18, 10.6, 0.3);
-  blurIn($("s2-bold"), t, 9.7, 0.6, 30, 10.6, 0.3);
-}
+}, "up");
 
-const NODE_AT = [0, 0.25, 0.5, 0.75];
-function s3(t) {
-  blurIn($("s3-label"), t, 11.5, 0.4, 0, 16.1);
-  const C = 2 * Math.PI * 225;
-  const loop = eio(p(t, 11.7, 13.5));
-  const orbit = t > 13.5 ? ((t - 13.5) / 2.4) % 1 : loop;
-  $("s3-arc").setAttribute("stroke-dasharray", `${loop * C} 9999`);
-  const ang = -Math.PI / 2 + 2 * Math.PI * orbit;
-  const head = $("s3-head");
-  head.setAttribute("cx", 540 + 225 * Math.cos(ang));
-  head.setAttribute("cy", 830 + 225 * Math.sin(ang));
-  head.style.opacity = t < 11.7 ? 0 : 1;
-  NODE_AT.forEach((f, i) => {
-    // node pops when the eased arc reaches it (invert eio by bisection)
-    let lo = 0, hi = 1;
-    for (let k = 0; k < 20; k++) { const m = (lo + hi) / 2; eio(m) < f ? (lo = m) : (hi = m); }
-    const st = 11.7 + 1.8 * lo - 0.1;
-    const a = back(p(t, st, st + 0.4));
-    const n = $("n" + i);
-    n.style.opacity = cl(a);
-    n.style.transform = `scale(${0.4 + 0.6 * a})`;
-    n.style.borderColor = loop >= f && t > st ? "#45c3a5" : "#2b4b60";
-    blurIn($("l" + i), t, st + 0.2, 0.4, 0);
-    $("l" + i).style.transform = (i === 0 || i === 2 ? "translateX(-50%) " : "") + $("l" + i).style.transform;
-  });
-  const pa = back(p(t, 13.4, 13.8));
-  $("s3-person").style.opacity = cl(pa);
-  $("s3-person").style.transform = `scale(${0.5 + 0.5 * pa})`;
-  blurIn($("s3-fde"), t, 13.6, 0.4, 0);
-  blurIn($("s3-h1"), t, 13.7, 0.55, 30);
-  blurIn($("s3-h2"), t, 14.1, 0.6, 30);
-  wordsIn($("s3-sub"), "FDE tidak lagi mengerjakan semuanya.", t, 14.7, 0.13);
-  // crossfade to S4
-  const out = eio(p(t, 16.1, 16.6));
-  $("s3").style.opacity = 1 - out;
-  $("s3").style.filter = `blur(${out * 10}px)`;
-}
-
+// =====================================================================
+// 05 · STANDAR SKILL FDE — nine cards
+// =====================================================================
 const SKILLS = [
-  "AI-first workflow", "Scoping dan ekspektasi client", "Komunikasi teknis dan UAT",
-  "Integration delivery", "Troubleshooting sistem client", "Quality gate",
-  "Deploy dan operasional", "Prioritisasi, ownership, risk", "Komponen dan dokumentasi",
+  ["AI-first workflow", "Prompting, konteks, verifikasi hasil", "K", "ERROR AI LOLOS = 0"],
+  ["Scoping dan ekspektasi client", "Requirement, scope, change request", "B", "SCOPE CREEP TANPA PERSETUJUAN = 0"],
+  ["Komunikasi teknis dan UAT", "Update client, fasilitasi UAT", "B", "KOMPLAIN MISKOMUNIKASI = 0"],
+  ["Integration delivery", "Spec, arahan ke ITA, review kode", "K", "BUG LOLOS KE UAT = 0"],
+  ["Troubleshooting sistem client", "Diagnosis di sistem tanpa dokumentasi", "B", "ESKALASI TANPA DATA = 0"],
+  ["Quality gate", "Tes berbasis risiko, otomasi via ITA", "K", "COVERAGE ALUR KRITIS"],
+  ["Deploy dan operasional", "Staging, pipeline, monitoring", "B", "DEPLOY GAGAL KARENA LALAI = 0"],
+  ["Prioritisasi, ownership, risk", "Multi-project, eskalasi, owner risiko", "B", "BLOCKED >1 HARI = ESKALASI"],
+  ["Komponen dan dokumentasi", "Reusable component, dokumen, wiki", "K", "JUMLAH INTEGRASI PAKAI ULANG"],
 ];
-function s4(t) {
-  const box = $("s4-tiles");
+scene("s5", "dark", 19.5, 23.5, `
+  ${hud("05", "9 SKILL FDE")}
+  <div class="abs label" style="left:90px;top:205px" data-in="0.1,0">STANDAR SKILL FDE</div>
+  ${hl(["Sembilan skill, masing-", "masing punya pola AI", "dan ukuran output."], 250, 70)}
+  <svg class="art" width="1080" height="1920" id="grid5"></svg>
+  <div id="cards5"></div>
+`, (u, el) => {
+  const svg = el.querySelector("#grid5"), box = el.querySelector("#cards5");
   if (!box.children.length) {
-    SKILLS.forEach((name, i) => {
-      const x = 80 + (i % 3) * 315, y = 420 + Math.floor(i / 3) * 275;
+    SKILLS.forEach(([h, s, k, m], i) => {
+      const x = 90 + (i % 3) * 307, y = 560 + Math.floor(i / 3) * 400;
+      svg.insertAdjacentHTML("beforeend", `<rect x="${x}" y="${y}" width="287" height="380" rx="18" fill="rgba(16,40,58,.6)" stroke="var(--line)" stroke-opacity=".7" stroke-width="2.5" pathLength="1" stroke-dasharray="1 1" class="c5"/>`);
       box.insertAdjacentHTML("beforeend", `
-        <div class="tile" style="left:${x}px;top:${y}px">
-          <div class="num mono">${String(i + 1).padStart(2, "0")}</div>
-          <div class="name">${name}</div>
-          <svg class="meter" viewBox="0 0 84 84"><circle cx="42" cy="42" r="34" fill="none" stroke="#1d3a4f" stroke-width="6"/>
-            <circle class="arc" cx="42" cy="42" r="34" fill="none" stroke="#2fb3a8" stroke-width="6" stroke-linecap="round"
-              transform="rotate(-90 42 42)" stroke-dasharray="0 999"/></svg>
-          <div class="lvl">L0</div>
-        </div>`);
+        <div class="abs" style="left:${x + 22}px;top:${y + 22}px;width:245px;height:340px">
+          <div class="label" style="font-size:18px">${String(i + 1).padStart(2, "0")}</div>
+          <div style="font-size:28px;font-weight:700;line-height:1.2;margin-top:10px;color:#fff">${h}</div>
+          <div style="font-size:22px;line-height:1.35;color:var(--sub);margin-top:10px">${s}</div>
+          <div class="abs" style="left:0;bottom:56px"><span class="chip" style="font-size:12.5px;padding:4px 7px">${k === "K" ? "ITA KERJAKAN · FDE REVIEW" : "ITA BANTU · FDE PUTUSKAN"}</span></div>
+          <div class="abs metric" style="left:0;right:0;bottom:0;line-height:1.5">${m}</div></div>`);
     });
   }
-  blurIn($("s4-label"), t, 16.6, 0.4, 0, 21.3, 0.3);
-  const C = 2 * Math.PI * 34;
-  [...box.children].forEach((el, i) => {
-    const st = 16.7 + i * 0.11;
-    const a = eo(p(t, st, st + 0.4));
-    el.style.opacity = a * (1 - eio(p(t, 21.3, 21.6)));
-    el.style.transform = `translateY(${(1 - a) * 30}px) scale(${0.94 + 0.06 * a})`;
-    const target = i === 0 ? 3 : 2;
-    const f = eio(p(t, 17.9 + i * 0.08, 19.1 + i * 0.08)) * target;
-    const arc = el.querySelector(".arc");
-    arc.setAttribute("stroke-dasharray", `${(f / 3) * C} 999`);
-    const hot = i === 0 && f > 2.98;
-    arc.setAttribute("stroke", hot ? "#8ccf6e" : "#2fb3a8");
-    el.classList.toggle("hot", hot);
-    el.querySelector(".lvl").textContent = "L" + Math.floor(f + 0.02);
+  const c5 = svg.querySelectorAll(".c5");
+  [...box.children].forEach((c, i) => {
+    const a = 0.5 + i * 0.13, k = eo(p(u, a + 0.25, a + 0.75));
+    c5[i].style.strokeDashoffset = 1 - eio(p(u, a, a + 0.6));
+    c.style.opacity = k; c.style.transform = `translateY(${(1 - k) * 16}px)`;
   });
-  blurIn($("s4-h"), t, 19.0, 0.6, 30, 21.3, 0.3);
-  wordsIn($("s4-sub"), "Layak FDE = L2 di semua skill, plus L3 di AI-first dan dua skill lain.", t, 19.55, 0.085);
-  $("s4-sub").style.opacity = 1 - eio(p(t, 21.3, 21.6));
-  blurIn($("s4-foot"), t, 20.6, 0.4, 0, 21.3, 0.3);
-}
+  // a scan line sweeps across the grid once all cards are in
+  const s = p(u, 2.2, 3.4);
+  let scan = svg.querySelector("#scan5");
+  if (!scan) { svg.insertAdjacentHTML("beforeend", `<rect id="scan5" x="80" width="920" height="3" fill="#8ccf6e"/>`); scan = svg.querySelector("#scan5"); }
+  scan.setAttribute("y", 550 + 1200 * eio(s)); scan.style.opacity = s > 0 && s < 1 ? 0.8 : 0;
+  scan.style.filter = "drop-shadow(0 0 10px #8ccf6e)";
+}, "left");
 
-function s5(t) {
-  blurIn($("s5-label"), t, 22.2, 0.4, 0);
-  const C = 2 * Math.PI * 250;
-  $("s5-ring").setAttribute("stroke-dasharray", `${eio(p(t, 22.3, 23.1)) * C} 9999`);
-  const ph = eo(p(t, 22.4, 22.9));
-  $("photo").style.opacity = ph;
-  $("photo").style.transform = `scale(${0.85 + 0.15 * ph})`;
-  blurIn($("s5-name"), t, 23.0, 0.5, 24);
-  blurIn($("s5-role"), t, 23.3, 0.4, 0);
-  blurIn($("s5-t1"), t, 23.9, 0.5, 24);
-  blurIn($("s5-t2"), t, 24.35, 0.6, 30);
-}
+// =====================================================================
+// 06 · LEVEL L0–L3 — staircase
+// =====================================================================
+const STEPBLK = (i, at) => {
+  const x = 140 + i * 200, top = 1180 - i * 85, h = 1280 - top;
+  const dots = [0, 1, 2, 3].map((d) => `<circle cx="${x + 70 + d * 20}" cy="${top + 78}" r="6" fill="${d <= i ? "#e2c15a" : "none"}" stroke="${d <= i ? "#e2c15a" : "var(--dim)"}" stroke-width="2"/>`).join("");
+  return `<g data-pop="${at}" style="transform-origin:bottom"><rect x="${x}" y="${top}" width="190" height="${h}" rx="10" fill="${["#c9ecf2", "#a8dbe6", "#5fb6c9", "#1f5f7a"][i]}" fill-opacity=".35" stroke="var(--line)" stroke-width="3"/>
+    <text x="${x + 95}" y="${top + 56}" text-anchor="middle" font-size="40" font-weight="800" fill="var(--fg)">L${i}</text>${dots}</g>`;
+};
+scene("s6", "light", 23.5, 27.5, `
+  ${hud("06", "LEVEL L0-L3")}
+  <div class="abs label" style="left:90px;top:205px" data-in="0.1,0">CARA MENENTUKAN LAYAK FDE</div>
+  ${hl(["Layak FDE = L2 di semua", "skill, plus L3 di AI-first", "dan dua skill lain."], 250, 66)}
+  <svg class="art" width="1080" height="1920">
+    <path d="M160 1110 C 300 1060 420 1040 520 1000 C 640 950 720 900 860 790" fill="none" stroke="var(--line)" stroke-width="3" stroke-dasharray="3 9" data-flow="20"/>
+    ${[0, 1, 2, 3].map((i) => STEPBLK(i, 0.4 + i * 0.18)).join("")}
+    <path d="M120 1282 H 960" stroke="var(--dim)" stroke-width="3" data-draw="0.3,0.8"/>
+    <path d="M248 1068l12-12 12 12M248 1052l12-12 12 12M628 958l12-12 12 12M628 942l12-12 12 12" fill="none" stroke="#5fbf62" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" data-draw="1.0,1.4"/>
+    <g data-pop="1.2"><g transform="translate(805 925)">${ROBOT}</g></g>
+    <g data-pop="1.4"><g transform="translate(885 905)">${MEDAL}</g></g>
+    <g id="climber6"><g transform="scale(.8)">${PERSON}</g></g>
+    <rect id="ring6" x="535" y="1005" width="200" height="285" rx="14" fill="none" stroke="#8ccf6e" stroke-width="4" pathLength="1" stroke-dasharray="1 1"/>
+  </svg>
+  <div id="lv6"></div>
+  <div class="abs" style="left:90px;right:90px;top:1745px;font-size:22px;color:var(--sub)" data-in="2.6,0">Penilaian berdasarkan output nyata bersama ITA, bukan jumlah training atau ujian teori.</div>
+`, (u, el) => {
+  // climber hops step to step and stops at L2
+  const tops = [1180, 1095, 1010];
+  const f = cl((u - 0.9) / 0.45, 0, 2);
+  const i = Math.min(2, Math.floor(f)), fr = f - i;
+  const x0 = 235 + i * 200, y0 = tops[i];
+  const x1 = i < 2 ? x0 + 200 : x0, y1 = i < 2 ? tops[i + 1] : y0;
+  const e = eio(fr), hop = Math.sin(Math.PI * fr) * 40 * (i < 2 ? 1 : 0);
+  el.querySelector("#climber6").setAttribute("transform", `translate(${x0 + (x1 - x0) * e} ${y0 + (y1 - y0) * e - hop})`);
+  el.querySelector("#climber6").style.opacity = p(u, 0.7, 0.9);
+  el.querySelector("#ring6").style.strokeDashoffset = 1 - eio(p(u, 1.9, 2.4));
+  const L = [["L0", "Belum bisa", ""], ["L1", "Bisa dengan dibantu", "Pairing dengan mentor atau ITA"],
+             ["L2 · SYARAT LAYAK", "Mandiri bersama ITA", "Mengarahkan, memverifikasi, memutuskan tanpa dibantu"], ["L3", "Memimpin", "Memperbaiki cara kerja ITA dan mengajar orang lain"]];
+  const box = el.querySelector("#lv6");
+  if (!box.children.length) L.forEach(([k, h, c], i) => box.insertAdjacentHTML("beforeend", `
+    <div class="abs" style="left:${90 + (i % 2) * 465}px;top:${1340 + Math.floor(i / 2) * 195}px;width:435px">
+      <div class="abs ln6" style="left:0;right:0;top:0;height:2px;background:var(--line);transform-origin:left"></div>
+      <div class="label" style="padding-top:16px;font-size:18px;${i === 2 ? "color:#3f9a3a" : ""}">${k}</div>
+      <div style="font-size:32px;font-weight:700;margin-top:6px">${h}</div>
+      <div style="font-size:23px;line-height:1.35;color:var(--sub);margin-top:4px">${c}</div></div>`));
+  [...box.children].forEach((r, i) => {
+    const a = 1.3 + i * 0.2, k = eo(p(u, a, a + 0.5));
+    r.style.opacity = k; r.querySelector(".ln6").style.transform = `scaleX(${eio(p(u, a, a + 0.6))})`;
+  });
+}, "down");
 
-function s6(t) {
-  const a = eo(p(t, 26.75, 27.35));
-  $("s6-t1").style.opacity = a; $("s6-t1").style.filter = `blur(${(1 - a) * 14}px)`;
-  const b = eo(p(t, 26.9, 27.5));
-  $("s6-t2").style.opacity = b; $("s6-t2").style.filter = `blur(${(1 - b) * 14}px)`;
-  $("s6-t2").style.transform = `translateX(${(1 - b) * -60}px)`;
-  const w = eio(p(t, 27.4, 27.9)) * 560;
-  $("s6-line").style.width = w + "px"; $("s6-line").style.marginLeft = -w / 2 + "px";
-  $("s6-sess").textContent = SESSION_LABEL;
-  blurIn($("s6-sess"), t, 27.7, 0.4, 0);
-  blurIn($("s6-tom"), t, 28.1, 0.6, 30);
-  wordsIn($("s6-sub"), "Satu orang, dari pre-sales sampai support.", t, 28.75, 0.12);
-  blurIn($("s6-foot"), t, 29.5, 0.5, 0);
-}
+// =====================================================================
+// 07 · UJI KELAYAKAN — five evidence-based tests
+// =====================================================================
+const UJI = [["UJI 01", "Integrasi end-to-end", "1 project nyata: scoping sampai deploy staging bersama ITA"],
+             ["UJI 02", "Deteksi kesalahan AI", "Output ITA diselipi 5 kesalahan sengaja (logika, keamanan, scope)"],
+             ["UJI 03", "Client-facing", "Update dan 1 sesi UAT nyata atau simulasi"],
+             ["UJI 04", "Troubleshooting", "Kasus integrasi dengan dokumentasi minim"],
+             ["UJI 05", "Ownership multi-project", "2 project paralel selama 2 minggu"]];
+scene("s7", "dark", 27.5, 31.5, `
+  ${hud("07", "5 UJI")}
+  <div class="abs label" style="left:90px;top:205px" data-in="0.1,0">UJI KELAYAKAN</div>
+  ${hl(["Lima uji berbasis bukti.", "Uji deteksi kesalahan AI", "jadi penentu utama."], 250, 68)}
+  <div id="rows7"></div>
+  <svg class="art" width="1080" height="1920" id="marks7"></svg>
+`, (u, el) => {
+  const box = el.querySelector("#rows7");
+  const top = (i) => 560 + i * 225 + (i > 1 ? 70 : 0);
+  if (!box.children.length) UJI.forEach(([k, h, c], i) => box.insertAdjacentHTML("beforeend", `
+    <div class="abs" style="left:90px;right:90px;top:${top(i)}px">
+      <div class="abs ln7" style="left:0;right:0;top:0;height:2px;background:var(--line);transform-origin:left"></div>
+      <div class="label" style="padding-top:18px;font-size:18px">${k}</div>
+      <div style="font-size:38px;font-weight:700;margin-top:6px;color:#fff">${h}</div>
+      <div style="font-size:25px;line-height:1.35;color:var(--sub);margin-top:6px;max-width:780px">${c}</div></div>`));
+  [...box.children].forEach((r, i) => {
+    const a = 0.5 + i * 0.16, k = eo(p(u, a, a + 0.5));
+    const focus = 1 - 0.55 * eo(p(u, 1.7, 2.1)) * (i === 1 ? 0 : 1);
+    r.style.opacity = k * focus;
+    r.querySelector(".ln7").style.transform = `scaleX(${eio(p(u, a, a + 0.6))})`;
+    r.querySelector(".ln7").style.background = i === 1 && u > 1.8 ? "#8ccf6e" : "var(--line)";
+  });
+  // UJI 02: a scanner line passes five planted errors; four turn into catches
+  const svg = el.querySelector("#marks7");
+  if (!svg.children.length) {
+    for (let j = 0; j < 5; j++) svg.insertAdjacentHTML("beforeend", `<g class="mk" transform="translate(${150 + j * 120} 1015)" style="transform-box:fill-box;transform-origin:center">
+      <circle r="30" fill="none" stroke="#e2c15a" stroke-width="3"/><path class="x" d="M-10 -10l20 20M10 -10l-20 20" stroke="#e2c15a" stroke-width="3.5" stroke-linecap="round"/>
+      <path class="ok" d="M-12 1l8 8 15-17" fill="none" stroke="#8ccf6e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" opacity="0"/></g>`);
+    svg.insertAdjacentHTML("beforeend", `<rect id="scan7" y="975" width="4" height="80" fill="#8ccf6e" style="filter:drop-shadow(0 0 10px #8ccf6e)"/>`);
+    svg.insertAdjacentHTML("beforeend", `<text id="pass7" x="780" y="1024" font-family="DejaVu Sans Mono" font-size="18" letter-spacing="1.5" fill="#8ccf6e">LULUS: MINIMAL 4</text>
+      <text id="pass7b" x="780" y="1050" font-family="DejaVu Sans Mono" font-size="18" letter-spacing="1.5" fill="#8ccf6e">DARI 5 TERTANGKAP</text>`);
+  }
+  const sx = 110 + 620 * eio(p(u, 2.1, 3.3));
+  const scan = svg.querySelector("#scan7");
+  scan.setAttribute("x", sx); scan.style.opacity = u > 2.05 && u < 3.35 ? 1 : 0;
+  svg.querySelectorAll(".mk").forEach((m, j) => {
+    const k = back(p(u, 1.8 + j * 0.08, 2.2 + j * 0.08));
+    m.style.opacity = cl(k); m.style.transform = `scale(${Math.max(0, k)})`;
+    const caught = j !== 3 && sx > 150 + j * 120;
+    m.querySelector(".x").style.opacity = caught ? 0 : 1;
+    m.querySelector(".ok").setAttribute("opacity", caught ? 1 : 0);
+    m.querySelector("circle").setAttribute("stroke", caught ? "#8ccf6e" : "#e2c15a");
+  });
+  ["#pass7", "#pass7b"].forEach((s) => (svg.querySelector(s).style.opacity = eo(p(u, 3.2, 3.5))));
+}, "right");
 
-// Scene windows [start, end]; incoming scenes wipe in over the previous one.
+// =====================================================================
+// 08 · ROADMAP 7 MINGGU — mountain range with flags
+// =====================================================================
+const SLOPE = "M100 1150 C 300 1120 420 1080 560 1040 C 700 1000 820 960 990 900";
+const FLAGS = [[0.04, "0 Baseline"], [0.27, "1 AI-first"], [0.5, "2 Cross-skill"], [0.73, "3 Sertifikasi"], [0.97, "4 Terus naik"]];
+scene("s8", "light", 31.5, 36, `
+  ${hud("08", "7 MINGGU")}
+  <div class="abs label" style="left:90px;top:205px" data-in="0.1,0">ROADMAP MENJADI FDE</div>
+  ${hl(["Tujuh minggu dari baseline", "sampai bisa memegang", "project pre sampai support."], 250, 62)}
+  <svg class="art" width="1080" height="1920">
+    <defs><linearGradient id="hill8" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#138f87" stop-opacity=".22"/><stop offset="1" stop-color="#138f87" stop-opacity="0"/></linearGradient></defs>
+    <path d="M100 1150 L 300 900 L 380 980 L 560 760 L 680 900 L 790 700 L 880 820 L 990 660" fill="none" stroke="var(--dim)" stroke-width="3.5" stroke-linejoin="round" data-draw="0.2,1.2"/>
+    <path d="M300 900 l-24 30 M300 900 l 24 28 M560 760 l-26 32 M560 760 l26 30 M790 700 l-26 32 M790 700 l24 30 M990 660 l-24 30" stroke="var(--dim)" stroke-width="3" stroke-linecap="round" data-draw="1.0,1.3"/>
+    <path d="${SLOPE} L 990 1190 L 100 1190 Z" fill="url(#hill8)" data-pop="0.9" style="transform-origin:bottom"/>
+    <path id="slope8" d="${SLOPE}" fill="none" stroke="var(--line)" stroke-width="5" stroke-linecap="round" data-draw="0.5,1.4"/>
+    <path d="${SLOPE}" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="3 9" data-flow="20"/>
+    <g id="flags8"></g>
+    <g id="walker8"><g transform="scale(.6)">${PERSON}</g><g transform="translate(40 0) scale(.45)">${ROBOT}</g></g>
+  </svg>
+  <div id="rows8"></div>
+  <div class="abs" style="left:90px;right:90px;top:1770px;font-size:20px;color:var(--sub)" data-in="2.6,0">Durasi usulan awal. Perlu disesuaikan dengan beban project berjalan.</div>
+`, (u, el) => {
+  const slope = el.querySelector("#slope8"), fg = el.querySelector("#flags8");
+  if (!fg.children.length) FLAGS.forEach(([f, lbl], i) => {
+    const pt = along(slope, f);
+    const c = ["#2fb3a8", "#2fb3a8", "#8ccf6e", "#e2c15a", "#e2c15a"][i];
+    fg.insertAdjacentHTML("beforeend", i === 4
+      ? `<g class="fl"><g transform="translate(${pt.x} ${pt.y - 8})">${MEDAL}</g><rect x="${pt.x - 74}" y="${pt.y - 120}" width="148" height="36" rx="18" fill="#fff" stroke="var(--dim)"/><text x="${pt.x}" y="${pt.y - 96}" text-anchor="middle" font-size="18" font-weight="700" fill="#0f2a3f">${lbl}</text></g>`
+      : `<g class="fl"><path d="M${pt.x} ${pt.y} v-70" stroke="#0f2a3f" stroke-width="3"/><path d="M${pt.x} ${pt.y - 70} h34 l-8 12 8 12 h-34z" fill="${c}"/>
+         <rect x="${pt.x - 70}" y="${pt.y - 122}" width="140" height="36" rx="18" fill="#fff" stroke="var(--dim)"/><text x="${pt.x}" y="${pt.y - 98}" text-anchor="middle" font-size="18" font-weight="700" fill="#0f2a3f">${lbl}</text></g>`);
+  });
+  const wf = 0.02 + 0.95 * eio(p(u, 1.3, 4.3));
+  const w = along(slope, wf);
+  el.querySelector("#walker8").setAttribute("transform", `translate(${w.x - 12} ${w.y + 4})`);
+  el.querySelector("#walker8").style.opacity = p(u, 1.2, 1.4);
+  fg.querySelectorAll(".fl").forEach((g, i) => {
+    const k = eo(p(u, 1.2 + i * 0.1, 1.6 + i * 0.1));
+    g.style.opacity = k * (wf >= FLAGS[i][0] - 0.01 ? 1 : 0.45);
+  });
+  const R = [["FASE 0 · 1 MGG", "Baseline", "Nilai 9 skill per orang (L0-L3). Peta gap dari role lama."],
+             ["FASE 1 · 2 MGG", "AI-first · Delivery", "Build, tes, dokumentasi dengan ITA di task nyata. Mulai modul A dan C."],
+             ["FASE 2 · 2 MGG", "Cross-skill · Pre + Support", "Scoping, proposal, UAT, troubleshooting. Mantan QA/PM belajar build dan deploy."],
+             ["FASE 3 · 2 MGG", "Sertifikasi", "5 uji di project nyata, pre sampai support. Reviewer lead dan People."],
+             ["FASE 4 · TERUS", "Naik ke L3", "ITA lapor metrik mingguan per FDE. Perbaiki skill ITA bersama."]];
+  const box = el.querySelector("#rows8");
+  if (!box.children.length) R.forEach(([k, h, c], i) => box.insertAdjacentHTML("beforeend", `
+    <div class="abs" style="left:90px;right:90px;top:${1225 + i * 107}px;display:flex;gap:24px">
+      <div class="abs ln8" style="left:0;right:0;top:0;height:1.5px;background:var(--line);transform-origin:left"></div>
+      <div class="label" style="padding-top:16px;font-size:17px;width:200px;flex:none">${k}</div>
+      <div style="padding-top:10px"><div style="font-size:27px;font-weight:700">${h}</div>
+      <div style="font-size:20px;line-height:1.3;color:var(--sub);margin-top:2px">${c}</div></div></div>`));
+  [...box.children].forEach((r, i) => {
+    const a = 1.3 + i * 0.6, k = eo(p(u, a - 0.3, a + 0.2));
+    r.style.opacity = k * (wf >= FLAGS[i][0] - 0.01 ? 1 : 0.4);
+    r.querySelector(".ln8").style.transform = `scaleX(${eio(p(u, a - 0.3, a + 0.3))})`;
+  });
+}, "left");
+
+// =====================================================================
+// SPEAKER — photo node on an orbit of the cover icons
+// =====================================================================
+scene("s9", "dark", 36, 40, `
+  <div class="abs label" style="left:90px;top:300px" data-in="0.2,0">SESSION 2 · SPEAKER</div>
+  <svg class="art" width="1080" height="1920">
+    <defs><clipPath id="ph"><circle cx="540" cy="820" r="210"/></clipPath>
+      <linearGradient id="gl9" x1="0" x2="1"><stop offset="0" stop-color="#19a99d"/><stop offset="1" stop-color="#8ccf6e"/></linearGradient></defs>
+    <circle cx="540" cy="820" r="320" fill="none" stroke="var(--line)" stroke-width="2.5" stroke-dasharray="4 12" data-flow="10"/>
+    <circle cx="540" cy="820" r="228" fill="none" stroke="url(#gl9)" stroke-width="6" stroke-linecap="round" transform="rotate(-90 540 820)" data-draw="0.3,1.2"/>
+    <image href="assets/speaker.jpg" x="330" y="610" width="420" height="420" clip-path="url(#ph)" preserveAspectRatio="xMidYMid slice" id="photo9"/>
+    <g id="orbit9"></g>
+  </svg>
+  <div class="abs" style="left:90px;top:1220px;font-size:104px;font-weight:800;letter-spacing:-0.025em" data-in="1.0,30">Ashari Juang</div>
+  <div class="abs label" style="left:90px;top:1360px;font-size:24px" data-in="1.3,0">HEAD OF ENGINEERING</div>
+  <div class="abs" id="s9line" style="left:90px;top:1430px;width:900px;height:2px;background:linear-gradient(90deg,#19a99d,#8ccf6e);transform-origin:left"></div>
+  <div class="abs" id="s9t" style="left:90px;right:90px;top:1470px;font-size:40px;line-height:1.35;font-weight:600"></div>
+`, (u, el) => {
+  const ph = eo(p(u, 0.5, 1.0));
+  const img = el.querySelector("#photo9");
+  img.style.opacity = ph; img.style.transformOrigin = "540px 820px"; img.style.transform = `scale(${0.9 + 0.1 * ph})`;
+  const og = el.querySelector("#orbit9");
+  if (!og.children.length) ["cloud", "network", "chat", "code"].forEach((n, i) =>
+    og.insertAdjacentHTML("beforeend", `<g class="o9"><rect x="-44" y="-44" width="88" height="88" rx="22" fill="var(--paper)" stroke="var(--line)" stroke-width="3"/>${icon(n, 0, 0, 44)}</g>`));
+  og.querySelectorAll(".o9").forEach((g, i) => {
+    const a = -2.3 + i * (Math.PI / 2) + u * 0.25;
+    const k = back(p(u, 0.6 + i * 0.15, 1.0 + i * 0.15));
+    g.setAttribute("transform", `translate(${540 + 320 * Math.cos(a)} ${820 + 320 * Math.sin(a)}) scale(${Math.max(0, k)})`);
+  });
+  el.querySelector("#s9line").style.transform = `scaleX(${eio(p(u, 1.5, 2.1))})`;
+  words(el.querySelector("#s9t"), "Jalan menjadi FDE: satu orang, dari pre-sales sampai support.", u, 1.9, 0.08);
+}, "up");
+
+// =====================================================================
+// END — back to the summit
+// =====================================================================
+scene("s10", "light", 40, 45, `
+  ${hud("12", "SESSION 2")}
+  <svg class="art" width="1080" height="1920">
+    <path d="M90 1060 C 300 1040 420 960 520 860 C 580 800 620 760 660 750 C 720 760 820 840 990 880" fill="none" stroke="var(--line)" stroke-width="4" data-draw="0.1,1.0"/>
+    <path id="road10" d="M300 1060 C 380 1020 440 1000 470 960 C 510 900 600 880 620 830 C 640 790 650 770 660 752" fill="none" stroke="#0f2a3f" stroke-width="12" stroke-linecap="round" data-draw="0.4,1.2"/>
+    <path d="M660 752V620" stroke="#0f2a3f" stroke-width="4" data-draw="1.1,1.4"/>
+    <path id="flag10" fill="rgba(140,207,110,.3)" stroke="#3f9a3a" stroke-width="3" data-pop="1.35"/>
+  </svg>
+  <div class="abs label" style="left:90px;top:1150px" data-in="0.6,0" id="s10lab"></div>
+  ${hl(["Roadmap Menjadi", "FDE Integration"], 1200, 100).replace('class="hl"', 'class="hl" data-at="0.8"')}
+  <div class="abs" style="left:90px;top:1440px;width:560px;height:4px;border-radius:2px;background:linear-gradient(90deg,#19a99d,#8ccf6e);transform-origin:left" id="s10line"></div>
+  <div class="abs" id="s10t" style="left:90px;right:90px;top:1490px;font-size:38px;line-height:1.38;font-weight:500;color:var(--sub)"></div>
+`, (u, el) => {
+  el.querySelector("#s10lab").textContent = SESSION_LABEL;
+  el.querySelector("#s10line").style.transform = `scaleX(${eio(p(u, 1.4, 2.0))})`;
+  words(el.querySelector("#s10t"), "Standar skill, cara menilai kelayakan, program 7 minggu, dan bahan belajar.", u, 1.8, 0.08);
+  const pts = [];
+  for (let i = 0; i <= 10; i++) pts.push([660 + i * 9.5, 625 + Math.sin(u * 6 - i * 0.6) * 4 * (i / 10)]);
+  el.querySelector("#flag10").setAttribute("d", `M${pts.map(([x, y]) => `${x},${y}`).join(" L")} L${pts.reverse().map(([x, y]) => `${x},${y + 44}`).join(" L")} Z`);
+}, "down");
+
+const DURATION = 45;
+
+// ===== render: each scene sweeps in over the previous one with a glowing line =====
+const SWEEP = 0.6;
+const sweepEl = document.getElementById("sweep");
 function render(t) {
-  show("s1", t < 5.9);
-  show("s2", t >= 5.1 && t < 11.4);
-  show("s3", t >= 10.75 && t < 16.6);
-  show("s4", t >= 16.1 && t < 22.2);
-  show("s5", t >= 21.55 && t < 26.6);
-  show("s6", t >= 25.95);
-  circleWipe("s2", t, 5.1, 540, 960);
-  circleWipe("s3", t, 10.75, 540, 760);
-  $("s4").style.clipPath = "none";
-  circleWipe("s5", t, 21.55, 540, 1000);
-  circleWipe("s6", t, 25.95, 540, 1700);
-  s1(t); s2(t); s3(t); s4(t); s5(t); s6(t);
+  sweepEl.style.display = "none";
+  SCENES.forEach((s, i) => {
+    const next = SCENES[i + 1];
+    const visible = t >= s.start - (i ? SWEEP / 2 : 0) && t < (next ? next.start + SWEEP / 2 : Infinity);
+    s.el.style.display = visible ? "block" : "none";
+    if (!visible) return;
+    const u = t - s.start;
+    if (i && s.sweepDir && u < SWEEP / 2) {
+      const k = eio(p(t, s.start - SWEEP / 2, s.start + SWEEP / 2));
+      const r = (1 - k) * 100;
+      const clip = { down: `inset(0 0 ${r}% 0)`, up: `inset(${r}% 0 0 0)`, right: `inset(0 ${r}% 0 0)`, left: `inset(0 0 0 ${r}%)` }[s.sweepDir];
+      s.el.style.clipPath = clip;
+      const v = s.sweepDir === "down" || s.sweepDir === "up";
+      const pos = s.sweepDir === "down" || s.sweepDir === "right" ? k : 1 - k;
+      Object.assign(sweepEl.style, v
+        ? { display: "block", left: "0px", width: "1080px", height: "4px", top: pos * 1920 - 2 + "px" }
+        : { display: "block", top: "0px", height: "1920px", width: "4px", left: pos * 1080 - 2 + "px" });
+    } else s.el.style.clipPath = "none";
+    s.update(u, s.el);
+    auto(s.el, u);
+  });
 }
 window.render = render;
 window.DURATION = DURATION;
 
-// Live preview when opened directly in a browser (no ?frame mode).
 if (!Q.has("static")) {
   const t0 = performance.now();
   (function loop() { render(((performance.now() - t0) / 1000) % DURATION); requestAnimationFrame(loop); })();
