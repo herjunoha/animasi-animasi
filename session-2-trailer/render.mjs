@@ -1,8 +1,8 @@
 // Renders index.html frame-by-frame with Playwright and encodes an MP4 via ffmpeg.
 //
-//   node render.mjs                      -> out/session2-trailer-30s.mp4 (silent)
+//   node render.mjs                      -> out/session2-trailer.mp4 (silent)
 //   node render.mjs --bgm path/to/bgm.m4a [--bgm-start 12]
-//                                        -> also out/session2-trailer-30s-music.mp4
+//                                        -> also out/session2-trailer-music.mp4
 //   node render.mjs --session "SESSION 2 · THU 29 OCT"   (end-card label)
 //   node render.mjs --stills             -> out/stills/*.png at key moments only
 //   node render.mjs --mux-only --bgm bgm.mp3 [--bgm-gain -2]
@@ -60,7 +60,7 @@ if (args.includes("--stills")) {
   process.exit(0);
 }
 
-const silent = path.join(outDir, "session2-trailer-30s.mp4");
+const silent = path.join(outDir, "session2-trailer.mp4");
 if (!args.includes("--mux-only")) {
 const ff = spawn("ffmpeg", [
   "-y", "-v", "error", "-f", "image2pipe", "-framerate", String(FPS), "-i", "-",
@@ -83,7 +83,7 @@ const bgm = opt("--bgm");
 if (bgm) {
   const start = opt("--bgm-start", "0");
   const gain = opt("--bgm-gain", "0");
-  const withMusic = path.join(outDir, "session2-trailer-30s-music.mp4");
+  const withMusic = path.join(outDir, "session2-trailer-music.mp4");
   execFileSync("ffmpeg", [
     "-y", "-v", "error", "-i", silent, "-ss", start, "-i", bgm,
     "-filter_complex", `[1:a]atrim=0:${duration},asetpts=N/SR/TB,volume=${gain}dB,afade=t=in:d=0.6,afade=t=out:st=${duration - 2}:d=2,aresample=48000[a]`,

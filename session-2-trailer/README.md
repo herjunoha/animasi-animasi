@@ -21,8 +21,8 @@ Teksnya verbatim dari deck. Transisi pakai sweep garis, header/footer ala deck (
 ## Render
 
 ```bash
-node render.mjs                                    # out/session2-trailer-30s.mp4 (tanpa audio)
-node render.mjs --bgm bgm.m4a --bgm-start 0        # + out/session2-trailer-30s-music.mp4
+node render.mjs                                    # out/session2-trailer.mp4 (tanpa audio)
+node render.mjs --bgm bgm.m4a --bgm-start 0        # + out/session2-trailer-music.mp4
 node render.mjs --session "SESSION 2 · THU 29 OCT" # ganti label di end card
 node render.mjs --stills                           # cuma PNG di momen-momen kunci
 node render.mjs --mux-only --bgm assets/bgm-mountain-trials.mp3 --bgm-gain -2   # tambah musik tanpa render ulang
