@@ -1,0 +1,388 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Session 2 Trailer</title>
+<style>
+  :root {
+    --navy-0: #081622; --navy-1: #0b1d2b; --navy-2: #10283a;
+    --light-0: #f7f8fa; --light-1: #e9eef3; --light-2: #d9e1e9;
+    --ink: #0f1a2a; --teal: #1aa6ad; --teal-ink: #138f87; --green: #8ccf6e;
+    --muted-dark: #6f8394; --muted-light: #8a97a6;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--navy-0); }
+  body { font-family: "Inter", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  #stage { position: relative; width: 1080px; height: 1920px; overflow: hidden; }
+  .scene { position: absolute; inset: 0; display: none; }
+  .dark { background: radial-gradient(ellipse 80% 60% at 50% 45%, var(--navy-2) 0%, var(--navy-1) 55%, var(--navy-0) 100%); color: #fff; }
+  .light { background: radial-gradient(ellipse 80% 60% at 50% 45%, var(--light-0) 0%, var(--light-1) 55%, var(--light-2) 100%); color: var(--ink); }
+  .abs { position: absolute; }
+  .label { font-size: 22px; font-weight: 600; letter-spacing: 0.24em; text-transform: uppercase; }
+  .mono { font-family: "DejaVu Sans Mono", monospace; }
+  .grad { background: linear-gradient(90deg, #19a99d 0%, #7cc576 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .center-x { left: 0; right: 0; text-align: center; }
+  .cursor::after { content: "|"; font-weight: 300; margin-left: 2px; }
+
+  /* S1 — bubbles */
+  .bubble { position: absolute; right: 140px; padding: 14px 26px; border-radius: 14px; font-size: 40px; font-weight: 600;
+            background: var(--teal); color: #052b33; white-space: nowrap; }
+  .bubble.final { background: var(--green); color: #18300f; }
+
+  /* S2 — mono list */
+  .line { font-size: 31px; line-height: 64px; color: #2b3a4a; white-space: pre; }
+  .line .dim { color: var(--muted-light); }
+
+  /* S3 — loop */
+  .node { position: absolute; width: 104px; height: 104px; margin: -52px 0 0 -52px; border-radius: 50%;
+          background: #0c2232; border: 3px solid #2b8f93; display: grid; place-items: center; }
+  .node svg { width: 50px; height: 50px; }
+  .nlabel { position: absolute; font-size: 20px; letter-spacing: 0.2em; font-weight: 600; color: #8aa0b0; white-space: nowrap; }
+
+  /* S4 — skill tiles */
+  .tile { position: absolute; width: 290px; height: 250px; border-radius: 16px; border: 2px solid #23415a;
+          background: rgba(16, 40, 58, 0.75); padding: 20px 20px; }
+  .tile .num { font-size: 20px; color: #47c1b8; letter-spacing: 0.1em; }
+  .tile .name { margin-top: 8px; font-size: 24px; font-weight: 600; line-height: 1.25; color: #e8f0f5; }
+  .tile .meter { position: absolute; left: 20px; bottom: 20px; width: 84px; height: 84px; }
+  .tile .lvl { position: absolute; left: 20px; bottom: 20px; width: 84px; height: 84px; display: grid; place-items: center;
+               font-size: 24px; font-weight: 700; color: #9fe3dc; }
+  .tile.hot { border-color: var(--green); box-shadow: 0 0 40px rgba(140, 207, 110, 0.25); }
+  .tile.hot .lvl { color: var(--green); }
+
+  /* S5 — speaker */
+  #photo { position: absolute; left: 540px; top: 780px; width: 470px; height: 470px; margin: -235px 0 0 -235px;
+           border-radius: 50%; background: url(assets/speaker.jpg) center/cover; }
+</style>
+</head>
+<body>
+<div id="stage">
+
+  <!-- S1: tiga role lama -->
+  <section class="scene dark" id="s1">
+    <svg class="abs" id="s1-icon" style="left:150px;top:395px" width="64" height="64" viewBox="0 0 64 64" fill="none" stroke="#c9d6df" stroke-width="3">
+      <circle cx="22" cy="20" r="8"/><path d="M8 50c0-9 6-15 14-15s14 6 14 15"/>
+      <circle cx="44" cy="22" r="6"/><path d="M38 38c2-1 4-2 6-2 7 0 12 5 12 13"/>
+    </svg>
+    <div class="abs label mono" id="s1-count" style="right:140px;top:412px;font-size:21px;color:#47c1b8">KENAPA FDE</div>
+    <div class="bubble" data-i="0">SE</div>
+    <div class="bubble" data-i="1">QA</div>
+    <div class="bubble" data-i="2">PM</div>
+    <div class="bubble final" data-i="3">3 → 1</div>
+    <div class="abs center-x" id="s1-h1" style="top:1330px;font-size:76px;font-weight:800;letter-spacing:-0.01em">Tiga role lama</div>
+    <div class="abs center-x" id="s1-h2" style="top:1425px;font-size:76px;font-weight:800;letter-spacing:-0.01em"><span class="grad">menyatu jadi satu FDE.</span></div>
+  </section>
+
+  <!-- S2: siklus project -->
+  <section class="scene light" id="s2">
+    <div class="abs label mono" id="s2-label" style="left:150px;top:455px;font-size:20px;color:var(--muted-light)">SIKLUS PROJECT</div>
+    <div class="abs" id="s2-list" style="left:150px;top:520px"></div>
+    <div class="abs label mono center-x" id="s2-after" style="top:820px;font-size:20px;color:var(--teal-ink)">SATU ORANG</div>
+    <div class="abs center-x" id="s2-type" style="top:880px;font-size:62px;font-weight:700"></div>
+    <div class="abs center-x" id="s2-teal" style="top:972px;font-size:52px;font-weight:800;color:var(--teal-ink)">dari pre-sales sampai support.</div>
+    <div class="abs center-x" id="s2-bold" style="top:1230px;font-size:84px;font-weight:800;letter-spacing:-0.01em">FDE memegang project.</div>
+  </section>
+
+  <!-- S3: pola kerja FDE + ITA -->
+  <section class="scene dark" id="s3">
+    <div class="abs label mono center-x" id="s3-label" style="top:400px;font-size:20px;color:#47c1b8">POLA KERJA FDE + ITA</div>
+    <svg class="abs" id="s3-ring" style="left:0;top:0" width="1080" height="1920">
+      <defs>
+        <linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#19a99d"/><stop offset="1" stop-color="#8ccf6e"/>
+        </linearGradient>
+        <radialGradient id="glow"><stop offset="0" stop-color="#e9fff2" stop-opacity="1"/><stop offset="0.35" stop-color="#9ff0c8" stop-opacity="0.6"/><stop offset="1" stop-color="#9ff0c8" stop-opacity="0"/></radialGradient>
+      </defs>
+      <circle cx="540" cy="830" r="225" fill="none" stroke="#1d3a4f" stroke-width="3"/>
+      <circle id="s3-arc" cx="540" cy="830" r="225" fill="none" stroke="url(#ringGrad)" stroke-width="5"
+              stroke-linecap="round" transform="rotate(-90 540 830)" stroke-dasharray="0 9999"/>
+      <circle id="s3-head" cx="540" cy="605" r="26" fill="url(#glow)"/>
+    </svg>
+    <div class="node" id="n0" style="left:540px;top:605px"><svg viewBox="0 0 24 24" fill="none" stroke="#e6f2f5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13 6l6 6-6 6"/></svg></div>
+    <div class="node" id="n1" style="left:765px;top:830px"><svg viewBox="0 0 24 24" fill="none" stroke="#e6f2f5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg></div>
+    <div class="node" id="n2" style="left:540px;top:1055px"><svg viewBox="0 0 24 24" fill="none" stroke="#8ccf6e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M8 12.3l2.7 2.7L16 9.5"/></svg></div>
+    <div class="node" id="n3" style="left:315px;top:830px"><svg viewBox="0 0 24 24" fill="none" stroke="#e6f2f5" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4M6 4h11l-2.5 4L17 12H6"/></svg></div>
+    <div class="nlabel" id="l0" style="left:540px;top:525px;transform:translateX(-50%)">ARAHKAN</div>
+    <div class="nlabel" id="l1" style="left:838px;top:818px">ITA</div>
+    <div class="nlabel" id="l2" style="left:540px;top:1122px;transform:translateX(-50%)">VERIFIKASI</div>
+    <div class="nlabel" id="l3" style="right:838px;top:818px">PUTUSKAN</div>
+    <svg class="abs" id="s3-person" style="left:490px;top:780px" width="100" height="100" viewBox="0 0 24 24" fill="none" stroke="#8ccf6e" stroke-width="1.4" stroke-linecap="round">
+      <circle cx="12" cy="8" r="3.6"/><path d="M5 20c0-4 3.1-6.5 7-6.5s7 2.5 7 6.5"/>
+    </svg>
+    <div class="abs label mono center-x" id="s3-fde" style="top:885px;font-size:18px;color:#8ccf6e">FDE</div>
+    <div class="abs center-x" id="s3-h1" style="top:1250px;font-size:72px;font-weight:800">ITA mengerjakan,</div>
+    <div class="abs center-x" id="s3-h2" style="top:1340px;font-size:72px;font-weight:800"><span class="grad">FDE memutuskan.</span></div>
+    <div class="abs center-x" id="s3-sub" style="top:1462px;font-size:38px;font-weight:500;color:#e6eef3"></div>
+  </section>
+
+  <!-- S4: sembilan skill -->
+  <section class="scene dark" id="s4">
+    <div class="abs label mono center-x" id="s4-label" style="top:330px;font-size:20px;color:#47c1b8">STANDAR SKILL FDE</div>
+    <div id="s4-tiles"></div>
+    <div class="abs center-x" id="s4-h" style="top:1290px;font-size:96px;font-weight:800;letter-spacing:-0.01em"><span class="grad">Sembilan skill.</span></div>
+    <div class="abs" id="s4-sub" style="left:110px;right:110px;top:1430px;text-align:center;font-size:38px;font-weight:500;line-height:1.4;color:#e6eef3"></div>
+    <div class="abs label mono center-x" id="s4-foot" style="top:1600px;font-size:20px;color:#6f8394">PROGRAM 7 MINGGU · LIMA UJI BERBASIS BUKTI</div>
+  </section>
+
+  <!-- S5: speaker -->
+  <section class="scene light" id="s5">
+    <div class="abs label center-x" id="s5-label" style="top:385px;font-size:22px;color:var(--teal-ink)">SESSION 2 · SPEAKER</div>
+    <svg class="abs" style="left:0;top:0" width="1080" height="1920">
+      <circle id="s5-ring" cx="540" cy="780" r="250" fill="none" stroke="#1a8a85" stroke-width="7" stroke-linecap="round"
+              transform="rotate(-90 540 780)" stroke-dasharray="0 9999"/>
+    </svg>
+    <div id="photo"></div>
+    <div class="abs center-x" id="s5-name" style="top:1085px;font-size:84px;font-weight:800;letter-spacing:-0.01em">Ashari Juang</div>
+    <div class="abs label center-x" id="s5-role" style="top:1200px;font-size:24px;color:var(--teal-ink)">HEAD OF ENGINEERING</div>
+    <div class="abs center-x" id="s5-t1" style="top:1350px;font-size:66px;font-weight:800">Jalan menjadi</div>
+    <div class="abs center-x" id="s5-t2" style="top:1430px;font-size:110px;font-weight:800;letter-spacing:-0.01em"><span class="grad" style="background-image:linear-gradient(90deg,#127d78,#1fb5ad)">FDE.</span></div>
+  </section>
+
+  <!-- S6: end card -->
+  <section class="scene dark" id="s6">
+    <div class="abs center-x" id="s6-t1" style="top:740px;font-size:104px;font-weight:800;line-height:1.1">AI Agent</div>
+    <div class="abs center-x" id="s6-t2" style="top:855px;font-size:104px;font-weight:800;line-height:1.1">Sharing Session</div>
+    <div class="abs" id="s6-line" style="left:540px;top:1010px;height:4px;width:0;border-radius:2px;background:linear-gradient(90deg,#19a99d,#8ccf6e)"></div>
+    <div class="abs label center-x" id="s6-sess" style="top:1060px;font-size:26px;color:#47c1b8"></div>
+    <div class="abs center-x" id="s6-tom" style="top:1170px;font-size:140px;font-weight:800;letter-spacing:-0.01em"><span class="grad">Tomorrow.</span></div>
+    <div class="abs center-x" id="s6-sub" style="top:1385px;font-size:40px;font-weight:600"></div>
+    <div class="abs label center-x" id="s6-foot" style="top:1725px;font-size:20px;color:#5d7283">QISCUS · INTEGRATION</div>
+  </section>
+</div>
+
+<script>
+// Config — override via URL query, e.g. index.html?session=SESSION%202%20·%20THU%2029%20OCT
+const Q = new URLSearchParams(location.search);
+const SESSION_LABEL = Q.get("session") || "SESSION 2 · ROADMAP MENJADI FDE";
+const DURATION = 31;
+
+const $ = (id) => document.getElementById(id);
+const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const p = (t, a, b) => cl((t - a) / (b - a));
+const eo = (x) => 1 - Math.pow(1 - x, 3);
+const eio = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+const back = (x) => { const c = 1.6; return 1 + (c + 1) * Math.pow(x - 1, 3) + c * Math.pow(x - 1, 2); };
+
+// Blur-in: fades, unblurs and lifts an element; optional blur-out at `outAt`.
+function blurIn(el, t, start, dur = 0.55, dy = 24, outAt = 1e9, outDur = 0.45) {
+  const i = eo(p(t, start, start + dur));
+  const o = eio(p(t, outAt, outAt + outDur));
+  const v = i * (1 - o);
+  el.style.opacity = v;
+  el.style.filter = `blur(${(1 - i) * 16 + o * 14}px)`;
+  el.style.transform = `translateY(${(1 - i) * dy - o * 10}px)`;
+}
+function typeOut(el, text, t, start, cps, cursorUntil = Infinity) {
+  const n = Math.floor(cl((t - start) * cps, 0, text.length));
+  el.textContent = t < start ? "" : text.slice(0, n);
+  const blink = Math.floor(t * 2.2) % 2 === 0;
+  el.classList.toggle("cursor", t >= start && t < cursorUntil && (n < text.length || blink));
+}
+// Word-by-word reveal (like the reference subtitles).
+function wordsIn(el, text, t, start, per = 0.12) {
+  if (!el._w) {
+    el.innerHTML = text.split(" ").map((w) => `<span>${w}</span>`).join(" ");
+    el._w = [...el.querySelectorAll("span")];
+  }
+  el._w.forEach((s, i) => {
+    const v = eo(p(t, start + i * per, start + i * per + 0.35));
+    s.style.opacity = 0.15 + 0.85 * v;
+    s.style.opacity = t < start + i * per ? 0 : s.style.opacity;
+    s.style.filter = `blur(${(1 - v) * 6}px)`;
+  });
+}
+function show(scene, on) { $(scene).style.display = on ? "block" : "none"; }
+// Incoming scene is revealed by a growing circle (the reference's dot → wipe).
+function circleWipe(scene, t, start, cx, cy, pop = 0.35, grow = 0.6) {
+  const a = back(p(t, start, start + pop)) * 70;
+  const b = eio(p(t, start + pop, start + pop + grow)) * 1300;
+  $(scene).style.clipPath = `circle(${Math.max(0, a + b)}px at ${cx}px ${cy}px)`;
+}
+
+// ---------- scenes ----------
+const BUBBLE_T = [0.7, 1.35, 2.0, 2.75];
+function s1(t) {
+  blurIn($("s1-icon"), t, 0.05, 0.4, 0, 4.9);
+  blurIn($("s1-count"), t, 0.15, 0.4, 0, 4.9);
+  const n = BUBBLE_T.reduce((s, b) => s + eo(p(t, b, b + 0.35)), 0);
+  document.querySelectorAll("#s1 .bubble").forEach((el) => {
+    const i = +el.dataset.i, a = eo(p(t, BUBBLE_T[i], BUBBLE_T[i] + 0.35));
+    const y = 1100 - (n - 1 - i) * 118;
+    const dim = 1 - 0.62 * eo(p(t, 3.5, 3.9));
+    const out = 1 - eio(p(t, 4.9, 5.3));
+    el.style.top = y - 40 + "px";
+    el.style.opacity = a * dim * out;
+    el.style.transform = `scale(${0.8 + 0.2 * back(p(t, BUBBLE_T[i], BUBBLE_T[i] + 0.35))})`;
+    el.style.transformOrigin = "right center";
+    el.style.filter = `blur(${(1 - a) * 8}px)`;
+  });
+  const c = $("s1-count");
+  c.textContent = t < 0.7 ? "KENAPA FDE" : t < 2.75 ? `ROLE #${Math.min(3, 1 + Math.floor((t - 0.7) / 0.65))}` : "3 → 1";
+  blurIn($("s1-h1"), t, 3.55, 0.55, 30, 4.95);
+  blurIn($("s1-h2"), t, 3.95, 0.6, 30, 4.95);
+}
+
+const LIST = [
+  ["01 · PRE-SALES", "     Discovery, scope, proposal"],
+  ["02 · DELIVERY", "     Build, tes, UAT, deploy"],
+  ["03 · SUPPORT", "     Triage, troubleshooting, perbaikan"],
+];
+function s2(t) {
+  const L = $("s2-list");
+  if (!L.children.length) {
+    LIST.forEach(([h, d]) => {
+      L.insertAdjacentHTML("beforeend", `<div class="line mono" style="font-weight:700"></div><div class="line mono"><span class="dim"></span></div>`);
+    });
+  }
+  const rows = L.children;
+  let k = 0;
+  LIST.forEach(([h, d], i) => {
+    const st = 6.0 + i * 0.55;
+    typeOut(rows[k++], h, t, st, 40, -1);
+    typeOut(rows[k++].firstChild, d, t, st + 0.2, 70, -1);
+  });
+  blurIn($("s2-label"), t, 5.9, 0.4, 0, 8.05);
+  const out = eio(p(t, 8.05, 8.5));
+  L.style.opacity = 1 - out; L.style.filter = `blur(${out * 12}px)`;
+  blurIn($("s2-after"), t, 8.3, 0.4, 0, 10.6, 0.3);
+  typeOut($("s2-type"), "Satu orang,", t, 8.45, 18, 9.3);
+  blurIn($("s2-type"), t, 8.45, 0.01, 0, 10.6, 0.3);
+  blurIn($("s2-teal"), t, 9.15, 0.5, 18, 10.6, 0.3);
+  blurIn($("s2-bold"), t, 9.7, 0.6, 30, 10.6, 0.3);
+}
+
+const NODE_AT = [0, 0.25, 0.5, 0.75];
+function s3(t) {
+  blurIn($("s3-label"), t, 11.5, 0.4, 0, 16.1);
+  const C = 2 * Math.PI * 225;
+  const loop = eio(p(t, 11.7, 13.5));
+  const orbit = t > 13.5 ? ((t - 13.5) / 2.4) % 1 : loop;
+  $("s3-arc").setAttribute("stroke-dasharray", `${loop * C} 9999`);
+  const ang = -Math.PI / 2 + 2 * Math.PI * orbit;
+  const head = $("s3-head");
+  head.setAttribute("cx", 540 + 225 * Math.cos(ang));
+  head.setAttribute("cy", 830 + 225 * Math.sin(ang));
+  head.style.opacity = t < 11.7 ? 0 : 1;
+  NODE_AT.forEach((f, i) => {
+    // node pops when the eased arc reaches it (invert eio by bisection)
+    let lo = 0, hi = 1;
+    for (let k = 0; k < 20; k++) { const m = (lo + hi) / 2; eio(m) < f ? (lo = m) : (hi = m); }
+    const st = 11.7 + 1.8 * lo - 0.1;
+    const a = back(p(t, st, st + 0.4));
+    const n = $("n" + i);
+    n.style.opacity = cl(a);
+    n.style.transform = `scale(${0.4 + 0.6 * a})`;
+    n.style.borderColor = loop >= f && t > st ? "#45c3a5" : "#2b4b60";
+    blurIn($("l" + i), t, st + 0.2, 0.4, 0);
+    $("l" + i).style.transform = (i === 0 || i === 2 ? "translateX(-50%) " : "") + $("l" + i).style.transform;
+  });
+  const pa = back(p(t, 13.4, 13.8));
+  $("s3-person").style.opacity = cl(pa);
+  $("s3-person").style.transform = `scale(${0.5 + 0.5 * pa})`;
+  blurIn($("s3-fde"), t, 13.6, 0.4, 0);
+  blurIn($("s3-h1"), t, 13.7, 0.55, 30);
+  blurIn($("s3-h2"), t, 14.1, 0.6, 30);
+  wordsIn($("s3-sub"), "FDE tidak lagi mengerjakan semuanya.", t, 14.7, 0.13);
+  // crossfade to S4
+  const out = eio(p(t, 16.1, 16.6));
+  $("s3").style.opacity = 1 - out;
+  $("s3").style.filter = `blur(${out * 10}px)`;
+}
+
+const SKILLS = [
+  "AI-first workflow", "Scoping dan ekspektasi client", "Komunikasi teknis dan UAT",
+  "Integration delivery", "Troubleshooting sistem client", "Quality gate",
+  "Deploy dan operasional", "Prioritisasi, ownership, risk", "Komponen dan dokumentasi",
+];
+function s4(t) {
+  const box = $("s4-tiles");
+  if (!box.children.length) {
+    SKILLS.forEach((name, i) => {
+      const x = 80 + (i % 3) * 315, y = 420 + Math.floor(i / 3) * 275;
+      box.insertAdjacentHTML("beforeend", `
+        <div class="tile" style="left:${x}px;top:${y}px">
+          <div class="num mono">${String(i + 1).padStart(2, "0")}</div>
+          <div class="name">${name}</div>
+          <svg class="meter" viewBox="0 0 84 84"><circle cx="42" cy="42" r="34" fill="none" stroke="#1d3a4f" stroke-width="6"/>
+            <circle class="arc" cx="42" cy="42" r="34" fill="none" stroke="#2fb3a8" stroke-width="6" stroke-linecap="round"
+              transform="rotate(-90 42 42)" stroke-dasharray="0 999"/></svg>
+          <div class="lvl">L0</div>
+        </div>`);
+    });
+  }
+  blurIn($("s4-label"), t, 16.6, 0.4, 0, 21.3, 0.3);
+  const C = 2 * Math.PI * 34;
+  [...box.children].forEach((el, i) => {
+    const st = 16.7 + i * 0.11;
+    const a = eo(p(t, st, st + 0.4));
+    el.style.opacity = a * (1 - eio(p(t, 21.3, 21.6)));
+    el.style.transform = `translateY(${(1 - a) * 30}px) scale(${0.94 + 0.06 * a})`;
+    const target = i === 0 ? 3 : 2;
+    const f = eio(p(t, 17.9 + i * 0.08, 19.1 + i * 0.08)) * target;
+    const arc = el.querySelector(".arc");
+    arc.setAttribute("stroke-dasharray", `${(f / 3) * C} 999`);
+    const hot = i === 0 && f > 2.98;
+    arc.setAttribute("stroke", hot ? "#8ccf6e" : "#2fb3a8");
+    el.classList.toggle("hot", hot);
+    el.querySelector(".lvl").textContent = "L" + Math.floor(f + 0.02);
+  });
+  blurIn($("s4-h"), t, 19.0, 0.6, 30, 21.3, 0.3);
+  wordsIn($("s4-sub"), "Layak FDE = L2 di semua skill, plus L3 di AI-first dan dua skill lain.", t, 19.55, 0.085);
+  $("s4-sub").style.opacity = 1 - eio(p(t, 21.3, 21.6));
+  blurIn($("s4-foot"), t, 20.6, 0.4, 0, 21.3, 0.3);
+}
+
+function s5(t) {
+  blurIn($("s5-label"), t, 22.2, 0.4, 0);
+  const C = 2 * Math.PI * 250;
+  $("s5-ring").setAttribute("stroke-dasharray", `${eio(p(t, 22.3, 23.1)) * C} 9999`);
+  const ph = eo(p(t, 22.4, 22.9));
+  $("photo").style.opacity = ph;
+  $("photo").style.transform = `scale(${0.85 + 0.15 * ph})`;
+  blurIn($("s5-name"), t, 23.0, 0.5, 24);
+  blurIn($("s5-role"), t, 23.3, 0.4, 0);
+  blurIn($("s5-t1"), t, 23.9, 0.5, 24);
+  blurIn($("s5-t2"), t, 24.35, 0.6, 30);
+}
+
+function s6(t) {
+  const a = eo(p(t, 26.75, 27.35));
+  $("s6-t1").style.opacity = a; $("s6-t1").style.filter = `blur(${(1 - a) * 14}px)`;
+  const b = eo(p(t, 26.9, 27.5));
+  $("s6-t2").style.opacity = b; $("s6-t2").style.filter = `blur(${(1 - b) * 14}px)`;
+  $("s6-t2").style.transform = `translateX(${(1 - b) * -60}px)`;
+  const w = eio(p(t, 27.4, 27.9)) * 560;
+  $("s6-line").style.width = w + "px"; $("s6-line").style.marginLeft = -w / 2 + "px";
+  $("s6-sess").textContent = SESSION_LABEL;
+  blurIn($("s6-sess"), t, 27.7, 0.4, 0);
+  blurIn($("s6-tom"), t, 28.1, 0.6, 30);
+  wordsIn($("s6-sub"), "Satu orang, dari pre-sales sampai support.", t, 28.75, 0.12);
+  blurIn($("s6-foot"), t, 29.5, 0.5, 0);
+}
+
+// Scene windows [start, end]; incoming scenes wipe in over the previous one.
+function render(t) {
+  show("s1", t < 5.9);
+  show("s2", t >= 5.1 && t < 11.4);
+  show("s3", t >= 10.75 && t < 16.6);
+  show("s4", t >= 16.1 && t < 22.2);
+  show("s5", t >= 21.55 && t < 26.6);
+  show("s6", t >= 25.95);
+  circleWipe("s2", t, 5.1, 540, 960);
+  circleWipe("s3", t, 10.75, 540, 760);
+  $("s4").style.clipPath = "none";
+  circleWipe("s5", t, 21.55, 540, 1000);
+  circleWipe("s6", t, 25.95, 540, 1700);
+  s1(t); s2(t); s3(t); s4(t); s5(t); s6(t);
+}
+window.render = render;
+window.DURATION = DURATION;
+
+// Live preview when opened directly in a browser (no ?frame mode).
+if (!Q.has("static")) {
+  const t0 = performance.now();
+  (function loop() { render(((performance.now() - t0) / 1000) % DURATION); requestAnimationFrame(loop); })();
+}
+</script>
+</body>
+</html>
