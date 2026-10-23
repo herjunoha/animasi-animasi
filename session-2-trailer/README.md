@@ -19,6 +19,9 @@ node render.mjs                                    # out/session2-trailer-30s.mp
 node render.mjs --bgm bgm.m4a --bgm-start 0        # + out/session2-trailer-30s-music.mp4
 node render.mjs --session "SESSION 2 · THU 29 OCT" # ganti label di end card
 node render.mjs --stills                           # cuma PNG di momen-momen kunci
+node render.mjs --mux-only --bgm assets/bgm-mountain-trials.mp3 --bgm-gain -2   # tambah musik tanpa render ulang
 ```
+
+BGM: Joshua McLean, "Mountain Trials" (no copyright, 8-bit), mulai dari detik 0, -2 dB, fade-in 0,6 detik, fade-out 2 detik.
 
 Butuh Node + Playwright (Chromium) dan ffmpeg. Buka `index.html` di browser untuk preview yang looping.

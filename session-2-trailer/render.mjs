@@ -5,6 +5,8 @@
 //                                        -> also out/session2-trailer-30s-music.mp4
 //   node render.mjs --session "SESSION 2 · THU 29 OCT"   (end-card label)
 //   node render.mjs --stills             -> out/stills/*.png at key moments only
+//   node render.mjs --mux-only --bgm bgm.mp3 [--bgm-gain -2]
+//                                        -> reuse the existing silent MP4, only add music
 import { createRequire } from "node:module";
 import { spawn, execFileSync } from "node:child_process";
 import { mkdirSync, existsSync } from "node:fs";
@@ -58,6 +60,7 @@ if (args.includes("--stills")) {
 }
 
 const silent = path.join(outDir, "session2-trailer-30s.mp4");
+if (!args.includes("--mux-only")) {
 const ff = spawn("ffmpeg", [
   "-y", "-v", "error", "-f", "image2pipe", "-framerate", String(FPS), "-i", "-",
   "-c:v", "libx264", "-preset", "slow", "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart", silent,
@@ -71,16 +74,18 @@ for (let f = 0; f < total; f++) {
 }
 ff.stdin.end();
 await new Promise((r) => ff.on("close", r));
-await browser.close();
 console.log("wrote", silent);
+}
+await browser.close();
 
 const bgm = opt("--bgm");
 if (bgm) {
   const start = opt("--bgm-start", "0");
+  const gain = opt("--bgm-gain", "0");
   const withMusic = path.join(outDir, "session2-trailer-30s-music.mp4");
   execFileSync("ffmpeg", [
     "-y", "-v", "error", "-i", silent, "-ss", start, "-i", bgm,
-    "-filter_complex", `[1:a]atrim=0:${duration},asetpts=N/SR/TB,afade=t=in:d=0.6,afade=t=out:st=${duration - 2}:d=2,aresample=48000[a]`,
+    "-filter_complex", `[1:a]atrim=0:${duration},asetpts=N/SR/TB,volume=${gain}dB,afade=t=in:d=0.6,afade=t=out:st=${duration - 2}:d=2,aresample=48000[a]`,
     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", withMusic,
   ]);
   console.log("wrote", withMusic);
