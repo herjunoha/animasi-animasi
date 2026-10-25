@@ -1,0 +1,4740 @@
+1
+00:00:00,000 --> 00:00:02,000
+aku record
+
+2
+00:00:02,000 --> 00:00:04,000
+ok, thank you mas jiwang
+
+3
+00:00:04,000 --> 00:00:06,000
+yang mau aku bahas sebenernya ini ya
+
+4
+00:00:06,000 --> 00:00:08,000
+AI agent sharing session
+
+5
+00:00:08,000 --> 00:00:10,000
+dan ini kemarin itu kan kalau di
+
+6
+00:00:10,000 --> 00:00:12,000
+goals besarnya yang
+
+7
+00:00:12,000 --> 00:00:14,000
+accelerate auto adoption
+
+8
+00:00:14,000 --> 00:00:16,000
+itu kemarin ada di komen sama mas delta
+
+9
+00:00:16,000 --> 00:00:18,000
+di OKR soal
+
+10
+00:00:18,000 --> 00:00:20,000
+outcome nya apa
+
+11
+00:00:20,000 --> 00:00:22,000
+jadi outcome nya
+
+12
+00:00:22,000 --> 00:00:24,000
+aku juga ngerasa kayaknya sharing session ini
+
+13
+00:00:24,000 --> 00:00:26,000
+akan jadi sharing session biasa
+
+14
+00:00:26,000 --> 00:00:28,000
+kita gak set outcome
+
+15
+00:00:28,000 --> 00:00:30,000
+jadi aku kepikiran kayak
+
+16
+00:00:30,000 --> 00:00:32,000
+oh ada outcome
+
+17
+00:00:32,000 --> 00:00:34,000
+AI training bed 1 kemarin
+
+18
+00:00:34,000 --> 00:00:36,000
+yang mas jiwang satu-satunya
+
+19
+00:00:36,000 --> 00:00:38,000
+ada di mode itu
+
+20
+00:00:38,000 --> 00:00:40,000
+cuman memang kita gak punya
+
+21
+00:00:40,000 --> 00:00:42,000
+waktu selalu wasa itu ya
+
+22
+00:00:42,000 --> 00:00:44,000
+selalu wasa itu kita gak punya
+
+23
+00:00:44,000 --> 00:00:46,000
+mungkin resource juga
+
+24
+00:00:46,000 --> 00:00:48,000
+selalu wasa itu enggak makanya
+
+25
+00:00:48,000 --> 00:00:50,000
+buat meeting ini biar
+
+26
+00:00:50,000 --> 00:00:52,000
+clear aja kita sebenernya sharing
+
+27
+00:00:52,000 --> 00:00:54,000
+session ini mau
+
+28
+00:00:54,000 --> 00:00:56,000
+goals nya kemana dan outcome nya
+
+29
+00:00:56,000 --> 00:00:58,000
+kayak gitu ya
+
+30
+00:00:58,000 --> 00:01:00,000
+nah nanti untuk technical
+
+31
+00:01:00,000 --> 00:01:02,000
+detail sama timeline kasarnya
+
+32
+00:01:02,000 --> 00:01:04,000
+gak sempet dibahas sekarang ya gak apa-apa
+
+33
+00:01:04,000 --> 00:01:06,000
+yang penting goals sama outcome nya itu
+
+34
+00:01:06,000 --> 00:01:08,000
+kita dah bahas dan sepakatkan
+
+35
+00:01:08,000 --> 00:01:10,000
+dulu
+
+36
+00:01:10,000 --> 00:01:12,000
+nah ini ya
+
+37
+00:01:12,000 --> 00:01:14,000
+sesuai kemarin mas delta juga bisa
+
+38
+00:01:14,000 --> 00:01:16,000
+diukuran di outcome nya apa
+
+39
+00:01:16,000 --> 00:01:18,000
+dan kemarin aku juga udah
+
+40
+00:01:18,000 --> 00:01:20,000
+follow up ke mas jiwang
+
+41
+00:01:20,000 --> 00:01:22,000
+kayaknya better kalau
+
+42
+00:01:22,000 --> 00:01:24,000
+kita kayak follow along gitu
+
+43
+00:01:24,000 --> 00:01:26,000
+detail nya menurutku ya
+
+44
+00:01:26,000 --> 00:01:28,000
+dengan
+
+45
+00:01:28,000 --> 00:01:30,000
+sebenernya kan kalau kita mau
+
+46
+00:01:30,000 --> 00:01:32,000
+showcase tuh jatuhnya
+
+47
+00:01:32,000 --> 00:01:34,000
+bisa jadi
+
+48
+00:01:34,000 --> 00:01:36,000
+bingung
+
+49
+00:01:36,000 --> 00:01:38,000
+kayak kemarin itu
+
+50
+00:01:38,000 --> 00:01:40,000
+AI training bed 1 kemarin juga
+
+51
+00:01:40,000 --> 00:01:42,000
+ketika mas Gugus
+
+52
+00:01:42,000 --> 00:01:44,000
+present itu aku gak relate
+
+53
+00:01:44,000 --> 00:01:46,000
+dan aku bingung
+
+54
+00:01:46,000 --> 00:01:48,000
+mau ngikutin apa itu bingung mas Gugus
+
+55
+00:01:48,000 --> 00:01:50,000
+last session nya mas Gugus
+
+56
+00:01:50,000 --> 00:01:52,000
+setelah setelahnya kayak mas ganjar
+
+57
+00:01:52,000 --> 00:01:54,000
+jadi mungkin kita
+
+58
+00:01:54,000 --> 00:01:56,000
+bisa lebih target
+
+59
+00:01:56,000 --> 00:01:58,000
+spesifik gitu ya
+
+60
+00:01:58,000 --> 00:02:00,000
+kita mau nge handle onin apa sih
+
+61
+00:02:00,000 --> 00:02:02,000
+yang baru dibikin sama temen-temen
+
+62
+00:02:02,000 --> 00:02:04,000
+atau yang mau belajar sama temen-temen
+
+63
+00:02:04,000 --> 00:02:06,000
+aku rasa kayak gitu ya nanti
+
+64
+00:02:06,000 --> 00:02:08,000
+monggo kalau ada kesulitan sih
+
+65
+00:02:08,000 --> 00:02:10,000
+jadi
+
+66
+00:02:10,000 --> 00:02:12,000
+jadi ngehandle on ada adoption
+
+67
+00:02:12,000 --> 00:02:14,000
+nanti asset nya bisa diriasable
+
+68
+00:02:14,000 --> 00:02:16,000
+aku kira kalau disini
+
+69
+00:02:16,000 --> 00:02:18,000
+how we measure nya kalau skill ke 7 prom
+
+70
+00:02:18,000 --> 00:02:20,000
+terlalu shallow ya untuk
+
+71
+00:02:20,000 --> 00:02:22,000
+ini seukuran
+
+72
+00:02:22,000 --> 00:02:24,000
+aurora charter sekarang jadi kayaknya
+
+73
+00:02:24,000 --> 00:02:26,000
+flows
+
+74
+00:02:26,000 --> 00:02:28,000
+nanti
+
+75
+00:02:28,000 --> 00:02:30,000
+AI agent AI assistant
+
+76
+00:02:30,000 --> 00:02:32,000
+atau pipeline
+
+77
+00:02:32,000 --> 00:02:34,000
+yang aku bikin kemarin
+
+78
+00:02:34,000 --> 00:02:36,000
+bisa
+
+79
+00:02:36,000 --> 00:02:38,000
+bisa dipake gitu ya
+
+80
+00:02:38,000 --> 00:02:40,000
+kalau mau bikin sendiri-sini juga monggoan
+
+81
+00:02:40,000 --> 00:02:43,730
+jadi gitu sih
+
+82
+00:02:43,730 --> 00:02:45,730
+nah terus
+
+83
+00:02:45,730 --> 00:02:47,730
+oh tadi belum di Iran terus mas
+
+84
+00:02:47,730 --> 00:02:49,730
+apanya?
+
+85
+00:02:49,730 --> 00:02:51,730
+terus ya
+
+86
+00:02:51,730 --> 00:02:53,730
+yang baru sana pak
+
+87
+00:02:53,730 --> 00:02:55,730
+ini kamu rantur outcome nya apa aja
+
+88
+00:02:55,730 --> 00:02:57,730
+oh ini aku nge-cloud asset
+
+89
+00:02:57,730 --> 00:02:59,730
+5 menit yang lalu
+
+90
+00:02:59,730 --> 00:03:01,730
+oh iya nggak apa-apa
+
+91
+00:03:01,730 --> 00:03:03,730
+kenapa itu
+
+92
+00:03:03,730 --> 00:03:05,730
+kan nge-prom juga ada
+
+93
+00:03:05,730 --> 00:03:07,730
+atau baru co-pass aja kesini
+
+94
+00:03:07,730 --> 00:03:09,730
+ya ini literally
+
+95
+00:03:09,730 --> 00:03:11,730
+output pertama ini
+
+96
+00:03:11,730 --> 00:03:13,730
+single shot one shot dari
+
+97
+00:03:13,730 --> 00:03:15,730
+cloud jadi apa
+
+98
+00:03:15,730 --> 00:03:17,730
+biar dibahas aja mau pake ini apa nggak
+
+99
+00:03:17,730 --> 00:03:19,730
+ya
+
+100
+00:03:19,730 --> 00:03:21,730
+kalau aku sih mikirnya ya itu tadi ya
+
+101
+00:03:21,730 --> 00:03:23,730
+kita modelnya
+
+102
+00:03:23,730 --> 00:03:25,730
+follow along hands on gitu
+
+103
+00:03:25,730 --> 00:03:27,730
+jadi nanti N of D kita punya
+
+104
+00:03:27,730 --> 00:03:29,730
+output lah
+
+105
+00:03:29,730 --> 00:03:31,730
+bisa dimesak
+
+106
+00:03:31,730 --> 00:03:33,730
+atau nggak nanti
+
+107
+00:03:33,730 --> 00:03:35,730
+tapi yang jelas kita bisa
+
+108
+00:03:35,730 --> 00:03:37,730
+nunjukin kalau
+
+109
+00:03:37,730 --> 00:03:39,730
+oh ini tuh ada dampaknya
+
+110
+00:03:39,730 --> 00:03:41,730
+kalau
+
+111
+00:03:41,730 --> 00:03:43,730
+diseberanakan itu
+
+112
+00:03:43,730 --> 00:03:45,730
+semuanya itu
+
+113
+00:03:45,730 --> 00:03:47,730
+main objektifnya apa sih
+
+114
+00:03:47,730 --> 00:03:49,730
+outcome nya yang di advance
+
+115
+00:03:49,730 --> 00:03:51,730
+kalau mas Zurnal
+
+116
+00:03:51,730 --> 00:03:53,730
+kalau di IDK
+
+117
+00:03:53,730 --> 00:03:55,730
+kalau di IDK itu
+
+118
+00:03:55,730 --> 00:03:57,730
+either punya
+
+119
+00:03:57,730 --> 00:03:59,730
+AI assistant
+
+120
+00:03:59,730 --> 00:04:01,730
+nggak harus dislike ya
+
+121
+00:04:01,730 --> 00:04:03,730
+habis ngeras ya
+
+122
+00:04:03,730 --> 00:04:05,730
+either punya AI assistant
+
+123
+00:04:05,730 --> 00:04:07,730
+atau dia punya
+
+124
+00:04:07,730 --> 00:04:09,730
+workflow yang bisa di
+
+125
+00:04:09,730 --> 00:04:11,730
+pipeline in bisa di
+
+126
+00:04:11,730 --> 00:04:13,730
+trigger tunggu hasil review
+
+127
+00:04:13,730 --> 00:04:15,730
+bisa live unattended
+
+128
+00:04:15,730 --> 00:04:17,730
+gitu
+
+129
+00:04:17,730 --> 00:04:19,730
+menurutku itu
+
+130
+00:04:19,730 --> 00:04:21,730
+dua
+
+131
+00:04:21,730 --> 00:04:23,730
+itu masih terlalu teknis ya
+
+132
+00:04:25,730 --> 00:04:27,730
+aku ada
+
+133
+00:04:27,730 --> 00:04:29,730
+aku udah baca itu
+
+134
+00:04:29,730 --> 00:04:31,730
+gimana kalau outcomenya itu
+
+135
+00:04:31,730 --> 00:04:33,730
+adalah menjadikan semua
+
+136
+00:04:33,730 --> 00:04:35,730
+orang jadi bisa
+
+137
+00:04:35,730 --> 00:04:37,730
+handle satu project sendirian
+
+138
+00:04:37,730 --> 00:04:39,730
+mulai dari proses awal
+
+139
+00:04:39,730 --> 00:04:41,730
+sampe akhir caranya gimana
+
+140
+00:04:41,730 --> 00:04:43,730
+mas Shait ngasih
+
+141
+00:04:43,730 --> 00:04:45,730
+tau
+
+142
+00:04:45,730 --> 00:04:47,730
+ngasih contoh
+
+143
+00:04:47,730 --> 00:04:49,730
+mas Shait dengan virtualsnya
+
+144
+00:04:49,730 --> 00:04:51,730
+jadi semua nanti setelah
+
+145
+00:04:51,730 --> 00:04:53,730
+ngikutin sesi ini
+
+146
+00:04:53,730 --> 00:04:55,730
+jadi bisa seperti itu
+
+147
+00:04:55,730 --> 00:04:57,730
+handle project sendiri
+
+148
+00:04:57,730 --> 00:04:59,730
+handle project yang bagus
+
+149
+00:04:59,730 --> 00:05:01,730
+dua orang itu gimana
+
+150
+00:05:01,730 --> 00:05:03,730
+sendiri
+
+151
+00:05:03,730 --> 00:05:05,730
+mulai dari
+
+152
+00:05:05,730 --> 00:05:07,730
+process lah mulai dari awal sama support
+
+153
+00:05:07,730 --> 00:05:09,730
+iya oke
+
+154
+00:05:09,730 --> 00:05:11,730
+nah caranya gimana
+
+155
+00:05:11,730 --> 00:05:13,730
+terus si simpel aja
+
+156
+00:05:13,730 --> 00:05:15,730
+kalau attendee
+
+157
+00:05:15,730 --> 00:05:17,730
+itu aku nggak yakin
+
+158
+00:05:17,730 --> 00:05:19,730
+orang datang terus dia
+
+159
+00:05:19,730 --> 00:05:21,730
+paham gitu
+
+160
+00:05:21,730 --> 00:05:23,730
+ya cuma pada join aja
+
+161
+00:05:23,730 --> 00:05:25,730
+kita nggak tau dia nggak open
+
+162
+00:05:25,730 --> 00:05:27,730
+camp open mic ditanya
+
+163
+00:05:27,730 --> 00:05:29,730
+juga nggak jawab
+
+164
+00:05:29,730 --> 00:05:31,730
+nggak kerasa juga
+
+165
+00:05:31,730 --> 00:05:33,730
+tapi kalau dipaksa eh
+
+166
+00:05:33,730 --> 00:05:35,730
+nanti hasil dari
+
+167
+00:05:35,730 --> 00:05:37,730
+sharing session ini
+
+168
+00:05:37,730 --> 00:05:39,730
+atau apapun namanya
+
+169
+00:05:39,730 --> 00:05:41,730
+adalah dalam bentuk list
+
+170
+00:05:41,730 --> 00:05:43,730
+siapa sih yang lolos
+
+171
+00:05:43,730 --> 00:05:45,730
+jadi kandidat internal FDI
+
+172
+00:05:45,730 --> 00:05:47,730
+atau jadi TAM
+
+173
+00:05:47,730 --> 00:05:49,730
+atau TAM plus integration men
+
+174
+00:05:49,730 --> 00:05:51,730
+kita punya daftar listnya
+
+175
+00:05:51,730 --> 00:05:53,730
+nah mereka mau nggak mau bakal join
+
+176
+00:05:53,730 --> 00:05:55,730
+kalau nggak join yaudah kamu nggak bakal masuk list
+
+177
+00:05:55,730 --> 00:05:57,730
+i see i see
+
+178
+00:05:57,730 --> 00:05:59,730
+ini jadi
+
+179
+00:05:59,730 --> 00:06:01,730
+jadinya
+
+180
+00:06:01,730 --> 00:06:03,730
+nge publikin
+
+181
+00:06:03,730 --> 00:06:05,730
+apa yang terjadi
+
+182
+00:06:05,730 --> 00:06:07,730
+di aku ya
+
+183
+00:06:07,730 --> 00:06:09,730
+iya iya iya
+
+184
+00:06:09,730 --> 00:06:11,730
+tapi tapi
+
+185
+00:06:11,730 --> 00:06:13,730
+aku juga ngerasa
+
+186
+00:06:13,730 --> 00:06:15,730
+ya kemarin ya aku sebenernya waktu
+
+187
+00:06:15,730 --> 00:06:17,730
+yang merupakan mas jiwang
+
+188
+00:06:17,730 --> 00:06:19,730
+aku jadi FDI itu
+
+189
+00:06:19,730 --> 00:06:21,730
+itu sih aku liat
+
+190
+00:06:21,730 --> 00:06:23,730
+mas jiwang yang retreat itu lho
+
+191
+00:06:23,730 --> 00:06:25,730
+slide nya itu kan
+
+192
+00:06:25,730 --> 00:06:27,730
+satu pulau pulau satunya
+
+193
+00:06:27,730 --> 00:06:29,730
+kalau yang kemarin itu adaptasinya
+
+194
+00:06:29,730 --> 00:06:31,730
+dari QA jadi PMQA
+
+195
+00:06:31,730 --> 00:06:33,730
+aku tuh ngerasa
+
+196
+00:06:33,730 --> 00:06:35,730
+PMQA itu masih lahan BC
+
+197
+00:06:35,730 --> 00:06:37,730
+yang rawan digerus sama AI
+
+198
+00:06:37,730 --> 00:06:39,730
+jadi kayak
+
+199
+00:06:39,730 --> 00:06:41,730
+kalau olah itu FDI
+
+200
+00:06:41,730 --> 00:06:43,730
+jadi kayak kalau setengah-setengah
+
+201
+00:06:43,730 --> 00:06:45,730
+cuma jadi merging PMQA
+
+202
+00:06:45,730 --> 00:06:47,730
+setengah-setengah jadi software engineer doang itu
+
+203
+00:06:47,730 --> 00:06:49,730
+masih
+
+204
+00:06:49,730 --> 00:06:51,730
+gimana ya masih
+
+205
+00:06:51,730 --> 00:06:53,730
+FDI itu masih
+
+206
+00:06:53,730 --> 00:06:55,730
+masih abu-abu juga sih
+
+207
+00:06:55,730 --> 00:06:57,730
+kalau mau lebih konkret
+
+208
+00:06:57,730 --> 00:06:59,730
+itu ya prosesnya
+
+209
+00:06:59,730 --> 00:07:01,730
+makanya kalau kan manager
+
+210
+00:07:01,730 --> 00:07:03,730
+atau tim pesis itu AM nya
+
+211
+00:07:03,730 --> 00:07:05,730
+plus sama yang integration
+
+212
+00:07:05,730 --> 00:07:07,730
+lakukan dilebur jadi satu
+
+213
+00:07:07,730 --> 00:07:09,730
+nah itu lebih kepeyan
+
+214
+00:07:09,730 --> 00:07:11,730
+lebih kepeyan
+
+215
+00:07:11,730 --> 00:07:13,730
+kayaknya tapi itu
+
+216
+00:07:13,730 --> 00:07:15,730
+ini sih
+
+217
+00:07:15,730 --> 00:07:17,730
+aku gak tau apakah memungkinkan kita
+
+218
+00:07:17,730 --> 00:07:19,730
+punya waktu untuk sharing sama
+
+219
+00:07:19,730 --> 00:07:21,730
+atau mereka sharing sama kita
+
+220
+00:07:21,730 --> 00:07:23,730
+hubung mereka
+
+221
+00:07:23,730 --> 00:07:25,730
+atau kalau nggak ya tadi kita jalan
+
+222
+00:07:25,730 --> 00:07:27,730
+seperti rencana mas jiwang tadi kayak
+
+223
+00:07:27,730 --> 00:07:29,730
+satu orang bisa handle project
+
+224
+00:07:29,730 --> 00:07:31,730
+masing-masing satu
+
+225
+00:07:31,730 --> 00:07:33,730
+tapi untuk commercial, discovery
+
+226
+00:07:33,730 --> 00:07:35,730
+dan kawan-kawannya masih
+
+227
+00:07:35,730 --> 00:07:37,730
+disediakan
+
+228
+00:07:43,730 --> 00:07:45,730
+nanti bentuknya
+
+229
+00:07:45,730 --> 00:07:49,330
+kayak
+
+230
+00:07:49,330 --> 00:07:51,330
+kurikulumnya
+
+231
+00:07:51,330 --> 00:07:53,330
+dulu kita mikirin
+
+232
+00:07:53,330 --> 00:07:55,330
+jelas kan targetnya itu
+
+233
+00:07:55,330 --> 00:07:57,330
+jadi punya
+
+234
+00:07:57,330 --> 00:07:59,330
+kemampuan setiap
+
+235
+00:07:59,330 --> 00:08:01,330
+person dari kita, tiap tim member dari kita
+
+236
+00:08:01,330 --> 00:08:03,330
+punya skillnya thumb
+
+237
+00:08:03,330 --> 00:08:05,330
+dan punya skillnya
+
+238
+00:08:05,330 --> 00:08:07,330
+integration
+
+239
+00:08:07,330 --> 00:08:09,330
+delivery
+
+240
+00:08:09,330 --> 00:08:11,330
+semuanya dari awal sampai akhir
+
+241
+00:08:13,330 --> 00:08:15,330
+aku oke sih
+
+242
+00:08:15,330 --> 00:08:17,330
+kayaknya itu sangat possible
+
+243
+00:08:17,330 --> 00:08:19,330
+maksudnya
+
+244
+00:08:19,330 --> 00:08:21,330
+tentunya nanti
+
+245
+00:08:21,330 --> 00:08:23,330
+untuk hand
+
+246
+00:08:23,330 --> 00:08:25,330
+ujiannya
+
+247
+00:08:25,330 --> 00:08:27,330
+ujiannya
+
+248
+00:08:27,330 --> 00:08:29,330
+project-nya tentunya sederhana
+
+249
+00:08:29,330 --> 00:08:31,330
+simple
+
+250
+00:08:31,330 --> 00:08:33,330
+mungkin bahkan ini aja
+
+251
+00:08:33,330 --> 00:08:35,330
+terkait sama produk-produk yang
+
+252
+00:08:35,330 --> 00:08:37,330
+udah ada aja
+
+253
+00:08:37,330 --> 00:08:39,330
+tinggal-tinggal
+
+254
+00:08:39,330 --> 00:08:41,330
+integrate-disintegrate that
+
+255
+00:08:43,330 --> 00:08:45,330
+ya oke sih
+
+256
+00:08:45,330 --> 00:08:47,330
+aku gitu
+
+257
+00:08:47,330 --> 00:08:49,330
+mas sahid ada
+
+258
+00:08:49,330 --> 00:08:51,330
+second opinion mungkin soal
+
+259
+00:08:51,330 --> 00:08:53,330
+ide mas jiwang
+
+260
+00:08:53,330 --> 00:08:55,330
+apa mas sahid?
+
+261
+00:08:55,330 --> 00:08:57,330
+tidak ada
+
+262
+00:08:57,330 --> 00:08:59,330
+udah sharing aja
+
+263
+00:09:03,330 --> 00:09:05,330
+ya berarti kita
+
+264
+00:09:05,330 --> 00:09:07,330
+untuk outcomenya itu tadi
+
+265
+00:09:07,330 --> 00:09:09,330
+ya
+
+266
+00:09:09,330 --> 00:09:11,330
+nanti sedikit, nanti kita mulai
+
+267
+00:09:11,330 --> 00:09:13,330
+sedikit teknis
+
+268
+00:09:17,330 --> 00:09:19,330
+kita mau kayak mana
+
+269
+00:09:19,330 --> 00:09:21,330
+apa namanya
+
+270
+00:09:21,330 --> 00:09:23,330
+seperti
+
+271
+00:09:23,330 --> 00:09:25,330
+asarannya
+
+272
+00:09:25,330 --> 00:09:27,330
+yang kedua apa mas tadi?
+
+273
+00:09:27,330 --> 00:09:29,330
+yang nomor 2 kok dilewati?
+
+274
+00:09:29,330 --> 00:09:31,330
+ini satu tadi bahas
+
+275
+00:09:31,330 --> 00:09:33,330
+audience, format, length
+
+276
+00:09:33,330 --> 00:09:35,330
+recording
+
+277
+00:09:35,330 --> 00:09:37,330
+dari cloud C
+
+278
+00:09:37,330 --> 00:09:39,330
+ya kalau gak dibahas aja
+
+279
+00:09:39,330 --> 00:09:41,330
+audience
+
+280
+00:09:41,330 --> 00:09:43,330
+misalnya
+
+281
+00:09:43,330 --> 00:09:45,330
+maksudnya kalau mas
+
+282
+00:09:45,330 --> 00:09:47,330
+Juno nanti mau ngeprom lagi
+
+283
+00:09:47,330 --> 00:09:49,330
+kan at least udah bisa jawab
+
+284
+00:09:49,330 --> 00:09:51,330
+audience itu semua integration peak
+
+285
+00:09:51,330 --> 00:09:53,330
+kita
+
+286
+00:09:53,330 --> 00:09:55,330
+wah mereka kan sibuk
+
+287
+00:09:55,330 --> 00:09:57,330
+gak apa-apa optional
+
+288
+00:09:57,330 --> 00:09:59,330
+yang ikut total masuk
+
+289
+00:09:59,330 --> 00:10:01,330
+penilaian, kalau gak ikut ya gak apa-apa
+
+290
+00:10:01,330 --> 00:10:03,330
+kalian gak akan masuk
+
+291
+00:10:03,330 --> 00:10:05,330
+ke dalam list
+
+292
+00:10:05,330 --> 00:10:07,330
+yang mau dinilai
+
+293
+00:10:07,330 --> 00:10:09,330
+kemudian formatnya
+
+294
+00:10:09,330 --> 00:10:11,330
+formatnya jangan kayak yang sekarang
+
+295
+00:10:11,330 --> 00:10:13,330
+satu jam mungkin bisa jadi kurang ya
+
+296
+00:10:13,330 --> 00:10:15,330
+kalau memang butuh 2 jam
+
+297
+00:10:15,330 --> 00:10:17,330
+di sharing session tertentu
+
+298
+00:10:17,330 --> 00:10:19,330
+ya gak apa-apa, kayak misalnya
+
+299
+00:10:19,330 --> 00:10:21,330
+mau setup personal AI stand
+
+300
+00:10:21,330 --> 00:10:23,330
+atau setup workflow-nya
+
+301
+00:10:23,330 --> 00:10:25,330
+mungkin satu jam cuma installasi doang
+
+302
+00:10:27,330 --> 00:10:29,330
+nah itu
+
+303
+00:10:29,330 --> 00:10:31,330
+berdasarkan
+
+304
+00:10:33,330 --> 00:10:35,330
+by case aja
+
+305
+00:10:35,330 --> 00:10:37,330
+kemudian record ya pasti direcord
+
+306
+00:10:37,330 --> 00:10:39,330
+kemudian itu material demo
+
+307
+00:10:39,330 --> 00:10:41,330
+based tergantung case-nya
+
+308
+00:10:43,330 --> 00:10:45,330
+role-nya doubling center-nya
+
+309
+00:10:45,330 --> 00:10:47,330
+ya siapa, mas Juno
+
+310
+00:10:47,330 --> 00:10:49,330
+aku juga boleh
+
+311
+00:10:49,330 --> 00:10:51,330
+requirement
+
+312
+00:10:51,330 --> 00:10:53,330
+saya requirement-nya
+
+313
+00:10:53,330 --> 00:10:55,330
+gak tau
+
+314
+00:10:55,330 --> 00:10:57,330
+ya itu tadi prom dari mas Juno ya
+
+315
+00:10:57,330 --> 00:10:59,330
+kalau menurutku
+
+316
+00:10:59,330 --> 00:11:01,330
+audience sudah siap semua team integration
+
+317
+00:11:01,330 --> 00:11:03,330
+optional
+
+318
+00:11:03,330 --> 00:11:05,330
+mungkin optional tetap
+
+319
+00:11:05,330 --> 00:11:07,330
+cuma aku yakin secara motivasi
+
+320
+00:11:07,330 --> 00:11:09,330
+adalah orang untuk ikut karena
+
+321
+00:11:09,330 --> 00:11:11,330
+pengumuman 360 homarin ya
+
+322
+00:11:11,330 --> 00:11:13,330
+karena kan
+
+323
+00:11:13,330 --> 00:11:15,330
+menilai mas Juno
+
+324
+00:11:19,330 --> 00:11:21,330
+aku sebenarnya
+
+325
+00:11:21,330 --> 00:11:23,330
+mau push back ide mas Juno
+
+326
+00:11:23,330 --> 00:11:25,330
+soal 2 jam meeting ya
+
+327
+00:11:25,330 --> 00:11:27,330
+sebenarnya aku yakin
+
+328
+00:11:27,330 --> 00:11:29,330
+beberapa itu
+
+329
+00:11:29,330 --> 00:11:31,330
+bisa di asingkronuskan
+
+330
+00:11:31,330 --> 00:11:33,330
+aku yakin
+
+331
+00:11:33,330 --> 00:11:35,330
+apalagi kita sudah optional
+
+332
+00:11:35,330 --> 00:11:37,330
+maksudnya kalau kita ngasih optional
+
+333
+00:11:37,330 --> 00:11:39,330
+terus kayak kita
+
+334
+00:11:39,330 --> 00:11:41,330
+masih ngasih format
+
+335
+00:11:41,330 --> 00:11:43,330
+meeting yang panjang
+
+336
+00:11:43,330 --> 00:11:45,330
+itu tuh kayak
+
+337
+00:11:45,330 --> 00:11:47,330
+eman
+
+338
+00:11:47,330 --> 00:11:49,330
+kan kita sudah pakai audience
+
+339
+00:11:49,330 --> 00:11:51,330
+yang minat-minat aja
+
+340
+00:11:51,330 --> 00:11:53,330
+kita asumsikan aja
+
+341
+00:11:53,330 --> 00:11:55,330
+mereka
+
+342
+00:11:55,330 --> 00:11:57,330
+commit
+
+343
+00:11:57,330 --> 00:11:59,330
+nah kita
+
+344
+00:11:59,330 --> 00:12:01,330
+ngasih semacam beberapa asingkronus
+
+345
+00:12:01,330 --> 00:12:03,330
+item yang perlu
+
+346
+00:12:03,330 --> 00:12:05,330
+digerjain
+
+347
+00:12:05,330 --> 00:12:07,330
+nanti begitu meeting
+
+348
+00:12:07,330 --> 00:12:09,330
+setup AI agent
+
+349
+00:12:09,330 --> 00:12:11,330
+untuk handlify
+
+350
+00:12:11,330 --> 00:12:13,330
+mereka sudah tahu
+
+351
+00:12:13,330 --> 00:12:15,330
+untuk mereka
+
+352
+00:12:15,330 --> 00:12:17,330
+setup apa ya
+
+353
+00:12:17,330 --> 00:12:19,330
+aku setup
+
+354
+00:12:19,330 --> 00:12:21,330
+handlify
+
+355
+00:12:21,330 --> 00:12:23,330
+slackbot
+
+356
+00:12:23,330 --> 00:12:25,330
+Hermes
+
+357
+00:12:25,330 --> 00:12:27,330
+intinya kita semacam
+
+358
+00:12:27,330 --> 00:12:29,330
+ada dokumentasinya dulu
+
+359
+00:12:29,330 --> 00:12:31,330
+kalau bisa
+
+360
+00:12:31,330 --> 00:12:33,330
+nanti tinggal
+
+361
+00:12:33,330 --> 00:12:35,330
+di meeting tinggal apa ya
+
+362
+00:12:35,330 --> 00:12:37,330
+kalau ada yang belum
+
+363
+00:12:37,330 --> 00:12:39,330
+itu tinggal setup cepet
+
+364
+00:12:39,330 --> 00:12:41,330
+setup quick
+
+365
+00:12:41,330 --> 00:12:43,330
+terus buka tanya jawab
+
+366
+00:12:43,330 --> 00:12:45,330
+atau semacam
+
+367
+00:12:45,330 --> 00:12:47,330
+permittingnya itu menurutku
+
+368
+00:12:47,330 --> 00:12:49,330
+setiap kali
+
+369
+00:12:49,330 --> 00:12:51,330
+itu ada
+
+370
+00:12:51,330 --> 00:12:53,330
+material asingkronusnya
+
+371
+00:12:53,330 --> 00:12:55,330
+menurutku
+
+372
+00:12:55,330 --> 00:12:57,330
+bergaca yaitu tadi audience-nya
+
+373
+00:12:57,330 --> 00:12:59,330
+kan sudah optional
+
+374
+00:12:59,330 --> 00:13:01,330
+orangnya yang commit-commit aja
+
+375
+00:13:01,330 --> 00:13:03,330
+terus ya itu tadi
+
+376
+00:13:03,330 --> 00:13:05,330
+kita bikin asingkronus
+
+377
+00:13:05,330 --> 00:13:07,330
+kayaknya bisa
+
+378
+00:13:07,330 --> 00:13:09,330
+materialnya nggak harus full meeting semua
+
+379
+00:13:09,330 --> 00:13:11,330
+menurutku
+
+380
+00:13:11,330 --> 00:13:13,330
+recording tetap jelas
+
+381
+00:13:13,330 --> 00:13:15,330
+biar bisa diikuti
+
+382
+00:13:17,330 --> 00:13:19,330
+nge-tracknya
+
+383
+00:13:19,330 --> 00:13:21,330
+gimana mas
+
+384
+00:13:21,330 --> 00:13:23,330
+asingkronus-singkronusnya
+
+385
+00:13:23,330 --> 00:13:25,330
+nakses materialnya
+
+386
+00:13:25,330 --> 00:13:27,330
+udah kepikiran
+
+387
+00:13:27,330 --> 00:13:29,330
+belum kepikiran
+
+388
+00:13:29,330 --> 00:13:31,330
+ok learning hub coba
+
+389
+00:13:31,330 --> 00:13:33,330
+sekalian di explore
+
+390
+00:13:33,330 --> 00:13:35,330
+learning hubnya itu
+
+391
+00:13:35,330 --> 00:13:37,330
+mau dijadikan
+
+392
+00:13:37,330 --> 00:13:39,330
+assist data
+
+393
+00:13:39,330 --> 00:13:41,330
+buat ngukur
+
+394
+00:13:41,330 --> 00:13:43,330
+pemahamannya teman-teman
+
+395
+00:13:43,330 --> 00:13:45,330
+di discuss
+
+396
+00:13:45,330 --> 00:13:47,330
+oh boleh sih
+
+397
+00:13:47,330 --> 00:13:49,330
+ada fitur
+
+398
+00:13:49,330 --> 00:13:51,330
+test-nya juga
+
+399
+00:13:53,330 --> 00:13:55,330
+dan nggak harus video juga kan ya
+
+400
+00:13:55,330 --> 00:13:57,330
+text sama video
+
+401
+00:13:57,330 --> 00:13:59,330
+nanti ada quiz-nya
+
+402
+00:13:59,330 --> 00:14:01,330
+iya
+
+403
+00:14:01,330 --> 00:14:03,330
+kalau saya awal jadi kepikiran
+
+404
+00:14:03,330 --> 00:14:05,330
+learning hub itu kayak
+
+405
+00:14:05,330 --> 00:14:07,330
+kalau upload gitu bisa nggak ya
+
+406
+00:14:07,330 --> 00:14:09,330
+bukan quiz jadi nanti kata-kata lah
+
+407
+00:14:09,330 --> 00:14:11,330
+upload HTML atau
+
+408
+00:14:11,330 --> 00:14:13,330
+upload apa
+
+409
+00:14:13,330 --> 00:14:15,330
+upload HTML
+
+410
+00:14:15,330 --> 00:14:17,330
+atau upload MD atau upload
+
+411
+00:14:17,330 --> 00:14:19,330
+screenshot
+
+412
+00:14:19,330 --> 00:14:21,330
+mau ini
+
+413
+00:14:21,330 --> 00:14:23,330
+nggak harus multiple question dan
+
+414
+00:14:23,330 --> 00:14:25,330
+quiz gitu
+
+415
+00:14:25,330 --> 00:14:27,330
+sometimes ini aja
+
+416
+00:14:27,330 --> 00:14:29,330
+iya upload
+
+417
+00:14:29,330 --> 00:14:31,330
+perlu coba
+
+418
+00:14:31,330 --> 00:14:33,330
+nanti coba cek lah ya
+
+419
+00:14:33,330 --> 00:14:35,330
+coba
+
+420
+00:14:35,330 --> 00:14:37,330
+Mas Juno konteksnya tadi
+
+421
+00:14:37,330 --> 00:14:39,330
+butuh tempat untuk menaruh itu
+
+422
+00:14:39,330 --> 00:14:41,330
+nah itu bisa
+
+423
+00:14:41,330 --> 00:14:43,330
+jadi salah satu revising
+
+424
+00:14:43,330 --> 00:14:45,330
+daripada kita bikin gitu
+
+425
+00:14:45,330 --> 00:14:47,330
+oke bikin mungkin gampang ya
+
+426
+00:14:47,330 --> 00:14:49,330
+tapi pake font-nya kan bisa dipake buat yang lain
+
+427
+00:14:49,330 --> 00:14:51,330
+iya iya
+
+428
+00:14:51,330 --> 00:14:53,330
+prerequisites
+
+429
+00:14:53,330 --> 00:14:55,330
+kayaknya udah
+
+430
+00:14:55,330 --> 00:14:57,330
+ada ya cloud code
+
+431
+00:14:57,330 --> 00:14:59,330
+oh Mas
+
+432
+00:14:59,330 --> 00:15:01,330
+saya ada ini
+
+433
+00:15:01,330 --> 00:15:03,330
+iya iya yang prerequisites
+
+434
+00:15:03,330 --> 00:15:05,330
+terus Mas Juno ini ya tadi
+
+435
+00:15:05,330 --> 00:15:07,330
+ganti training aja
+
+436
+00:15:07,330 --> 00:15:09,330
+instead of sharing gitu ya
+
+437
+00:15:09,330 --> 00:15:11,330
+aku nggak tahu sih tapi aku
+
+438
+00:15:11,330 --> 00:15:13,330
+kebayangnya sharing
+
+439
+00:15:13,330 --> 00:15:15,330
+event
+
+440
+00:15:19,330 --> 00:15:21,330
+kayaknya tuh yang akan di-sharing
+
+441
+00:15:21,330 --> 00:15:23,330
+kayaknya malah lebih sharing
+
+442
+00:15:23,330 --> 00:15:25,330
+kayak makin kesini itu
+
+443
+00:15:25,330 --> 00:15:27,330
+udah nggak ngomongin
+
+444
+00:15:27,330 --> 00:15:29,330
+tools gitu
+
+445
+00:15:29,330 --> 00:15:31,330
+kayak tadi ada prerequisite ya
+
+446
+00:15:31,330 --> 00:15:33,330
+apa aja yang di install gitu
+
+447
+00:15:33,330 --> 00:15:35,330
+aku tuh kayaknya nggak akan banyak ngomongin itu
+
+448
+00:15:35,330 --> 00:15:37,330
+dan makin kesini emang
+
+449
+00:15:37,330 --> 00:15:39,330
+teknis
+
+450
+00:15:39,330 --> 00:15:41,330
+atau tools itu udah nggak mean
+
+451
+00:15:41,330 --> 00:15:43,330
+untuk di apa ya
+
+452
+00:15:43,330 --> 00:15:45,330
+emang aku aware gitu nggak
+
+453
+00:15:45,330 --> 00:15:47,330
+bahkan lebih ke
+
+454
+00:15:47,330 --> 00:15:49,330
+mungkin apa ya mindset atau
+
+455
+00:15:49,330 --> 00:15:51,330
+soft skill-nya gitu malah justru
+
+456
+00:15:51,330 --> 00:15:53,330
+iya iya iya
+
+457
+00:15:53,330 --> 00:15:55,330
+perlu diuruskan kayak skill-skill
+
+458
+00:15:55,330 --> 00:15:57,330
+kayak ditanya terus
+
+459
+00:15:57,330 --> 00:15:59,330
+sebenernya cara melakukan ini itu kayak gimana
+
+460
+00:15:59,330 --> 00:16:01,330
+pun aku udah agak blur
+
+461
+00:16:01,330 --> 00:16:03,330
+udah blur gitu kayak
+
+462
+00:16:03,330 --> 00:16:05,330
+aku harus nanya dulu ini kamu cara ini kayak gimana
+
+463
+00:16:05,330 --> 00:16:07,330
+kayaknya lebih ke
+
+464
+00:16:07,330 --> 00:16:09,330
+nantinya lebih ke justru
+
+465
+00:16:09,330 --> 00:16:11,330
+sharing atau mindset atau gimana
+
+466
+00:16:11,330 --> 00:16:13,330
+caranya
+
+467
+00:16:13,330 --> 00:16:15,330
+kita nentuin goals atau outcome-nya
+
+468
+00:16:15,330 --> 00:16:17,330
+itu kayak gimana gitu
+
+469
+00:16:17,330 --> 00:16:19,330
+jadi nggak banyak apa
+
+470
+00:16:19,330 --> 00:16:27,090
+yang di
+
+471
+00:16:27,090 --> 00:16:29,090
+ini aku yang
+
+472
+00:16:31,090 --> 00:16:33,090
+banyak sharing-nya daripada
+
+473
+00:16:33,090 --> 00:16:35,090
+tools-nya gitu
+
+474
+00:16:37,090 --> 00:16:39,090
+sharing-nya bukan berarti
+
+475
+00:16:39,090 --> 00:16:41,090
+tools-nya
+
+476
+00:16:41,090 --> 00:16:43,090
+mas Shahid nanti bakal
+
+477
+00:16:43,090 --> 00:16:45,090
+ngasih tau main objective-nya
+
+478
+00:16:45,090 --> 00:16:47,090
+ada virtaus itu buat apa
+
+479
+00:16:47,090 --> 00:16:49,090
+oh iya
+
+480
+00:16:49,090 --> 00:16:51,090
+cara bisa ngasih kayak gitu
+
+481
+00:16:51,090 --> 00:16:53,090
+yang penting nanti jelasin aja posisinya
+
+482
+00:16:53,090 --> 00:16:55,090
+ada virtaus, kenapa kita butuh virtaus
+
+483
+00:16:55,090 --> 00:16:57,090
+cara
+
+484
+00:16:57,090 --> 00:16:59,090
+mukur, dia itu bener apa
+
+485
+00:16:59,090 --> 00:17:01,090
+salah, cara benerinya gimana
+
+486
+00:17:01,090 --> 00:17:03,090
+gitu kan
+
+487
+00:17:05,090 --> 00:17:07,090
+teknis bisa lah
+
+488
+00:17:07,090 --> 00:17:09,090
+ngasih referensi nanti biar mereka melapan semua
+
+489
+00:17:09,090 --> 00:17:11,090
+oh iya iya boleh boleh
+
+490
+00:17:11,090 --> 00:17:13,090
+nah tanya itu
+
+491
+00:17:13,090 --> 00:17:15,090
+jawaban singkatnya apa
+
+492
+00:17:15,090 --> 00:17:17,090
+virtaus itu mau dianggap
+
+493
+00:17:17,090 --> 00:17:19,090
+sebagai apa
+
+494
+00:17:19,090 --> 00:17:21,090
+kalau yang mau mas
+
+495
+00:17:21,090 --> 00:17:23,090
+Shahid sampaikan
+
+496
+00:17:23,090 --> 00:17:25,090
+karena
+
+497
+00:17:25,090 --> 00:17:27,090
+sebenernya ini sih
+
+498
+00:17:27,090 --> 00:17:29,090
+kalau tadi kayaknya
+
+499
+00:17:29,090 --> 00:17:31,090
+mas Juno sempat mention
+
+500
+00:17:31,090 --> 00:17:33,090
+kita
+
+501
+00:17:33,090 --> 00:17:35,090
+kayaknya akan lebih banyak ke FDA
+
+502
+00:17:35,090 --> 00:17:37,090
+gitu kan
+
+503
+00:17:37,090 --> 00:17:39,090
+hal-hal yang sifatnya mungkin
+
+504
+00:17:39,090 --> 00:17:41,090
+engineering atau
+
+505
+00:17:41,090 --> 00:17:43,090
+teknis gitu ya
+
+506
+00:17:43,090 --> 00:17:45,090
+itu udah
+
+507
+00:17:45,090 --> 00:17:47,090
+udah di handle
+
+508
+00:17:47,090 --> 00:17:49,090
+sama agent dulu
+
+509
+00:17:49,090 --> 00:17:51,090
+jadi kita fokusnya ke
+
+510
+00:17:51,090 --> 00:17:53,090
+yang lebih ke
+
+511
+00:17:53,090 --> 00:17:55,090
+client gitu interfacing client
+
+512
+00:17:55,090 --> 00:17:57,090
+jadi kita udah damai dengan sisi-sisi
+
+513
+00:17:57,090 --> 00:17:59,090
+teknisnya dulu yang bisa mungkin
+
+514
+00:17:59,090 --> 00:18:01,090
+bisa
+
+515
+00:18:01,090 --> 00:18:03,090
+lebih jauhnya bisa kita tinggal
+
+516
+00:18:03,090 --> 00:18:05,090
+dan udah bisa kita tanyain aja
+
+517
+00:18:05,090 --> 00:18:07,090
+so far udah kayak gimana dan kita fokus kayak
+
+518
+00:18:07,090 --> 00:18:09,090
+ya udah outputnya apa
+
+519
+00:18:09,090 --> 00:18:11,090
+monitornya kayak gimana
+
+520
+00:18:11,090 --> 00:18:13,090
+terus goalsnya udah kecapai
+
+521
+00:18:13,090 --> 00:18:15,090
+atau belum gitu
+
+522
+00:18:15,090 --> 00:18:17,090
+kayak sesimple
+
+523
+00:18:17,090 --> 00:18:19,090
+kayak contohnya
+
+524
+00:18:19,090 --> 00:18:21,090
+ada beberapa client yang goalsnya mungkin
+
+525
+00:18:21,090 --> 00:18:23,090
+conversion rate kayak total booking
+
+526
+00:18:23,090 --> 00:18:25,090
+kita fokus di output-outputnya
+
+527
+00:18:25,090 --> 00:18:27,090
+itu sambil mungkin managing client
+
+528
+00:18:27,090 --> 00:18:29,090
+atau interfacing client
+
+529
+00:18:29,090 --> 00:18:31,090
+jadi kayak hal-hal teknis development
+
+530
+00:18:31,090 --> 00:18:33,090
+engineering kayak gitu udah
+
+531
+00:18:33,090 --> 00:18:35,090
+gak ada ini lagi
+
+532
+00:18:35,090 --> 00:18:37,090
+itu kalau
+
+533
+00:18:37,090 --> 00:18:39,090
+misalnya kalau di kita kan formasinya
+
+534
+00:18:39,090 --> 00:18:41,090
+ada engineering sama
+
+535
+00:18:41,090 --> 00:18:43,090
+non-tech gitu
+
+536
+00:18:43,090 --> 00:18:45,090
+dan goals itu bakal ngisi teknikalnya
+
+537
+00:18:45,090 --> 00:18:47,090
+terus si orang-orang itu
+
+538
+00:18:47,090 --> 00:18:49,090
+bakal jadi non-tech-nya
+
+539
+00:18:49,090 --> 00:18:51,090
+gitu ya
+
+540
+00:18:51,090 --> 00:18:53,090
+atau memang kedausia sekalian aja
+
+541
+00:18:53,090 --> 00:18:55,090
+facing sama stakeholder
+
+542
+00:18:55,090 --> 00:18:57,090
+nah sebenernya
+
+543
+00:18:57,090 --> 00:18:59,090
+iya
+
+544
+00:18:59,090 --> 00:19:01,090
+tapi sebenernya sih
+
+545
+00:19:01,090 --> 00:19:03,090
+di Aurora pun
+
+546
+00:19:03,090 --> 00:19:05,090
+kan di split jadi masih technical
+
+547
+00:19:05,090 --> 00:19:07,090
+dan non-technical ya
+
+548
+00:19:07,090 --> 00:19:09,090
+aku pun kan di technical itu tuh
+
+549
+00:19:09,090 --> 00:19:11,090
+fokusnya sih
+
+550
+00:19:11,090 --> 00:19:13,090
+sebenernya di workflow
+
+551
+00:19:13,090 --> 00:19:15,090
+gimana saya
+
+552
+00:19:15,090 --> 00:19:17,090
+yang pasti tuh
+
+553
+00:19:17,090 --> 00:19:19,090
+yang mungkin perlu kita
+
+554
+00:19:19,090 --> 00:19:21,090
+kita apa ya
+
+555
+00:19:21,090 --> 00:19:23,090
+sharing atau apapun itu
+
+556
+00:19:23,090 --> 00:19:25,090
+tuh kayaknya terkait
+
+557
+00:19:25,090 --> 00:19:27,090
+bikin agent ini tuh
+
+558
+00:19:27,090 --> 00:19:29,090
+gak underutilized gitu
+
+559
+00:19:29,090 --> 00:19:31,090
+kayak misal
+
+560
+00:19:31,090 --> 00:19:33,090
+bisa close gitu
+
+561
+00:19:33,090 --> 00:19:35,090
+workflow-nya close
+
+562
+00:19:35,090 --> 00:19:37,090
+jadi gak ada yang keputus gak ada yang nanggung gitu
+
+563
+00:19:37,090 --> 00:19:39,090
+oke flip
+
+564
+00:19:39,090 --> 00:19:41,090
+nah jadi
+
+565
+00:19:41,090 --> 00:19:43,090
+nanti ada yang bagian
+
+566
+00:19:43,090 --> 00:19:45,090
+tech-nya kayak kita perlu nyari
+
+567
+00:19:45,090 --> 00:19:47,090
+satu lagi yang bagian
+
+568
+00:19:47,090 --> 00:19:49,090
+non-tech-nya biar lengkap
+
+569
+00:19:49,090 --> 00:19:51,090
+satu paket FDE ini
+
+570
+00:19:51,090 --> 00:19:54,560
+kayaknya ya itu mungkin
+
+571
+00:19:54,560 --> 00:19:56,560
+gimana ya aku mungkin bisa tapi nanti
+
+572
+00:19:56,560 --> 00:19:58,560
+mungkin review emas juga ya
+
+573
+00:19:58,560 --> 00:20:00,560
+jadi
+
+574
+00:20:00,560 --> 00:20:02,560
+aku
+
+575
+00:20:02,560 --> 00:20:04,560
+aku kepikiran ya dari apa yang disampaikan mas
+
+576
+00:20:04,560 --> 00:20:06,560
+sebenernya oke kita
+
+577
+00:20:06,560 --> 00:20:08,560
+masih split di Aurora
+
+578
+00:20:08,560 --> 00:20:10,560
+technical non-technical
+
+579
+00:20:10,560 --> 00:20:12,560
+tapi sebenernya itu aku
+
+580
+00:20:12,560 --> 00:20:14,560
+aku agree juga kalau oke
+
+581
+00:20:14,560 --> 00:20:16,560
+di technical jangan sampai agent itu
+
+582
+00:20:16,560 --> 00:20:18,560
+underutilized
+
+583
+00:20:18,560 --> 00:20:20,560
+tapi menurutku di non-technical pun jangan sampai
+
+584
+00:20:20,560 --> 00:20:22,560
+underutilized sih
+
+585
+00:20:22,560 --> 00:20:24,560
+ngelihat kemarin
+
+586
+00:20:24,560 --> 00:20:26,560
+ini ya
+
+587
+00:20:26,560 --> 00:20:28,560
+sebenernya aku kan ini ya
+
+588
+00:20:28,560 --> 00:20:30,560
+baru adjustment PMQA juga ya
+
+589
+00:20:30,560 --> 00:20:32,560
+ngelihat
+
+590
+00:20:32,560 --> 00:20:34,560
+kan mas Hollis sama mbak Mans itu kan
+
+591
+00:20:34,560 --> 00:20:36,560
+bikin delivery package
+
+592
+00:20:36,560 --> 00:20:38,560
+itu kan
+
+593
+00:20:38,560 --> 00:20:40,560
+oke masih
+
+594
+00:20:40,560 --> 00:20:42,560
+babysit sih
+
+595
+00:20:42,560 --> 00:20:44,560
+kita masih dealing dengan human
+
+596
+00:20:44,560 --> 00:20:46,560
+masih konfirmasi masing-masing ini itu
+
+597
+00:20:46,560 --> 00:20:48,560
+tapi masih sedikit lagi untuk
+
+598
+00:20:48,560 --> 00:20:50,560
+apa namanya
+
+599
+00:20:50,560 --> 00:20:52,560
+prosesnya itu nggak bisa
+
+600
+00:20:52,560 --> 00:20:54,560
+close loop technical
+
+601
+00:20:54,560 --> 00:20:56,560
+tapi jangan sampai itu
+
+602
+00:20:56,560 --> 00:20:58,560
+nggak diutilized
+
+603
+00:20:58,560 --> 00:21:00,560
+menurutku tetap
+
+604
+00:21:00,560 --> 00:21:02,560
+bisa kita tetap bisa kita push utilization-nya
+
+605
+00:21:02,560 --> 00:21:04,560
+di bagian
+
+606
+00:21:04,560 --> 00:21:06,560
+non-technical terutama itu
+
+607
+00:21:06,560 --> 00:21:08,560
+klerikal-klerikal
+
+608
+00:21:08,560 --> 00:21:10,560
+things kayak
+
+609
+00:21:10,560 --> 00:21:12,560
+bikin MOM
+
+610
+00:21:12,560 --> 00:21:14,560
+terus kayak
+
+611
+00:21:14,560 --> 00:21:16,560
+bikin tracker API
+
+612
+00:21:16,560 --> 00:21:18,560
+makin tracker progress
+
+613
+00:21:18,560 --> 00:21:20,560
+macam-macam
+
+614
+00:21:20,560 --> 00:21:22,560
+dealing dengan ticket di GPM aja aku sekarang
+
+615
+00:21:22,560 --> 00:21:24,560
+literally nggak pernahin untuk GPM
+
+616
+00:21:24,560 --> 00:21:26,560
+selalu tanya cloud gitu
+
+617
+00:21:26,560 --> 00:21:28,560
+ya mungkin itu bisa
+
+618
+00:21:28,560 --> 00:21:30,560
+kita mau ngomongin
+
+619
+00:21:30,560 --> 00:21:32,560
+demo material ini
+
+620
+00:21:32,560 --> 00:21:34,560
+ya ya nggak apa-apa
+
+621
+00:21:34,560 --> 00:21:36,560
+ini bisa di contoh
+
+622
+00:21:36,560 --> 00:21:38,560
+berarti
+
+623
+00:21:38,560 --> 00:21:40,560
+dan nanti bakal ngisi
+
+624
+00:21:40,560 --> 00:21:42,560
+ngisi posisi yang
+
+625
+00:21:42,560 --> 00:21:44,560
+technical side-nya
+
+626
+00:21:44,560 --> 00:21:46,560
+gimana caranya biar
+
+627
+00:21:46,560 --> 00:21:48,560
+terus biar utuh
+
+628
+00:21:48,560 --> 00:21:50,560
+kan kita nggak cuma technical ya
+
+629
+00:21:50,560 --> 00:21:52,560
+ada untuk orang yang
+
+630
+00:21:52,560 --> 00:21:54,560
+facing sama client-nya
+
+631
+00:21:54,560 --> 00:21:56,560
+sama stakeholder dan lain sebagainya itu
+
+632
+00:21:56,560 --> 00:21:58,560
+non-technical-nya
+
+633
+00:21:58,560 --> 00:22:00,560
+kita perlu cari role model nih
+
+634
+00:22:00,560 --> 00:22:02,560
+siapa
+
+635
+00:22:02,560 --> 00:22:04,560
+output-nya
+
+636
+00:22:04,560 --> 00:22:06,560
+expectation-nya adalah di akhir
+
+637
+00:22:06,560 --> 00:22:08,560
+semua itu punya skill
+
+638
+00:22:08,560 --> 00:22:10,560
+technical sama non-technical
+
+639
+00:22:10,560 --> 00:22:12,560
+developer harus belajar non-technical
+
+640
+00:22:12,560 --> 00:22:14,560
+yang non-technical harus belajar
+
+641
+00:22:14,560 --> 00:22:16,560
+cara bikin fit
+
+642
+00:22:16,560 --> 00:22:18,560
+technical side-nya
+
+643
+00:22:18,560 --> 00:22:20,560
+jadi ya memang kayak gitu
+
+644
+00:22:20,560 --> 00:22:22,560
+2027 nanti arahnya kesana
+
+645
+00:22:22,560 --> 00:22:24,560
+makanya optional
+
+646
+00:22:24,560 --> 00:22:26,560
+kalau nggak ikut
+
+647
+00:22:26,560 --> 00:22:28,560
+seseluruhan ya nggak apa-apa
+
+648
+00:22:28,560 --> 00:22:30,560
+nggak akan dapet nilainya dapet feedback-nya
+
+649
+00:22:30,560 --> 00:22:32,560
+nanti bakal dapet feedback-nya
+
+650
+00:22:32,560 --> 00:22:34,560
+oke
+
+651
+00:22:34,560 --> 00:22:36,560
+kita ini tadi satu
+
+652
+00:22:36,560 --> 00:22:38,560
+bahasan langsung prerequisite
+
+653
+00:22:38,560 --> 00:22:40,560
+demo material roles ya
+
+654
+00:22:40,560 --> 00:22:42,560
+aku by the way
+
+655
+00:22:42,560 --> 00:22:44,560
+ini sedikit juga
+
+656
+00:22:44,560 --> 00:22:46,560
+aku bikin pipeline untuk yang non-technical
+
+657
+00:22:46,560 --> 00:22:48,560
+walaupun itu nggak auto-progress
+
+658
+00:22:48,560 --> 00:22:50,560
+tapi nanti mungkin
+
+659
+00:22:50,560 --> 00:22:52,560
+aku udah share ke Mas Colis
+
+660
+00:22:52,560 --> 00:22:54,560
+dan aku ngintak review Mas Colis itu
+
+661
+00:22:54,560 --> 00:22:56,560
+belum keluar
+
+662
+00:22:56,560 --> 00:22:58,560
+dia nggak komen apa-apa
+
+663
+00:22:58,560 --> 00:23:00,560
+udah merge aja mas
+
+664
+00:23:00,560 --> 00:23:02,560
+udah post aja mas
+
+665
+00:23:02,560 --> 00:23:04,560
+di review
+
+666
+00:23:04,560 --> 00:23:06,560
+mungkin aku nanti minta tolong
+
+667
+00:23:06,560 --> 00:23:08,560
+Mas Juang atau Mas Jaidwar
+
+668
+00:23:08,560 --> 00:23:10,560
+apa itu KPM ya?
+
+669
+00:23:10,560 --> 00:23:12,560
+bukan, delivery pipeline mas
+
+670
+00:23:12,560 --> 00:23:14,560
+jadi aku kan pernah sharing
+
+671
+00:23:14,560 --> 00:23:16,560
+di cloud group 3 soal KPM pipeline
+
+672
+00:23:18,560 --> 00:23:20,560
+Mbak Masan punya
+
+673
+00:23:20,560 --> 00:23:22,560
+PM package
+
+674
+00:23:22,560 --> 00:23:24,560
+jadi kayak skill-skill bikin-bikin
+
+675
+00:23:24,560 --> 00:23:26,560
+dokumen-dokumen gitu
+
+676
+00:23:26,560 --> 00:23:28,560
+jadi pipeline
+
+677
+00:23:28,560 --> 00:23:30,560
+nyampein blueprint
+
+678
+00:23:30,560 --> 00:23:32,560
+dan nyampein macem-macem
+
+679
+00:23:32,560 --> 00:23:34,560
+cuma dari
+
+680
+00:23:34,560 --> 00:23:36,560
+bisnis robot APO
+
+681
+00:23:36,560 --> 00:23:38,560
+sama nexus
+
+682
+00:23:38,560 --> 00:23:40,560
+kalau itu jalan
+
+683
+00:23:40,560 --> 00:23:42,560
+caranya
+
+684
+00:23:42,560 --> 00:23:44,560
+kalau itu jalan bakal bantu
+
+685
+00:23:44,560 --> 00:23:46,560
+PM atau menggantikan PM
+
+686
+00:23:46,560 --> 00:23:48,560
+atau gimana?
+
+687
+00:23:48,560 --> 00:23:50,560
+bantu PM dalam hal
+
+688
+00:23:50,560 --> 00:23:52,560
+segala sesuatu yang non-dealing
+
+689
+00:23:52,560 --> 00:23:54,560
+with client
+
+690
+00:23:54,560 --> 00:23:56,560
+kalau
+
+691
+00:23:56,560 --> 00:23:58,560
+kecuali komunikasi dengan client
+
+692
+00:23:58,560 --> 00:24:00,560
+itu bisa dilakukan
+
+693
+00:24:00,560 --> 00:24:02,560
+jadi nggak ada lagi PM
+
+694
+00:24:02,560 --> 00:24:04,560
+wah sibuk banget
+
+695
+00:24:04,560 --> 00:24:06,560
+padahal cuma 2 project
+
+696
+00:24:08,560 --> 00:24:10,560
+angle-nya seperti itu
+
+697
+00:24:10,560 --> 00:24:12,560
+aku nggak bilang
+
+698
+00:24:12,560 --> 00:24:14,560
+kalau sekarang aku kayak gitu
+
+699
+00:24:14,560 --> 00:24:16,560
+tapi aku masih sibuk
+
+700
+00:24:16,560 --> 00:24:18,560
+oh nggak, ini bukan ngomongin Mas Juang
+
+701
+00:24:18,560 --> 00:24:20,560
+ini ngomongin expectation
+
+702
+00:24:20,560 --> 00:24:22,560
+aku baru 360
+
+703
+00:24:22,560 --> 00:24:24,560
+sorry
+
+704
+00:24:30,560 --> 00:24:32,560
+ini udah jam 11.45 juga
+
+705
+00:24:32,560 --> 00:24:34,560
+arti kita
+
+706
+00:24:34,560 --> 00:24:36,560
+udah dapet sih
+
+707
+00:24:36,560 --> 00:24:38,560
+yang kurang lebih kerangkaannya
+
+708
+00:24:38,560 --> 00:24:40,560
+oh udah semuanya?
+
+709
+00:24:40,560 --> 00:24:42,560
+tinggal set wall-nya?
+
+710
+00:24:42,560 --> 00:24:44,560
+kayak bikin set wall kasaran
+
+711
+00:24:44,560 --> 00:24:46,560
+slot-nya itu ada berapa Mas?
+
+712
+00:24:46,560 --> 00:24:48,560
+kalau seminggu sekali
+
+713
+00:24:48,560 --> 00:24:50,560
+ini hitungnya 2 minggu sekali
+
+714
+00:24:50,560 --> 00:24:52,560
+terus sisa 5
+
+715
+00:24:52,560 --> 00:24:54,560
+nah itu
+
+716
+00:24:54,560 --> 00:24:56,560
+ini
+
+717
+00:24:56,560 --> 00:24:58,560
+buka kalender
+
+718
+00:25:00,560 --> 00:25:02,560
+aku bingung
+
+719
+00:25:02,560 --> 00:25:04,560
+kalau dari sini aja
+
+720
+00:25:04,560 --> 00:25:11,140
+itu udah
+
+721
+00:25:11,140 --> 00:25:16,820
+2 minggu sekali ya
+
+722
+00:25:16,820 --> 00:25:18,820
+atau kalau kita
+
+723
+00:25:18,820 --> 00:25:20,820
+kick off besok
+
+724
+00:25:20,820 --> 00:25:24,450
+untuk sharing-nya
+
+725
+00:25:24,450 --> 00:25:28,180
+nggak terlalu lama
+
+726
+00:25:28,180 --> 00:25:30,180
+iya, maksudnya 2 minggu itu
+
+727
+00:25:30,180 --> 00:25:35,380
+jadinya dikit banget nggak sih?
+
+728
+00:25:35,380 --> 00:25:37,380
+ini tuh berarti total 1 carter akan
+
+729
+00:25:37,380 --> 00:25:39,380
+berapa sharing Mas Juno?
+
+730
+00:25:39,380 --> 00:25:41,380
+nah itu belum tahu
+
+731
+00:25:41,380 --> 00:25:43,380
+kalau dipake format-nya
+
+732
+00:25:43,380 --> 00:25:45,380
+happy hour
+
+733
+00:25:45,380 --> 00:25:47,380
+2 minggu sekali
+
+734
+00:25:47,380 --> 00:25:49,380
+desember itu
+
+735
+00:25:49,380 --> 00:25:51,380
+nyaris kalau misalnya kita pentoptin kan
+
+736
+00:25:51,380 --> 00:25:53,380
+2 desember
+
+737
+00:25:53,380 --> 00:25:55,380
+ya 2 kan
+
+738
+00:25:55,380 --> 00:25:57,380
+sorry, 2 desember 2
+
+739
+00:25:57,380 --> 00:25:59,380
+karena 2-2 itu
+
+740
+00:25:59,380 --> 00:26:01,380
+5 tahun sampai tahun baru kan banyak
+
+741
+00:26:01,380 --> 00:26:03,380
+yang habis ini cuti
+
+742
+00:26:03,380 --> 00:26:05,380
+berarti sampai 15
+
+743
+00:26:05,380 --> 00:26:07,380
+terus November berapa?
+
+744
+00:26:07,380 --> 00:26:09,380
+2
+
+745
+00:26:09,380 --> 00:26:11,380
+2 juga
+
+746
+00:26:11,380 --> 00:26:13,380
+terus kita
+
+747
+00:26:13,380 --> 00:26:15,380
+yang bulan ini sisa
+
+748
+00:26:15,380 --> 00:26:17,380
+1
+
+749
+00:26:17,380 --> 00:26:19,380
+5
+
+750
+00:26:19,380 --> 00:26:21,380
+kalau
+
+751
+00:26:21,380 --> 00:26:23,380
+oke minimal
+
+752
+00:26:23,380 --> 00:26:25,380
+aku tulisnya tuh kemarin minimal 5
+
+753
+00:26:25,380 --> 00:26:27,380
+atau lebih dari atau sama dengan 5
+
+754
+00:26:27,380 --> 00:26:29,380
+minimal 5
+
+755
+00:26:29,380 --> 00:26:31,380
+kalau mau lebih
+
+756
+00:26:31,380 --> 00:26:33,380
+boleh aja sih
+
+757
+00:26:33,380 --> 00:26:35,380
+karena tugasku sekarang kayaknya
+
+758
+00:26:35,380 --> 00:26:37,380
+lebih banyak bakal mantau yang ini
+
+759
+00:26:37,380 --> 00:26:39,380
+ketimbang sibuk sama projek
+
+760
+00:26:39,380 --> 00:26:41,380
+jadi kayak misalnya
+
+761
+00:26:41,380 --> 00:26:43,380
+ada 10 orang nih
+
+762
+00:26:43,380 --> 00:26:45,380
+ada 5 yang ketinggalan
+
+763
+00:26:45,380 --> 00:26:47,380
+ya mungkin aku bakal intense buat nge-post mereka
+
+764
+00:26:47,380 --> 00:26:49,380
+biar nggak ketinggalan
+
+765
+00:26:49,380 --> 00:26:51,380
+i see
+
+766
+00:26:53,380 --> 00:26:55,380
+terus setelahnya akhirnya
+
+767
+00:26:55,380 --> 00:26:57,380
+yang tehnikal kapan?
+
+768
+00:26:57,380 --> 00:26:59,380
+ini kapan?
+
+769
+00:26:59,380 --> 00:27:01,380
+kan 5, pakai asumsi 5 aja
+
+770
+00:27:01,380 --> 00:27:03,380
+yang pertama akhir dahul sih pasti
+
+771
+00:27:03,380 --> 00:27:05,380
+mas Shair
+
+772
+00:27:05,380 --> 00:27:07,380
+mas Shair kapan?
+
+773
+00:27:07,380 --> 00:27:10,910
+minggu ini? minggu depan?
+
+774
+00:27:10,910 --> 00:27:12,910
+minggu depan
+
+775
+00:27:12,910 --> 00:27:14,910
+ntar sore juga nggak apa
+
+776
+00:27:14,910 --> 00:27:18,420
+minggu depan
+
+777
+00:27:20,420 --> 00:27:22,420
+minggu depan tuh
+
+778
+00:27:22,420 --> 00:27:24,420
+masih ayannya sama aku
+
+779
+00:27:24,420 --> 00:27:26,420
+kayak banyak yang kebagian ISO
+
+780
+00:27:26,420 --> 00:27:28,420
+kan kita ada audit
+
+781
+00:27:28,420 --> 00:27:33,550
+ee audit
+
+782
+00:27:39,090 --> 00:27:41,090
+berapa lama mas
+
+783
+00:27:41,090 --> 00:27:43,090
+sharing
+
+784
+00:27:43,090 --> 00:27:45,090
+Verdaus
+
+785
+00:27:45,090 --> 00:27:47,090
+bukan tehnikal kan
+
+786
+00:27:47,090 --> 00:27:49,090
+bukan
+
+787
+00:27:49,090 --> 00:27:51,090
+sharing
+
+788
+00:27:55,090 --> 00:27:57,090
+berapa lama ya?
+
+789
+00:27:57,090 --> 00:27:59,090
+aku sih lebih inginnya
+
+790
+00:27:59,090 --> 00:28:01,090
+interaktif aja sih
+
+791
+00:28:01,090 --> 00:28:03,090
+nanya-nanya
+
+792
+00:28:03,090 --> 00:28:05,090
+apa yang sekarang
+
+793
+00:28:05,090 --> 00:28:07,090
+kayaknya mereka nganggap itu
+
+794
+00:28:07,090 --> 00:28:09,090
+blocker dan kayaknya nggak mungkin
+
+795
+00:28:09,090 --> 00:28:11,090
+diutilize AI itu apa
+
+796
+00:28:11,090 --> 00:28:13,090
+terus kenapa
+
+797
+00:28:13,090 --> 00:28:15,090
+kenapa nggak
+
+798
+00:28:15,090 --> 00:28:17,090
+kenapa nggak close sekali
+
+799
+00:28:17,090 --> 00:28:19,090
+nanya-nanya
+
+800
+00:28:19,090 --> 00:28:21,090
+aku jadi kepikiran
+
+801
+00:28:21,090 --> 00:28:23,090
+gimana recording aja
+
+802
+00:28:23,090 --> 00:28:25,090
+both yang sisi
+
+803
+00:28:25,090 --> 00:28:27,090
+tehnikal dan non-technikal
+
+804
+00:28:27,090 --> 00:28:29,090
+recording tadi di-share
+
+805
+00:28:29,090 --> 00:28:31,090
+nanti sesinya minggu depan itu
+
+806
+00:28:31,090 --> 00:28:33,090
+pure cuma tanya aja
+
+807
+00:28:33,090 --> 00:28:35,090
+wow bagusnya nggak
+
+808
+00:28:37,090 --> 00:28:39,090
+lagi-lagi pula kita
+
+809
+00:28:39,090 --> 00:28:41,090
+itu tadi ya, lagi-lagi
+
+810
+00:28:41,090 --> 00:28:43,090
+itu optional
+
+811
+00:28:43,090 --> 00:28:45,090
+mending kita
+
+812
+00:28:45,090 --> 00:28:47,090
+orang-orang yang commit
+
+813
+00:28:47,090 --> 00:28:49,090
+sekalian aja
+
+814
+00:28:51,090 --> 00:28:53,090
+boleh mas
+
+815
+00:28:53,090 --> 00:28:55,090
+berarti dibesah gitu ya
+
+816
+00:28:55,090 --> 00:28:57,090
+ininya
+
+817
+00:28:57,090 --> 00:28:59,090
+di record abis itu
+
+818
+00:28:59,090 --> 00:29:01,090
+next tanya jawab gitu atau gimana?
+
+819
+00:29:01,090 --> 00:29:03,090
+bukan, jadi sharing besok itu
+
+820
+00:29:03,090 --> 00:29:05,090
+hari ini atau sore ini
+
+821
+00:29:05,090 --> 00:29:07,090
+atau weekend ini atau Senin besok
+
+822
+00:29:07,090 --> 00:29:09,090
+itu mas Shahid bikin
+
+823
+00:29:09,090 --> 00:29:11,090
+recording, aku bikin recording nggak terkala
+
+824
+00:29:11,090 --> 00:29:13,090
+jadi untuk tehnikal dan non-technikal
+
+825
+00:29:15,090 --> 00:29:17,090
+terus
+
+826
+00:29:17,090 --> 00:29:19,090
+aku entah siapa ya nanti ya
+
+827
+00:29:21,090 --> 00:29:23,090
+terus nanti di sharing
+
+828
+00:29:23,090 --> 00:29:25,090
+yang minggu depan itu pure cuma tanya-jawab
+
+829
+00:29:25,090 --> 00:29:27,090
+baik itu dari sisi tehnikal
+
+830
+00:29:27,090 --> 00:29:29,090
+non-technikal
+
+831
+00:29:29,090 --> 00:29:31,090
+dan sekaligus nanti ada
+
+832
+00:29:31,090 --> 00:29:33,090
+mungkin kayak
+
+833
+00:29:33,090 --> 00:29:35,090
+sedikit aja kayak goalsnya di ending
+
+834
+00:29:35,090 --> 00:29:37,090
+sharing sessionnya itu apa
+
+835
+00:29:37,090 --> 00:29:39,090
+baru itu dibuka
+
+836
+00:29:39,090 --> 00:29:41,090
+besok
+
+837
+00:29:41,090 --> 00:29:43,090
+minggu depan
+
+838
+00:29:43,090 --> 00:29:45,090
+jadi kayak videonya sih ini mas asing
+
+839
+00:29:45,090 --> 00:29:47,090
+jadi materi asing keranus gitu mas
+
+840
+00:29:47,090 --> 00:29:49,090
+how?
+
+841
+00:29:49,090 --> 00:29:51,090
+oh materi ya?
+
+842
+00:29:51,090 --> 00:29:53,090
+jadi kita bisa fokus tanya-jawab
+
+843
+00:29:53,090 --> 00:29:55,090
+waktu ini
+
+844
+00:29:57,090 --> 00:29:59,090
+minta Firdaus buat bikin slide
+
+845
+00:29:59,090 --> 00:30:01,090
+menalin dirinya
+
+846
+00:30:01,090 --> 00:30:03,090
+dia sudah ngapain aja, kemarin mas Shahid
+
+847
+00:30:03,090 --> 00:30:05,090
+kayaknya share metric Firdaus ya
+
+848
+00:30:05,090 --> 00:30:07,090
+udah menyelesain berapa tiket
+
+849
+00:30:07,090 --> 00:30:09,090
+dan lain sebagainya
+
+850
+00:30:09,090 --> 00:30:11,090
+iya ya itu
+
+851
+00:30:11,090 --> 00:30:13,090
+itu aja sih
+
+852
+00:30:13,090 --> 00:30:15,090
+kayaknya temen-temen juga
+
+853
+00:30:15,090 --> 00:30:17,090
+udah lumayan aware kayak Firdaus
+
+854
+00:30:17,090 --> 00:30:19,090
+ini ngapain dengan kayak kemarin
+
+855
+00:30:19,090 --> 00:30:21,090
+yang video dan
+
+856
+00:30:21,090 --> 00:30:23,090
+pdf itu juga kan
+
+857
+00:30:23,090 --> 00:30:25,090
+udah ada ya
+
+858
+00:30:25,090 --> 00:30:27,090
+ada satu flow-nya kayak dia tuh ngapain
+
+859
+00:30:27,090 --> 00:30:29,090
+discipline flow-nya ngapain
+
+860
+00:30:29,090 --> 00:30:31,090
+itu kayaknya udah cukup
+
+861
+00:30:31,090 --> 00:30:33,090
+juga sih
+
+862
+00:30:33,090 --> 00:30:35,090
+minta temen-temen
+
+863
+00:30:35,090 --> 00:30:37,090
+buat baca itu
+
+864
+00:30:37,090 --> 00:30:39,090
+terus nanti sisanya
+
+865
+00:30:39,090 --> 00:30:41,090
+sharing tanya-jawab
+
+866
+00:30:41,090 --> 00:30:43,090
+mas Shahid yang
+
+867
+00:30:43,090 --> 00:30:45,090
+mandu
+
+868
+00:30:45,090 --> 00:30:47,090
+iya
+
+869
+00:30:47,090 --> 00:30:49,090
+sharing kayaknya kan
+
+870
+00:30:49,090 --> 00:30:51,090
+emang maksimal berapa mas Juna?
+
+871
+00:30:51,090 --> 00:30:53,090
+berapa jam?
+
+872
+00:30:53,090 --> 00:30:55,090
+ngikut formatnya happy hour
+
+873
+00:30:55,090 --> 00:30:57,090
+happy hour berapa?
+
+874
+00:30:57,090 --> 00:30:59,090
+sejam kali happy hour
+
+875
+00:31:01,090 --> 00:31:03,090
+sejam ya paling ini kan mas Juna
+
+876
+00:31:03,090 --> 00:31:05,090
+yang kemarin
+
+877
+00:31:05,090 --> 00:31:07,090
+slide-nya aku ngisi
+
+878
+00:31:07,090 --> 00:31:09,090
+di peken Jogja kan sebenernya
+
+879
+00:31:09,090 --> 00:31:11,090
+kayaknya kurang lebih akan kayak gitu
+
+880
+00:31:11,090 --> 00:31:13,090
+itu kan di depan-depan banyak yapping-yapping
+
+881
+00:31:13,090 --> 00:31:15,090
+kan ini di skip
+
+882
+00:31:15,090 --> 00:31:17,090
+apa namanya
+
+883
+00:31:17,090 --> 00:31:19,090
+analog itu di skip aja
+
+884
+00:31:19,090 --> 00:31:21,090
+biar cepet langsung ke teknis gitu
+
+885
+00:31:21,090 --> 00:31:23,090
+ke loop itu tuh paling
+
+886
+00:31:23,090 --> 00:31:25,090
+nggak sampe
+
+887
+00:31:25,090 --> 00:31:27,090
+10-15 menit lah
+
+888
+00:31:27,090 --> 00:31:29,090
+banyak banget sisanya
+
+889
+00:31:29,090 --> 00:31:31,090
+tanya-jawab
+
+890
+00:31:31,090 --> 00:31:33,090
+tanya sisanya tanya-jawab
+
+891
+00:31:33,090 --> 00:31:35,090
+nggak mau atau malah
+
+892
+00:31:35,090 --> 00:31:37,090
+justru karena memang cuma sedikit
+
+893
+00:31:37,090 --> 00:31:39,090
+yaudah singkronos aja
+
+894
+00:31:39,090 --> 00:31:41,090
+10-15 menit di ini
+
+895
+00:31:41,090 --> 00:31:43,090
+jadi nanti emang meeting-nya
+
+896
+00:31:43,090 --> 00:31:45,090
+itu tanya-jawab
+
+897
+00:31:45,090 --> 00:31:47,090
+kayaknya malah lebih hidup
+
+898
+00:31:47,090 --> 00:31:49,090
+nggak tau sih
+
+899
+00:31:49,090 --> 00:31:51,090
+aku paham
+
+900
+00:31:51,090 --> 00:31:53,090
+kalau mas Hayi 300 sejam
+
+901
+00:31:53,090 --> 00:31:55,090
+kebanyakan apa kurang
+
+902
+00:31:55,090 --> 00:31:57,090
+nggak tau nanti audienya gimana
+
+903
+00:31:59,090 --> 00:32:01,090
+feeling-mu gimana?
+
+904
+00:32:01,090 --> 00:32:03,090
+aktif nggak ya kira-kira ya?
+
+905
+00:32:03,090 --> 00:32:05,090
+asumsi-nya
+
+906
+00:32:05,090 --> 00:32:07,090
+anggap aja nggak aktif
+
+907
+00:32:07,090 --> 00:32:09,090
+nggak cuma mas Shahid sih mas
+
+908
+00:32:09,090 --> 00:32:11,090
+juang BTW
+
+909
+00:32:11,090 --> 00:32:13,090
+emang sekalian aja
+
+910
+00:32:13,090 --> 00:32:15,090
+satu sesi kita ngomongin
+
+911
+00:32:15,090 --> 00:32:17,090
+teknikal-non-teknikal
+
+912
+00:32:17,090 --> 00:32:19,090
+tanya-jawab teknikal-non-teknikal
+
+913
+00:32:19,090 --> 00:32:21,090
+utilize
+
+914
+00:32:21,090 --> 00:32:23,090
+teknikal di mas Shahid
+
+915
+00:32:23,090 --> 00:32:25,090
+nanti tanya-jawabnya
+
+916
+00:32:25,090 --> 00:32:27,090
+utilize non-teknikal nanti bisa tanya-jawab ke aku
+
+917
+00:32:27,090 --> 00:32:29,090
+maybe
+
+918
+00:32:29,090 --> 00:32:31,090
+jadi memang aku expect
+
+919
+00:32:31,090 --> 00:32:33,090
+memang sejam
+
+920
+00:32:33,090 --> 00:32:36,850
+pas mungkin
+
+921
+00:32:36,850 --> 00:32:38,850
+gini maksudku
+
+922
+00:32:38,850 --> 00:32:40,850
+kalau mas Shahid kan ngasih materinya
+
+923
+00:32:40,850 --> 00:32:42,850
+misalnya mau sharing atau cerita
+
+924
+00:32:42,850 --> 00:32:44,850
+10-15 menit kayaknya
+
+925
+00:32:44,850 --> 00:32:46,850
+cukup ya
+
+926
+00:32:46,850 --> 00:32:48,850
+agak-agak khawatir
+
+927
+00:32:48,850 --> 00:32:50,850
+tergantung banyak yang nanya atau nggak
+
+928
+00:32:50,850 --> 00:32:52,850
+bisa jadi banyak yang nanya
+
+929
+00:32:52,850 --> 00:32:54,850
+kalau banyak yang nanya
+
+930
+00:32:54,850 --> 00:32:56,850
+mungkin sisa setengah jam
+
+931
+00:32:56,850 --> 00:32:58,850
+45 menit tuh bagus juga
+
+932
+00:32:58,850 --> 00:33:00,850
+beberapa pertanyaan tuh kayak
+
+933
+00:33:00,850 --> 00:33:02,850
+mungkin banyak yang teknis ya
+
+934
+00:33:02,850 --> 00:33:04,850
+kayak gimana bikin
+
+935
+00:33:04,850 --> 00:33:06,850
+virtusnya
+
+936
+00:33:06,850 --> 00:33:08,850
+cara ngelatih kira-kira ini
+
+937
+00:33:08,850 --> 00:33:10,850
+mungkin 15 menit lebih ya
+
+938
+00:33:10,850 --> 00:33:12,850
+30 menit
+
+939
+00:33:12,850 --> 00:33:14,850
+sisanya nanti tetep kita fokuskan aja
+
+940
+00:33:14,850 --> 00:33:16,850
+kalau kamu mau jadi
+
+941
+00:33:16,850 --> 00:33:18,850
+all-round FDA gitu
+
+942
+00:33:18,850 --> 00:33:20,850
+semua hal yang berkaitan
+
+943
+00:33:20,850 --> 00:33:22,850
+teknis tuh ini loh
+
+944
+00:33:22,850 --> 00:33:24,850
+kayak virta halus gitu
+
+945
+00:33:24,850 --> 00:33:26,850
+menurutku sih cukup
+
+946
+00:33:26,850 --> 00:33:28,850
+sejam
+
+947
+00:33:28,850 --> 00:33:30,850
+kalau nggak cukup di-buffer aja
+
+948
+00:33:30,850 --> 00:33:32,850
+kayaknya kan sejam setengah atau dua
+
+949
+00:33:32,850 --> 00:33:34,850
+gitu
+
+950
+00:33:34,850 --> 00:33:36,850
+banyakan juga ya weh
+
+951
+00:33:38,850 --> 00:33:40,850
+kalau ada yang meeting sebelah
+
+952
+00:33:40,850 --> 00:33:42,850
+ya nggak apa-apa juga
+
+953
+00:33:42,850 --> 00:33:44,850
+oh kan cubic plot
+
+954
+00:33:44,850 --> 00:33:46,850
+yang meeting sebelah nggak apa-apa nggak jauhin
+
+955
+00:33:46,850 --> 00:33:48,850
+tapi kalian bisa lihat
+
+956
+00:33:50,850 --> 00:33:52,850
+ya itu sih bener
+
+957
+00:33:52,850 --> 00:33:54,850
+dan untuk next-nextnya itu
+
+958
+00:33:54,850 --> 00:33:56,850
+udah aku kurang tahu sih
+
+959
+00:33:56,850 --> 00:33:58,850
+next-nextnya
+
+960
+00:33:58,850 --> 00:34:00,850
+berarti bakal ini ya
+
+961
+00:34:00,850 --> 00:34:02,850
+bakal mulai ngerjain project
+
+962
+00:34:02,850 --> 00:34:04,850
+meeting berikutnya
+
+963
+00:34:04,850 --> 00:34:06,850
+tolong
+
+964
+00:34:06,850 --> 00:34:08,850
+kita kan ada 5 slot
+
+965
+00:34:08,850 --> 00:34:10,850
+slot 1, Gafie tahu slot 2 itu
+
+966
+00:34:10,850 --> 00:34:12,850
+aku ingin tahu
+
+967
+00:34:12,850 --> 00:34:14,850
+ekspektasinya
+
+968
+00:34:14,850 --> 00:34:16,850
+run workflow VM itu gimana
+
+969
+00:34:16,850 --> 00:34:18,850
+cuman success story-nya
+
+970
+00:34:18,850 --> 00:34:20,850
+belum tahu ya siapa ya
+
+971
+00:34:20,850 --> 00:34:22,850
+belum ada Rio Saga
+
+972
+00:34:22,850 --> 00:34:24,850
+aku mau
+
+973
+00:34:24,850 --> 00:34:26,850
+kasih lihat yang Ateation
+
+974
+00:34:26,850 --> 00:34:28,850
+itu kan pengennya
+
+975
+00:34:28,850 --> 00:34:30,850
+ngereclip
+
+976
+00:34:30,850 --> 00:34:32,850
+ngasih contoh lah
+
+977
+00:34:32,850 --> 00:34:34,850
+ngomong technical itu
+
+978
+00:34:34,850 --> 00:34:36,850
+kayak gini lho
+
+979
+00:34:36,850 --> 00:34:38,850
+sayangnya yang training aja aku
+
+980
+00:34:38,850 --> 00:34:40,850
+technical side
+
+981
+00:34:40,850 --> 00:34:42,850
+aku udah minta
+
+982
+00:34:42,850 --> 00:34:44,850
+bahkan aku udah minta
+
+983
+00:34:44,850 --> 00:34:46,850
+Ateation nya itu ya
+
+984
+00:34:46,850 --> 00:34:48,850
+aku kasih tahu ya mbak Manz tuh kayak gini lho
+
+985
+00:34:48,850 --> 00:34:50,850
+orangnya kamu diemin dia
+
+986
+00:34:50,850 --> 00:34:52,850
+pokoknya buat biar dia itu
+
+987
+00:34:52,850 --> 00:34:54,850
+sering ngobrol sama Ateation
+
+988
+00:34:54,850 --> 00:34:56,850
+pun nggak dilakukan
+
+989
+00:34:56,850 --> 00:34:58,850
+sama sini kayaknya mending
+
+990
+00:34:58,850 --> 00:35:00,850
+jadi mungkin masih ada sisa
+
+991
+00:35:00,850 --> 00:35:02,850
+2-3 minggu
+
+992
+00:35:02,850 --> 00:35:04,850
+kalau mau nanti mungkin Ateation nya bisa utilize
+
+993
+00:35:04,850 --> 00:35:06,850
+represent si non-technical nya
+
+994
+00:35:06,850 --> 00:35:08,850
+oh
+
+995
+00:35:08,850 --> 00:35:10,850
+aku jadi kepikiran
+
+996
+00:35:10,850 --> 00:35:12,850
+berarti untuk timeline nya berarti
+
+997
+00:35:12,850 --> 00:35:14,850
+apa jadi kita bisa aja
+
+998
+00:35:14,850 --> 00:35:16,850
+untuk technical non-technical
+
+999
+00:35:16,850 --> 00:35:18,850
+dan untuk tugasnya juga
+
+1000
+00:35:18,850 --> 00:35:20,850
+untuk tugas bikin
+
+1001
+00:35:20,850 --> 00:35:22,850
+project nya juga kita bisa
+
+1002
+00:35:22,850 --> 00:35:24,850
+technical non-technical
+
+1003
+00:35:24,850 --> 00:35:26,850
+jadi kayak
+
+1004
+00:35:26,850 --> 00:35:28,850
+pertama memang technical
+
+1005
+00:35:28,850 --> 00:35:30,850
+memang
+
+1006
+00:35:30,850 --> 00:35:32,850
+tugas setelah
+
+1007
+00:35:32,850 --> 00:35:34,850
+nanti sharing Verdaus adalah
+
+1008
+00:35:34,850 --> 00:35:36,850
+udah semacam
+
+1009
+00:35:36,850 --> 00:35:38,850
+ada spek
+
+1010
+00:35:38,850 --> 00:35:40,850
+katakan lah kali ya
+
+1011
+00:35:40,850 --> 00:35:42,850
+spek yang emang kudu dikerjain
+
+1012
+00:35:42,850 --> 00:35:44,850
+sama temen-temen gitu
+
+1013
+00:35:46,850 --> 00:35:48,850
+dari sisi technical nya
+
+1014
+00:35:48,850 --> 00:35:50,850
+terus nanti untuk
+
+1015
+00:35:50,850 --> 00:35:52,850
+apa namanya
+
+1016
+00:35:52,850 --> 00:35:54,850
+sisi non-technical
+
+1017
+00:35:54,850 --> 00:35:56,850
+nya itu mungkin
+
+1018
+00:35:56,850 --> 00:35:58,850
+nggak bisa replicate
+
+1019
+00:35:58,850 --> 00:36:00,850
+daily semuanya
+
+1020
+00:36:00,850 --> 00:36:02,850
+cuma mungkin katakan lah
+
+1021
+00:36:02,850 --> 00:36:04,850
+kan ini udah siap
+
+1022
+00:36:04,850 --> 00:36:06,850
+udah siap dev
+
+1023
+00:36:06,850 --> 00:36:08,850
+beneran udah dev
+
+1024
+00:36:08,850 --> 00:36:10,850
+nah nanti
+
+1025
+00:36:10,850 --> 00:36:12,850
+3 minggu atau 2 minggu terakhir
+
+1026
+00:36:12,850 --> 00:36:14,850
+ngomongin soal
+
+1027
+00:36:14,850 --> 00:36:16,850
+workflow contact
+
+1028
+00:36:16,850 --> 00:36:18,850
+dan tugas-tugas nya adalah
+
+1029
+00:36:18,850 --> 00:36:20,850
+verify
+
+1030
+00:36:20,850 --> 00:36:22,850
+ticket
+
+1031
+00:36:22,850 --> 00:36:24,850
+dari sisi end user
+
+1032
+00:36:24,850 --> 00:36:26,850
+terus nanti juga
+
+1033
+00:36:26,850 --> 00:36:28,850
+mindah-mindahin ticket
+
+1034
+00:36:28,850 --> 00:36:30,850
+terus nanti juga
+
+1035
+00:36:30,850 --> 00:36:32,850
+UAT done by
+
+1036
+00:36:32,850 --> 00:36:34,850
+akhir sesi
+
+1037
+00:36:34,850 --> 00:36:36,850
+sisi kelima
+
+1038
+00:36:36,850 --> 00:36:38,850
+UAT semua orang
+
+1039
+00:36:38,850 --> 00:36:40,850
+UAT semua
+
+1040
+00:36:40,850 --> 00:36:42,850
+semua peserta nya
+
+1041
+00:36:42,850 --> 00:36:44,850
+kayak mini UAT masing-masing
+
+1042
+00:36:44,850 --> 00:36:46,850
+project nya
+
+1043
+00:36:48,850 --> 00:36:50,850
+oke aku
+
+1044
+00:36:50,850 --> 00:36:52,850
+berarti kalau mau ada
+
+1045
+00:36:52,850 --> 00:36:54,850
+kalau VR itu kayaknya
+
+1046
+00:36:54,850 --> 00:36:56,850
+harus lengkap dulu deh
+
+1047
+00:36:56,850 --> 00:36:58,850
+technical
+
+1048
+00:36:58,850 --> 00:37:00,850
+showcase tadi
+
+1049
+00:37:00,850 --> 00:37:02,850
+yang technical
+
+1050
+00:37:02,850 --> 00:37:04,850
+terdaus, yang non-technical
+
+1051
+00:37:04,850 --> 00:37:06,850
+mungkin bisa jadi si mas Yian
+
+1052
+00:37:06,850 --> 00:37:08,850
+atau agent
+
+1053
+00:37:08,850 --> 00:37:10,850
+pertemuan ketiganya itu baru
+
+1054
+00:37:10,850 --> 00:37:12,850
+nanti kita bisa running project
+
+1055
+00:37:12,850 --> 00:37:14,850
+jadi orkestratornya
+
+1056
+00:37:14,850 --> 00:37:16,850
+orang itu
+
+1057
+00:37:16,850 --> 00:37:18,850
+orkestrasi
+
+1058
+00:37:18,850 --> 00:37:20,850
+agent nya apapun itu namanya
+
+1059
+00:37:20,850 --> 00:37:22,850
+agent technical dan non-technical
+
+1060
+00:37:22,850 --> 00:37:24,850
+dia nge-orkestrate
+
+1061
+00:37:24,850 --> 00:37:26,850
+project satu orang itu
+
+1062
+00:37:26,850 --> 00:37:28,850
+handle nya gimana sih
+
+1063
+00:37:28,850 --> 00:37:30,850
+terus
+
+1064
+00:37:30,850 --> 00:37:32,850
+kalau mau end-to-end ya mas ya
+
+1065
+00:37:32,850 --> 00:37:34,850
+ya sisa
+
+1066
+00:37:34,850 --> 00:37:36,850
+tiga quarter
+
+1067
+00:37:36,850 --> 00:37:38,850
+nanti buat contoh aja karena udah
+
+1068
+00:37:38,850 --> 00:37:40,850
+dikasih contoh
+
+1069
+00:37:40,850 --> 00:37:42,850
+ketemuan ke
+
+1070
+00:37:42,850 --> 00:37:44,850
+dua, tiga, empat itu ya demode
+
+1071
+00:37:44,850 --> 00:37:46,850
+aja siapa yang mau menunjukin
+
+1072
+00:37:46,850 --> 00:37:48,850
+siapa yang mau cerita
+
+1073
+00:37:48,850 --> 00:37:50,850
+jadi aku mau suling mas Adi
+
+1074
+00:37:50,850 --> 00:37:52,850
+mas Adi itu
+
+1075
+00:37:52,850 --> 00:37:54,850
+semua project
+
+1076
+00:37:54,850 --> 00:37:56,850
+meskipun internal ya
+
+1077
+00:37:56,850 --> 00:37:58,850
+mulai dari getting requirement
+
+1078
+00:37:58,850 --> 00:38:00,850
+ngerjain sampai nge-test
+
+1079
+00:38:00,850 --> 00:38:02,850
+nge-test ini termasuk automate
+
+1080
+00:38:02,850 --> 00:38:04,850
+sama manual ya
+
+1081
+00:38:04,850 --> 00:38:06,850
+itu mas Adi, minggu ini aku ajar
+
+1082
+00:38:06,850 --> 00:38:08,850
+dia caranya run UAT
+
+1083
+00:38:08,850 --> 00:38:10,850
+terus dia bikin BST
+
+1084
+00:38:10,850 --> 00:38:12,850
+sama
+
+1085
+00:38:12,850 --> 00:38:14,850
+dan lain sebagainya end-to-end gitu
+
+1086
+00:38:14,850 --> 00:38:16,850
+kalau dia berhasil nanti dia kandidat
+
+1087
+00:38:16,850 --> 00:38:18,850
+yang isi sharing
+
+1088
+00:38:18,850 --> 00:38:20,850
+nomor tiga nya
+
+1089
+00:38:20,850 --> 00:38:22,850
+mas Adi
+
+1090
+00:38:22,850 --> 00:38:24,850
+yang member baru
+
+1091
+00:38:28,850 --> 00:38:30,850
+nah Adi ini bisa
+
+1092
+00:38:30,850 --> 00:38:32,850
+yang lain harusnya bisa
+
+1093
+00:38:32,850 --> 00:38:34,850
+lebih mudah ngajarin orang baru ya
+
+1094
+00:38:34,850 --> 00:38:36,850
+ketimbang orang lama
+
+1095
+00:38:36,850 --> 00:38:38,850
+kelas kasang ya
+
+1096
+00:38:38,850 --> 00:38:40,850
+iya
+
+1097
+00:38:40,850 --> 00:38:42,850
+ini atas
+
+1098
+00:38:42,850 --> 00:38:44,850
+udah baru training mas Juang
+
+1099
+00:38:44,850 --> 00:38:46,850
+iya aku rencananya
+
+1100
+00:38:46,850 --> 00:38:48,850
+abis ini ngobrol sama mas Juno
+
+1101
+00:38:48,850 --> 00:38:50,850
+gak masih sempet
+
+1102
+00:38:50,850 --> 00:38:52,850
+itu mas Juno tadi
+
+1103
+00:38:52,850 --> 00:38:54,850
+sharing keempat sama kelima
+
+1104
+00:38:54,850 --> 00:38:56,850
+itu aku yakin banyak orang yang ngantri
+
+1105
+00:38:56,850 --> 00:38:58,850
+masak mau presen-presen
+
+1106
+00:38:58,850 --> 00:39:00,850
+kasih feedback atau tanya
+
+1107
+00:39:00,850 --> 00:39:02,850
+oke oke
+
+1108
+00:39:02,850 --> 00:39:04,850
+padat sekali ya tapi oke sih
+
+1109
+00:39:04,850 --> 00:39:06,850
+menurutku
+
+1110
+00:39:06,850 --> 00:39:08,850
+besok mas Shahid
+
+1111
+00:39:08,850 --> 00:39:10,850
+sharing tadi 15 menit
+
+1112
+00:39:10,850 --> 00:39:12,850
+atau mau bikin materi juga boleh
+
+1113
+00:39:12,850 --> 00:39:14,850
+fokus untuk meetingnya adalah
+
+1114
+00:39:14,850 --> 00:39:16,850
+tanya-jawab
+
+1115
+00:39:16,850 --> 00:39:18,850
+week selanjutnya
+
+1116
+00:39:18,850 --> 00:39:20,850
+mas Shahid mungkin sama
+
+1117
+00:39:20,850 --> 00:39:22,850
+konsepnya kayak gitu
+
+1118
+00:39:22,850 --> 00:39:24,850
+sharing sedikit 15 menit
+
+1119
+00:39:24,850 --> 00:39:26,850
+10 menit tanya-jawab
+
+1120
+00:39:26,850 --> 00:39:28,850
+week ketiga nanti bisa mas Adi
+
+1121
+00:39:28,850 --> 00:39:30,850
+untuk showcase
+
+1122
+00:39:30,850 --> 00:39:32,850
+end-to-end gitu ya
+
+1123
+00:39:32,850 --> 00:39:34,850
+ada yang bisa
+
+1124
+00:39:34,850 --> 00:39:36,850
+di follow olah gak ya mas untuk case-nya mas Adi ini
+
+1125
+00:39:36,850 --> 00:39:38,850
+gak ya
+
+1126
+00:39:38,850 --> 00:39:43,820
+kayaknya cuma showcase aja ya
+
+1127
+00:39:43,820 --> 00:39:45,820
+iya
+
+1128
+00:39:45,820 --> 00:39:47,820
+showcase aja gak apa-apa sih
+
+1129
+00:39:47,820 --> 00:39:49,820
+dan tanya-jawab juga
+
+1130
+00:39:49,820 --> 00:39:51,820
+terus nanti
+
+1131
+00:39:51,820 --> 00:39:53,820
+week 4, week 5 itu
+
+1132
+00:39:53,820 --> 00:39:55,820
+adalah
+
+1133
+00:39:55,820 --> 00:39:57,820
+berarti ada tugas
+
+1134
+00:39:57,820 --> 00:39:59,820
+di end of week 3 ada tugas
+
+1135
+00:39:59,820 --> 00:40:01,820
+week 4 dan week 5
+
+1136
+00:40:01,820 --> 00:40:03,820
+week 5 adalah deadline
+
+1137
+00:40:03,820 --> 00:40:05,820
+buat sharing
+
+1138
+00:40:05,820 --> 00:40:07,820
+buat nge-share hasilnya gimana
+
+1139
+00:40:07,820 --> 00:40:09,820
+dan week 4 dan week 5
+
+1140
+00:40:09,820 --> 00:40:11,820
+itu kayak kita bebasin untuk
+
+1141
+00:40:11,820 --> 00:40:13,820
+tanya-jawab dan
+
+1142
+00:40:13,820 --> 00:40:15,820
+anything semacamnya
+
+1143
+00:40:15,820 --> 00:40:17,820
+nanti nge-share expectation
+
+1144
+00:40:17,820 --> 00:40:19,820
+itu aku yakin di december
+
+1145
+00:40:19,820 --> 00:40:21,820
+november-december
+
+1146
+00:40:21,820 --> 00:40:23,820
+itu udah ada
+
+1147
+00:40:23,820 --> 00:40:25,820
+sesemacam hal yang konkret
+
+1148
+00:40:25,820 --> 00:40:27,820
+integration 2027 itu
+
+1149
+00:40:27,820 --> 00:40:29,820
+mau dibawa kemana arahnya
+
+1150
+00:40:29,820 --> 00:40:31,820
+kayak yang aku bilang tadi
+
+1151
+00:40:31,820 --> 00:40:33,820
+siapa tau kita di lebur jadi
+
+1152
+00:40:33,820 --> 00:40:35,820
+tamu sama em itu
+
+1153
+00:40:35,820 --> 00:40:37,820
+bareng-bareng dari front
+
+1154
+00:40:37,820 --> 00:40:41,230
+kompetitor juga udah
+
+1155
+00:40:41,230 --> 00:40:43,230
+yang kayak gitu
+
+1156
+00:40:43,230 --> 00:40:45,230
+atau international
+
+1157
+00:40:45,230 --> 00:40:47,230
+how to handle international
+
+1158
+00:40:47,230 --> 00:40:49,230
+project dari
+
+1159
+00:40:49,230 --> 00:40:51,230
+bahkan sebelum
+
+1160
+00:40:51,230 --> 00:40:53,230
+deals ya sampai
+
+1161
+00:40:53,230 --> 00:40:55,230
+nanti di-deliver
+
+1162
+00:40:55,230 --> 00:40:57,230
+kayaknya udah jelas sih
+
+1163
+00:40:57,230 --> 00:40:59,230
+nanti coba aku ini ya
+
+1164
+00:40:59,230 --> 00:41:01,230
+yang bagian ini
+
+1165
+00:41:01,230 --> 00:41:03,230
+susunannya ini
+
+1166
+00:41:03,230 --> 00:41:05,230
+tak susunnya
+
+1167
+00:41:05,230 --> 00:41:07,230
+tak lengkapin
+
+1168
+00:41:07,230 --> 00:41:09,230
+nanti aku
+
+1169
+00:41:09,230 --> 00:41:11,230
+balik lagi ke
+
+1170
+00:41:11,230 --> 00:41:13,230
+mas jiwang
+
+1171
+00:41:13,230 --> 00:41:15,230
+mungkin nek misalnya mau ada
+
+1172
+00:41:15,230 --> 00:41:17,230
+ngobrol sama aku
+
+1173
+00:41:17,230 --> 00:41:19,230
+habis jumatan
+
+1174
+00:41:19,230 --> 00:41:21,230
+nanti aku habis jumatan jam
+
+1175
+00:41:21,230 --> 00:41:23,230
+satu sama mbak Eka
+
+1176
+00:41:23,230 --> 00:41:25,230
+meeting
+
+1177
+00:41:25,230 --> 00:41:27,230
+asing kronos aja
+
+1178
+00:41:27,230 --> 00:41:29,230
+ok berarti cukup ya
+
+1179
+00:41:29,230 --> 00:41:31,230
+mas jiwang mas syahid
+
+1180
+00:41:31,230 --> 00:41:33,230
+nek ada feedback
+
+1181
+00:41:33,230 --> 00:41:35,230
+ok thank you
+
+1182
+00:41:35,230 --> 00:41:37,230
+mas jiwang mas syahid
+
+1183
+00:41:37,230 --> 00:41:39,230
+mas jiwang mas syahid
+
+1184
+00:41:39,230 --> 00:41:41,230
+Assalamualaikum
+
+1185
+00:41:41,230 --> 00:41:43,230
+Waalaikumsalam
+
